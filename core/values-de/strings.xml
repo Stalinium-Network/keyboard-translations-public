@@ -90,6 +90,7 @@
     (Latin) can be an abbreviation to fit in the CHAR LIMIT.
   -->
   <string name="subtype_sr_ZZ">"Serbisch (Lateinisch)"</string>
+  <string name="subtype_ipa">Internationales Phonetisches Alphabet</string>
   <!--
     Description for English (UK) keyboard subtype with explicit keyboard layout [CHAR LIMIT=25]
     (UK) should be an abbreviation of United Kingdom to fit in the CHAR LIMIT.
@@ -152,7 +153,7 @@
     language among those that use the Latin alphabet. This keyboard is laid out in the QWERTY
     disposition rather than other common dispositions for Latin languages. [CHAR LIMIT=25]
   -->
-  <string name="subtype_no_language_qwerty">"Lat. Alphabet (QWERTY)"</string>
+  <string name="subtype_no_language_qwerty">Alphabet (QWERTY)</string>
   <!--
     This string is displayed in the description for a keyboard type. It refers specifically to
     the Latin alphabet, as opposed to Cyrillic, Arabic, Hebrew or other scripts.
@@ -165,7 +166,7 @@
     language among those that use the Latin alphabet. This keyboard is laid out in the QWERTZ
     disposition rather than other common dispositions for Latin languages. [CHAR LIMIT=25]
   -->
-  <string name="subtype_no_language_qwertz">"Lat. Alphabet (QWERTZ)"</string>
+  <string name="subtype_no_language_qwertz">Alphabet (QWERTZ)</string>
   <!--
     This string is displayed in the description for a keyboard type. It refers specifically to
     the Latin alphabet, as opposed to Cyrillic, Arabic, Hebrew or other scripts.
@@ -178,7 +179,7 @@
     language among those that use the Latin alphabet. This keyboard is laid out in the AZERTY
     disposition rather than other common dispositions for Latin languages. [CHAR LIMIT=25]
   -->
-  <string name="subtype_no_language_azerty">"Lat. Alphabet (AZERTY)"</string>
+  <string name="subtype_no_language_azerty">Alphabet (AZERTY)</string>
   <!--
     This string is displayed in the description for a keyboard type. It refers specifically to
     the Latin alphabet, as opposed to Cyrillic, Arabic, Hebrew or other scripts.
@@ -191,7 +192,7 @@
     language among those that use the Latin alphabet. This keyboard is laid out in the Dvorak
     disposition rather than other common dispositions for Latin languages. [CHAR LIMIT=25]
   -->
-  <string name="subtype_no_language_dvorak">"Lat. Alphabet (Dvorak)"</string>
+  <string name="subtype_no_language_dvorak">Alphabet (Dvorak)</string>
   <!--
     This string is displayed in the description for a keyboard type. It refers specifically to
     the Latin alphabet, as opposed to Cyrillic, Arabic, Hebrew or other scripts.
@@ -204,7 +205,7 @@
     language among those that use the Latin alphabet. This keyboard is laid out in the Colemak
     disposition rather than other common dispositions for Latin languages. [CHAR LIMIT=25]
   -->
-  <string name="subtype_no_language_colemak">"Lat. Alphabet (Colemak)"</string>
+  <string name="subtype_no_language_colemak">Alphabet (Colemak)</string>
   <!--
     This string is displayed in the description for a keyboard type. It refers specifically to
     the Latin alphabet, as opposed to Cyrillic, Arabic, Hebrew or other scripts.
@@ -218,7 +219,7 @@
     disposition that offers additional keys, but smaller keys compared to other common dispositions for
     mobile devices. [CHAR LIMIT=25]
   -->
-  <string name="subtype_no_language_pcqwerty">"Lat. Alphabet (PC)"</string>
+  <string name="subtype_no_language_pcqwerty">Alphabet (PC)</string>
   <!-- Description for Emoji keyboard subtype [CHAR LIMIT=25] -->
   <string name="subtype_emoji">"Emoji"</string>
   <!-- Standard message to dismiss a dialog box -->

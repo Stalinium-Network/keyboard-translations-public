@@ -282,7 +282,7 @@
 
     This resource is corresponding to msgid="660089258866063925"
   -->
-  <string name="user_dict_settings_add_shortcut_option_name">"Spartusis klavišas:"</string>
+  <string name="user_dict_settings_add_shortcut_option_name">"Trumpinys:"</string>
   <!--
     User dictionary settings. Label to put before the language field. [CHAR LIMIT=20]
 
@@ -300,7 +300,7 @@
 
     This resource is corresponding to msgid="7333763456561873445"
   -->
-  <string name="user_dict_settings_add_shortcut_hint">"Pasirenkamasis spartusis klavišas"</string>
+  <string name="user_dict_settings_add_shortcut_hint">"Pasirenkamasis trumpinys"</string>
   <!--
     User dictionary settings. The title of the dialog to edit an existing word in the user dictionary.
 

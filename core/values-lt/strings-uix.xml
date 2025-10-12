@@ -171,6 +171,8 @@
   <string name="keyboard_switch_keyboard">Keisti klaviatūrą</string>
   <string name="keyboard_language_settings">Nustatymai</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Prašome patikrinti atnaujinimus</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Spaustelėkite, kad parsisiųstumėte žodyną</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -432,6 +434,10 @@
   <string name="typing_settings_revert_correction_on_backspace">Panaikinti automatinį ištaisymą paspaudus trynimo klavišą</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Automatinio tarpo režimas</string>
+  <string name="typing_settings_auto_space_mode_auto2">Tarpas iškart po pasiūlymų ir skyrybos ženklų</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Tarpas iškart po pasiūlymų</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Vėluojantis tarpas po pasiūlymų (senasis režimas)</string>
+  <string name="typing_settings_auto_space_mode_none2">Išjungti (nerekomenduojama)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Klaviatūra</string>
   <string name="keyboard_settings_show_number_row">Rodyti skaičių eilutę</string>
@@ -446,6 +452,14 @@
   <string name="keyboard_settings_inline_autofill_subtitle">Rodyti slaptažodžių tvarkyklės automatinį užpildymą pasiūlymų juostoje</string>
   <string name="keyboard_settings_period_key">Greiti skyrybos ženklai</string>
   <string name="keyboard_settings_period_key_subtitle">Įjungus, galima greitai braukti taško klavišą, kad pasiekti skyrybos ženklus</string>
+  <string name="keyboard_settings_number_row_title">Skaičių eilutė</string>
+  <string name="keyboard_settings_number_row_style">Skaičių eilutės stilius</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Kompaktiškas</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Klavišinis</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Visada naudoti vakarietiškus skaičius</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Klaviatūra ir rašymas</string>
   <!-- Theme, as in visual style -->
@@ -545,5 +559,22 @@
 
 Pastaba: šiuo metu taikomi tik anglų kalbai</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Transformatoriaus modelio stiprumas</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Mažesnė vertė privers automatinį koregavimą veikti panašiau į AOSP klaviatūrą, o didesnė vertė privers jį labiau priklausyti nuo neuroninio tinklo.
+
+Numatytasis nustatymas yra %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">visada Transformatoriaus LM</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">visada BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Automatinio taisymo slenkstis</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Mažesnė riba automatiškai koreguos žodžius dažniau, o didesnė riba automatiškai koreguos žodžius rečiau.
+
+Numatytasis nustatymas yra %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Trumpinys negali prasidėti simboliu</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Failai</string>
+  <string name="personal_dictionary_import_additional_file">Importuoti</string>
+  <string name="personal_dictionary_words_list_header">Žodžiai</string>
+  <string name="personal_dictionary_cancel_action">Atšaukti</string>
+  <string name="personal_dictionary_delete_additional_file">Ištrinti papildomą žodyną?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s bus ištrintas</string>
 </resources>

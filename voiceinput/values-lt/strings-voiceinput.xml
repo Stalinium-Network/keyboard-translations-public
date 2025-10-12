@@ -39,4 +39,10 @@
   <string name="using_bluetooth_mic">Naudojama „Bluetooth“ (%1$s)</string>
   <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
   <string name="using_built_in_mic">Naudojamas įrenginio mikrofonas (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">Klaida kraunant modelį, jis gali būti sugadintas. Pabandykite atsisiųsti modelį iš naujo.</string>
 </resources>
