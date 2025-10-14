@@ -135,6 +135,7 @@
   <string name="theme_default_dark">Tamsus režimas</string>
   <string name="theme_default_light">Šviesus režimas</string>
   <string name="theme_amoled_dark">AMOLED Tamsiai Violetinė</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">AOSP Medžiaga Tamsi</string>
   <string name="theme_classic_light">AOSP Medžiaga Šviesi</string>
   <string name="theme_vi">FUTO VI Tema</string>

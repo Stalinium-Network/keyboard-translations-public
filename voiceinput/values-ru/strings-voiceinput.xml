@@ -35,4 +35,8 @@
   <string name="base_name">Многоязычный-74 (по умолчанию)</string>
   <!-- Model name for the small model -->
   <string name="small_name">Многоязычный-244 (медленно)</string>
+  <!-- Indicates that a bluetooth mic is being used -->
+  <string name="using_bluetooth_mic">Используется Bluetooth микрофон (%1$s)</string>
+  <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
+  <string name="using_built_in_mic">Используется встроенный микрофон (%1$s)</string>
 </resources>

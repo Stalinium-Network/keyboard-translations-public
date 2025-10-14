@@ -74,6 +74,10 @@
   <string name="spoken_description_action_next">"Tiếp theo"</string>
   <!-- Spoken description for the "Previous" action keyboard key. -->
   <string name="spoken_description_action_previous">"Trước"</string>
+  <!-- Spoken description for the "To Numbers" keyboard key. -->
+  <string name="spoken_description_to_alt_0">Trang 1</string>
+  <string name="spoken_description_to_alt_1">Trang 2</string>
+  <string name="spoken_description_to_alt_2">Trang 3</string>
   <!-- Spoken feedback after turning "Shift" mode on. -->
   <string name="spoken_description_shiftmode_on">"Đã bật Shift"</string>
   <!-- Spoken feedback after turning "Caps lock" mode on. -->
@@ -88,6 +92,8 @@
   <string name="spoken_description_mode_phone">"Chế độ điện thoại"</string>
   <!-- Spoken feedback after changing to the shifted phone dialer (symbols) keyboard. -->
   <string name="spoken_description_mode_phone_shift">"Chế độ biểu tượng điện thoại"</string>
+  <!-- Spoken feedback after changing to the digits keyboard. -->
+  <string name="spoken_description_mode_digits">Chế độ chữ số</string>
   <!-- Spoken feedback when the keyboard is hidden. -->
   <string name="announce_keyboard_hidden">"Bàn phím bị ẩn"</string>
   <!-- Spoken feedback when the keyboard mode changes. -->
@@ -172,4 +178,19 @@
   <string name="spoken_open_more_suggestions">"Có đề xuất thay thế"</string>
   <!-- Spoken descriptions when closing a more suggestions panel that has alternative suggested words. -->
   <string name="spoken_close_more_suggestions">"Đề xuất thay thế đã bị loại bỏ"</string>
+  <!-- Spoken description when opening an action menu, such as emoji, text editor, theme picker -->
+  <string name="action_menu_opened">chế độ %1$s</string>
+  <!-- Spoken description when closing an action menu, returning back to main keyboard -->
+  <string name="action_menu_closed">đã đóng %1$s</string>
+  <!-- Quick clipboard items appear in the suggestion bar after something was recently copied -->
+  <string name="quick_clip_full_string">Mục bảng nhớ tạm nhanh: “%s”. Nhấn đúp để dán. Nhập bất kỳ ký tự nào để xóa.</string>
+  <string name="quick_clip_numeric_code">Sao chép nhanh mã số đã trích xuất: “%s”. Nhấn đúp để dán. Nhập bất kỳ ký tự nào để bỏ qua.</string>
+  <string name="quick_clip_email_address">Sao chép nhanh địa chỉ email đã trích xuất: “%s”. Nhấn đúp để dán. Nhập bất kỳ ký tự nào để bỏ qua.</string>
+  <string name="quick_clip_url">Sao chép nhanh URL đã trích xuất: “%s”. Nhấn đúp để dán. Nhập bất kỳ ký tự nào để bỏ qua.</string>
+  <string name="quick_clip_image">Mục bảng nhớ tạm hình ảnh nhanh. Nhấn đúp để dán hình ảnh. Nhập bất kỳ ký tự nào để bỏ qua.</string>
+  <string name="quick_clip_content_obscured">Cắm tai nghe để nghe nội dung.</string>
+  <!-- Spoken description for the button to switch which hand the one-handed mode is on -->
+  <string name="one_handed_mode_switch_hand">Chuyển đổi tay thuận</string>
+  <!-- Spoken description for the button to exit one-handed mode -->
+  <string name="one_handed_mode_exit">Thoát chế độ một tay</string>
 </resources>

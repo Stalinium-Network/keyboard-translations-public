@@ -71,11 +71,19 @@
   <string name="action_clipboard_manager_error_general_text">История буфера обмена не может быть сохранена или загружена. Возможно, она повреждена. Вы можете попробовать удалить её или перезапустить клавиатуру. Пожалуйста, сообщите об этом как об ошибке. Причина: %1$s</string>
   <string name="action_clipboard_manager_delete_corrupted_clipboard_text">Удалить буфер обмена? ВСЕ элементы будут потеряны.</string>
   <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_retry_saving_loading">Повторить</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_inspect_error_via_bugs_action">Неизвестная ошибка в откладке ошибок</string>
+  <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Удалить</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">История буфера обмена неактивна</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Чтобы сохранять текста в буфере обмена, ты можешь включить историю буфера обмена. Это находится в &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; сохранять на&lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; дней. Ты можешь настроить это в настройках.&lt;/string&gt;</string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Включить историю буфера обмена</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Приложение не поддерживает вставку изображений</string>
+  <string name="action_clipboard_manager_settings_title">Настройки менеджера буфера обмена</string>
+  <string name="action_clipboard_manager_settings_hours_to_keep_clips">Через сколько часов очищать не закрепленные сохраненки</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">Показывать недавно скопированный текст в строке подсказок</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Режимы клавиатуры</string>
   <string name="action_keyboard_modes_go_back">Назад</string>
@@ -92,6 +100,10 @@
   <string name="action_keyboard_modes_resizing_reset_size">Сброс</string>
   <!-- This string must be super short (below 10 chars if possible) -->
   <string name="action_keyboard_modes_resizing_apply_new_size">Применить</string>
+  <!-- Rainbow colored text with a skewed shadow -->
+  <string name="action_fonttyper_preset_title_rainbow">Радуга</string>
+  <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
+  <string name="action_fonttyper_preset_title_horizon">Горизонт</string>
   <!-- Keyboard action kinds -->
   <string name="action_kind_action_key">Кнопка действия</string>
   <string name="action_kind_pinned_key">Закрепленные действия</string>
@@ -137,6 +149,30 @@
   <string name="keyboard_version_status">Альфа</string>
   <string name="keyboard_switch_keyboard">Переключить клавиатуру</string>
   <string name="keyboard_language_settings">Настройки</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Нет установленных словарей, скачать? </string>
+  <!-- Dismisses/closes an important notice (usually the update check notice) -->
+  <string name="keyboard_actionbar_dismiss_important_notice_talkback">Закрыть</string>
+  <!--
+    When an action window is opened, but it's not docked above keyboard, a back button is shown
+    to close the window and return to the keyboard, this is the talkback description for it
+  -->
+  <string name="keyboard_actionbar_return_from_action_window_talkback">Назад</string>
+  <!--
+    When an action window is opened, but it's not docked above keyboard, this button allows the
+    user to dock it above the keyboard, showing the keyboard below the action window
+  -->
+  <string name="keyboard_actionbar_dock_action_window_above_keyboard_talkback">Показать клавиатуру</string>
+  <!--
+    When an action window is opened and docked, an X button is shown to close the action window
+    This is the talkback description for it
+  -->
+  <string name="keyboard_actionbar_close_docked_action_window_talkback">Закрыть</string>
+  <!--
+    When an action window is opened and docked, a down arrow allows the user to collapse it back
+    into the keyboard, undocking it from above the keyboard.
+  -->
+  <string name="keyboard_actionbar_undock_action_window_collapse_into_keyboard_talkback">Свернуть</string>
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Оплата</string>
   <string name="payment_screen_title">Оплатить FUTO Keyboard</string>
@@ -200,6 +236,9 @@
   <string name="settings_external_model_name">Импортированная модель</string>
   <string name="settings_check_for_updates_manually">Проверить обновления вручную</string>
   <string name="settings_update_available">Доступно обновление</string>
+  <string name="settings_search_enter_your_search">Поиск…</string>
+  <string name="settings_search_no_options_found">Результаты не найдены</string>
+  <string name="misc_settings_title">Разное</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Языки и модели</string>
   <string name="language_settings_add_language_button">Добавить язык</string>
@@ -212,6 +251,7 @@
   <string name="language_settings_add_layout_for_this_language">Добавить раскладку клавиатуры</string>
   <string name="language_settings_enable_multilingual_typing_for_this_language">Многоязычный ввод</string>
   <string name="language_settings_remove_this_language">Удалить язык</string>
+  <string name="language_settings_manage_languages_title">Управление языками и раскладками</string>
   <string name="language_settings_resource_imported_indicator">(Импортировано)</string>
   <string name="language_settings_resource_unsupported_indicator">(Не поддерживается)</string>
   <string name="language_settings_resource_builtin_dictionary_name">Встроенный словарь</string>
@@ -249,10 +289,17 @@
   <string name="resource_importer_error_wordlist_2">Пожалуйста, скачайте скомпилированный файл словаря, а не список слов. Если вы создали этот список слов сами, скомпилируйте его с помощью dicttool.</string>
   <string name="resource_importer_error_invalid_fiile">Ошибка: Этот файл не может быть распознан. Он может быть недействительным или поврежденным. Попробуйте скачать его заново или используйте другой файл.</string>
   <string name="resource_importer_cancel_button">Отмена</string>
+  <string name="resource_importer_import_button">Импортировать</string>
   <string name="resource_importer_file_info">Информация о файле: %1$s</string>
   <string name="resource_importer_importing">Импорт для языка: %1$s</string>
+  <string name="resource_importer_importing_cfg">Импортируем конфигурацию… Пожалуйста, не закрывайте это меню, пока этот процесс не закончится (5 — 10 секунд)</string>
   <string name="resource_importer_select_language">Выберите язык для импорта:</string>
   <string name="resource_importer_warning_language_missing">Этот файл, похоже, предназначен для языка (%1$s), который не включен в настройках</string>
+  <string name="settings_export_configuration_title">Резервная копия настроек</string>
+  <string name="settings_export_configuration">Экспортировать конфигурацию</string>
+  <string name="settings_export_configuration_exporting">Экспортируем конфигурацию…</string>
+  <string name="settings_export_configuration_exporting_text">Пожалуйста, не закрывайте это меню, пока процесс не выполнится (5 — 10 секунд)</string>
+  <string name="settings_import_configuration">Импортировать конфигурацию</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Редактирование действий</string>
   <string name="action_editor_subtitle">Редактируйте избранные действия, закрепленные действия и кнопку действия рядом с пробелом</string>
@@ -261,10 +308,14 @@
   <string name="action_editor_error_more_than_one_action_key">Пожалуйста, назначьте только одну кнопку действия. Нельзя назначить более одной функции на кнопку действия.</string>
   <string name="action_editor_warning_too_many_pinned">Пожалуйста, подумайте о том, чтобы закрепить меньше действий. Панель предложений придется уменьшить, чтобы вместить столько действий.</string>
   <string name="action_editor_add_next_action">Добавить следующее</string>
+  <!-- Action settings -->
+  <string name="action_settings_title">Действия</string>
+  <string name="action_settings_quick_options_title">Быстрые действия</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Изменение размера клавиатуры</string>
   <string name="size_settings_resize_tip">Нажмите кнопку «Изменить размер клавиатуры», чтобы изменить размер.</string>
   <string name="size_settings_keyboard_modes_tip">Вы можете получить доступ к этому в любом месте с помощью действия Режимы клавиатуры:</string>
+  <string name="size_settings_keyboard_modes_portrait_landscape_tip">Размер и режим сохраняются отдельно для портретной и альбомной ориентации</string>
   <string name="size_settings_reset">Сбросить настройки размера</string>
   <string name="size_settings_reset_subtitle">Нажмите, чтобы сбросить все размеры и режимы для портретной и альбомной ориентации на стандартные</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
@@ -272,12 +323,19 @@
   <string name="morekey_settings_subtitle">Настройте длительность нажатия, порядок букв/символов и поведение пробела и клавиши удаления.</string>
   <string name="morekey_settings_layout">Раскладка кнопок длительного нажатия</string>
   <string name="morekey_settings_reset">Сбросить на стандартные</string>
+  <string name="morekey_settings_move_kind_up">Наверх</string>
+  <string name="morekey_settings_move_kind_down">Вниз</string>
+  <string name="morekey_settings_move_kind_up_to_top">В начало</string>
+  <string name="morekey_settings_move_kind_down_to_bottom">К концу</string>
+  <string name="morekey_settings_kind_position">Позиция %1$s из %2$s</string>
   <string name="morekey_settings_active">Активно</string>
   <string name="morekey_settings_inactive">Неактивно</string>
+  <string name="morekey_settings_reactivate">повторно активировать</string>
   <string name="morekey_settings_disable">Деактивировать</string>
   <string name="morekey_settings_keys">Кнопки длительного нажатия</string>
   <string name="morekey_settings_show_hints">Показать подсказки</string>
   <string name="morekey_settings_show_hints_subtitle">Отображать небольшую подсказку на каждой клавише, показывающую основную клавишу длительного нажатия</string>
+  <string name="morekey_settings_show_hints_tags">дополнительные символы, клавиши alt, symbols, всплывающие клавиши</string>
   <string name="morekey_settings_duration">Длительность длительного нажатия</string>
   <string name="morekey_settings_duration_subtitle">Как долго клавиша должна быть нажата, чтобы считаться длительным нажатием</string>
   <string name="morekey_settings_backspace_behavior">Поведение клавиши Backspace при удерживании или проведении</string>
@@ -308,7 +366,12 @@
   <string name="typing_settings_suggest_emojis_subtitle">Предлагать эмодзи во время ввода</string>
   <string name="typing_settings_vibration_strength">Вибрация</string>
   <string name="typing_settings_vibration_strength_default">По умолчанию</string>
+  <string name="typing_settings_keypress_sound_volume">Громкость звука</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">Настройка громкости может не влиять на некоторых версиях Android</string>
   <string name="typing_settings_enable_clipboard_history">История буфера обмена</string>
+  <string name="typing_settings_enable_clipboard_history_tags">копировать, вставить</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Удалить вставленный текст клавишей Backspace</string>
+  <string name="typing_settings_revert_correction_on_backspace">Отменить автозамену клавишей Backspace</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Режим автоматической вставки пробелов</string>
   <!-- Misc keyboard settings -->

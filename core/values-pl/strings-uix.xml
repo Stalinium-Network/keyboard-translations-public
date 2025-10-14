@@ -77,6 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Usuń</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Historia schowka nieaktywna</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Możesz włączyć historię schowka zapisywać elementy w schowku. Historia przechowuje maks &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; elementów przez &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dni (nie dotyczy przypiętych elementów). Można to zmienić w ustawieniach.&lt;/string&gt;</string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Włącz historię schowka</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Aplikacja nie obsługuje wstawiania obrazów</string>
@@ -87,6 +88,7 @@
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Jeśli włączone, zapisze elementy z menadżerów haseł, okien prywatnych, etc</string>
   <string name="action_clipboard_manager_settings_list_layout">Użyj układu pionowej listy zamiast siatki</string>
   <string name="action_clipboard_manager_settings_show_pinned_above_others">Utrzymaj przypięte elementy schowka na górze</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">Pokaż ostatnio skopiowany tekst w pasku sugestii</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Tryby klawiatury</string>
   <string name="action_keyboard_modes_go_back">Wróć</string>
@@ -120,6 +122,8 @@
   <string name="action_fonttyper_preset_title_rainbow">Tęcza</string>
   <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
   <string name="action_fonttyper_preset_title_horizon">Horyzont</string>
+  <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
+  <string name="action_fonttyper_preset_title_opening_crawl">Napis tytułowy</string>
   <string name="action_fonttyper_finish">Zakończ</string>
   <!-- Keyboard action kinds -->
   <string name="action_kind_action_key">Klawisz akcji</string>
@@ -167,6 +171,8 @@
   <string name="keyboard_switch_keyboard">Zmień klawiaturę</string>
   <string name="keyboard_language_settings">Ustawienia</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Kliknij aby sprawdzić aktualizacje, lub sprawdź w ustawieniach</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Brak słownika, dotknij aby pobrać</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -266,6 +272,13 @@
     results.
   -->
   <string name="settings_home_title">Ustawienia</string>
+  <!--
+    When a setting exists but is hidden due to another option being disabled (or enabled), the search
+    will display the option title with this subtitle. Tapping will visit the menu where the setting
+    lives, and usually the user can figure out what option to toggle to show the option. For example,
+    all voice input options are hidden if the "Use System Voice Input" toggle is on.
+  -->
+  <string name="settings_search_option_exists_but_disabled">Opcja wyłączona przez inną opcję, dotknij aby przejść do menu: %1$s</string>
   <string name="settings_search_menu_title">Szukaj</string>
   <string name="settings_search_enter_your_search">Wpisz wyszukiwane hasło…</string>
   <string name="settings_search_no_options_found">Nie znaleziono wyników</string>
@@ -328,6 +341,7 @@
   <string name="resource_importer_importing_cfg">Importowanie konfiguracji... Proszę nie zamykać tego menu aż proces się zakończy (od 5 do 10 sekund)</string>
   <string name="resource_importer_select_language">Wybierz język do zaimportowania:</string>
   <string name="resource_importer_warning_language_missing">Ten plik wydaje się być przeznaczony dla języka (%1$s), który nie jest włączony w ustawieniach</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Czy na pewno chcesz zaimportować tę kopię konfiguracji? Zastąpi ona wszystkie aktualne ustawienia, osobisty słownik (systemowy), słowa dodane do słownika, wszystkie zaimportowane zasoby, itp. Jeśli nie jesteś pewny, najpierw zrób dodatkową kopię zapasową.</string>
   <string name="resource_importer_warning_cfg_backup_newer_version">Ta kopia konfiguracji została utworzona przez nową wersję klawiatury FUTOA, i może nie zostać zaimportowana pomyślnie. Spróbuj najpierw zaktualizować klawiaturę FUTO.</string>
   <string name="settings_export_configuration_title">Kopia ustawień</string>
   <string name="settings_export_configuration">Eksportuj konfigurację</string>
@@ -349,12 +363,17 @@
   <string name="action_settings_title">Akcje</string>
   <string name="action_settings_quick_options_title">Szybkie ustawienia</string>
   <string name="action_settings_quick_option_enable_action_key">Włącz przycisk akcji</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Pokaż przycisk na lewo od spacji, który uruchamia szybką akcję. Włączenie tej opcji wstawi przycisk emoji, ale można go zmienić w menu "Edytuj Akcje"</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Pokaż przycisk na lewo od spacji, który uruchamia szybką akcję. Wyłączenie tej opcji przesunie aktualnie przypisaną akcję: %s</string>
   <string name="action_settings_quick_option_language_switch_key">Przycisk zmiany języka</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Przycisk zmiany języka zamiast emoji. Wejdź w "Edytuj Akcje" aby wybrać co innego.</string>
   <string name="action_settings_action_settings">Ustawienia akcji</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Zmień rozmiar klawiatury</string>
+  <string name="size_settings_subtitle2">Rozmiar klawiatury, tryb jednej ręki, odpięcie, podział</string>
   <string name="size_settings_resize_tip">Dotknij przycisku „Zmień rozmiar klawiatury”, aby zmienić rozmiar.</string>
   <string name="size_settings_keyboard_modes_tip">Możesz uzyskać dostęp do tego menu za pomocą akcji Tryby klawiatury:</string>
+  <string name="size_settings_keyboard_modes_portrait_landscape_tip">Rozmiar i tryb są zapisywane osobno dla orientacji poziomej oraz pionowej.</string>
   <string name="size_settings_reset">Resetuj ustawienia rozmiaru</string>
   <string name="size_settings_reset_subtitle">Dotknij, aby zresetować wszystkie rozmiary i tryby orientacji pionowej i poziomej do ustawień domyślnych</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
@@ -362,12 +381,19 @@
   <string name="morekey_settings_subtitle">Skonfiguruj czas długiego naciśnięcia, sposób porządkowania liter/symboli oraz zachowanie klawisza spacji i klawisza usuwania.</string>
   <string name="morekey_settings_layout">Układ klawiszy przytrzymania</string>
   <string name="morekey_settings_reset">Przywróć do domyślnego</string>
+  <string name="morekey_settings_move_kind_up">W górę</string>
+  <string name="morekey_settings_move_kind_down">W dół</string>
+  <string name="morekey_settings_move_kind_up_to_top">Na samą górę</string>
+  <string name="morekey_settings_move_kind_down_to_bottom">Na sam dół</string>
+  <string name="morekey_settings_kind_position">Pozycja %1$s z %2$s</string>
   <string name="morekey_settings_active">Aktywny</string>
   <string name="morekey_settings_inactive">Nieaktywny</string>
+  <string name="morekey_settings_reactivate">Włącz ponownie</string>
   <string name="morekey_settings_disable">Dezaktywuj</string>
   <string name="morekey_settings_keys">Klawisze przytrzymania</string>
   <string name="morekey_settings_show_hints">Pokaż podpowiedzi</string>
   <string name="morekey_settings_show_hints_subtitle">Wyświetaj małą podpowiedź na każdym klawiszu, pokazującą główny znak po przytrzymaniu klawisza</string>
+  <string name="morekey_settings_show_hints_tags">dodatkowe znaki, alternatywne klawisze, symbole, klawisze wyskakujące</string>
   <string name="morekey_settings_duration">Czas przytrzymania</string>
   <string name="morekey_settings_duration_subtitle">Jak długo klawisz musi być naciśnięty, aby został uznany za przytrzymanie</string>
   <string name="morekey_settings_backspace_behavior">Zachowanie klawisza usuwania przy przytrzymywaniu lub przesuwaniu</string>
@@ -398,7 +424,14 @@
   <string name="typing_settings_suggest_emojis_subtitle">Sugeruj emotikony podczas pisania</string>
   <string name="typing_settings_vibration_strength">Wibracja</string>
   <string name="typing_settings_vibration_strength_default">Domyślna</string>
+  <string name="typing_settings_keypress_sound_volume">Głośność Dźwięku</string>
+  <string name="typing_settings_keypress_sound_volume_default">Domyślna</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">Ustawienie głośności może nie działać w niektórych wersjach Androida.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Dźwięku nie będzie słychać jeśli dzwonek jest wyciszony albo w trybie wibracji.</string>
   <string name="typing_settings_enable_clipboard_history">Historia schowka</string>
+  <string name="typing_settings_enable_clipboard_history_tags">kopiuj, wklej</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Backspace usuwa wklejony/wstawiony tekst </string>
+  <string name="typing_settings_revert_correction_on_backspace">Backspace cofa autokorektę</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Tryb automatycznego wstawiania spacji</string>
   <!-- Misc keyboard settings -->
@@ -413,6 +446,16 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Pokaż pasek zawierający sugestie. Zaleca się pozostawienie tej opcji włączonej</string>
   <string name="keyboard_settings_inline_autofill">Autouzupełnianie w linii</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Wyświetl autouzupełnianie menedżera haseł w pasku sugestii</string>
+  <string name="keyboard_settings_period_key">Szybka kropka</string>
+  <string name="keyboard_settings_period_key_subtitle">Krótko dotknij klawisz kropki aby szybko wstawiać popularne symbole</string>
+  <string name="keyboard_settings_number_row_title">Wiersz numeryczny</string>
+  <string name="keyboard_settings_number_row_style">Styl wiersza numerycznego</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Zmniejszony</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Klawisz</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Zawsze używaj cyfr arabskich</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Klawiatura i pisanie</string>
   <!-- Theme, as in visual style -->
@@ -447,16 +490,24 @@
   <string name="prediction_settings_transformer_finetuning_subtitle">Może wyczerpać baterię, jeśli jest włączone! Ta funkcja wymaga dopracowania</string>
   <string name="prediction_settings_transformer_models">Modele Transformera</string>
   <string name="prediction_settings_transformer_alpha_notice">Uwaga: Model Transformera jest w wersji alfa</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Te ustawienia są eksperymentalne i działają tylko dla języka angielskiego. Nie mają one zastosowania do języka polskiego.</string>
   <string name="prediction_settings_smart_keyhit_detection">Inteligentne wykrywanie naciśnięć klawiszy</string>
   <string name="prediction_settings_smart_keyhit_detection_subtitle">Używa słownika do wskazania następnych klawiszy do naciśnięcia i zwiększa ich obszar trafienia. Zwiększanie obszaru jest ignorowane po naciśnięciu klawisza usuwania</string>
   <string name="prediction_settings_word_blacklist">Czarna lista słów</string>
   <string name="prediction_settings_word_blacklist_add">Dodaj do czarnej listy</string>
   <string name="prediction_settings_word_blacklist_none">Nie ma słów na czarnej liście.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Edycja czarnej listy słów</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Kliknij tu aby wyświetlić czarną listę sugestii oraz dodawać lub usuwać wpisy</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Usuń słowo</string>
   <!-- Help & feedback menu -->
   <string name="help_menu_title">Pomoc i opinie</string>
   <string name="help_menu_version_name">Nazwa wersji: %1$s</string>
   <string name="help_menu_version_code">Kod wersji: %1$s</string>
   <string name="help_menu_version_tip">Chcemy usłyszeć od Ciebie! Jeśli zgłaszasz problem, Twoja wersja aplikacji może być istotna: v%1$s</string>
+  <string name="help_menu_website">Strona internetowa FUTO</string>
+  <string name="help_menu_website_subtitle">Dowiedz się więcej o nas i naszej filozofii działania</string>
+  <string name="help_menu_website_tags">pobieranie, aplikacje, wpisywanie głosowe</string>
   <string name="help_menu_documentation">Dokumentacja</string>
   <string name="help_menu_documentation_subtitle">Dowiedz się więcej o funkcjach i możliwościach klawiatury</string>
   <string name="help_menu_discord">Serwer Discord</string>
@@ -467,6 +518,7 @@
   <string name="help_menu_github_subtitle">Specyficzny błąd lub prośba o funkcję? Opublikuj tutaj</string>
   <string name="help_menu_email">Wyślij e-mail na keyboard@futo.org</string>
   <string name="help_menu_email_subtitle">Prywatne opinie, pomoc lub nie korzystasz z GitHub? Napisz do nas</string>
+  <string name="help_menu_email_tags">gmail, wsparcie, kontakt, pomoc, zepsute, błąd, awaria, problem, skarga, zgłoszenie, płatność, usterka, nie działa, naprawa, obsługa klienta, zawieszenie, pytanie, zapytanie</string>
   <!-- Setup configuration -->
   <string name="setup_step_1">Konfiguracja - Krok 1</string>
   <string name="setup_step_2">Konfiguracja - Krok 2</string>
@@ -487,6 +539,36 @@
   <string name="credits_menu_contribute_translations_button">Pomóż przetłumaczyć aplikację</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Pomóż ulepszyć układy</string>
   <string name="credits_menu_contribute_code_button">Pomóż ulepszy kod</string>
+  <string name="credits_menu_project_information_title">Informacje o %s</string>
+  <string name="credits_menu_project_url_link">Adres projektu</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Ustawienia specyficzne dla języka</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Ustawienia języka japońskiego</string>
+  <string name="japanese_settings_toggle_flick_only">Tylko dotknij</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Wyłącza przełączanie między samogłoskami przy powtórnym naciśnięciu klawisza (wpisywanie Keitai)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Wąska spacja</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Zawsze używaj wąskiej spacji</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Zaawansowane parametry</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Poniższe opcje są eksperymentalne i w przyszłości mogą być usunięte lub zmienione, jeśli zmienią się wewnętrzne algorytmy aplikacji. Zmiana tych ustawień może negatywnie wpływać na wygodę użytkowania.
+
+Uwaga: Te ustawienia dotyczą tylko języka angielskiego</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Siła modelu językowego transformera</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Niższe wartości sprawią, że autokorekta będzie bardziej zbliżona do standardowej klawiatury AOSP. Przy wyższych wartościach będzie ona bardziej polegała na sieci neuronowej
+Wartość domyślna: %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">zawsze Transformer LM</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">zawsze BinaryDictionary</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Próg Autokorekty</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Niższy próg sprawi, że autokorekta będzie częściej poprawiała słowo (i częściej poprawia źle). Przy wyższym progu autokorekta poprawia rzadziej (i rzadziej poprawia źle).
+Wartość domyślna: %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Błąd: Skrót nie może zaczynać się od symbolu</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Pliki</string>
+  <string name="personal_dictionary_import_additional_file">Importuj</string>
+  <string name="personal_dictionary_words_list_header">Słowa</string>
+  <string name="personal_dictionary_cancel_action">Anuluj</string>
+  <string name="personal_dictionary_delete_additional_file">Usunąć dodatkowy plik słownika?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s zostanie usunięty</string>
 </resources>

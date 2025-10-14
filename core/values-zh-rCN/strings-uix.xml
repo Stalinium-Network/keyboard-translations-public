@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Keyboard actions -->
+  <string name="action_theme_switcher_title">主题切换器</string>
+  <string name="action_select_all_title">选中全部</string>
+  <string name="action_cut_title">剪切到剪切板</string>
+  <string name="action_copy_title">复制到剪切板</string>
+  <string name="action_paste_title">从剪切板粘贴</string>
+  <string name="action_undo_title">撤销</string>
+  <string name="action_redo_title">重做</string>
+  <string name="action_text_editor_title">文本编辑器</string>
+  <string name="action_debug_title">调试信息</string>
+  <string name="action_more_actions_title">所有操作项</string>
+  <string name="action_bug_viewer_title">故障查看器</string>
+  <!-- These move the text cursor up, down, left, right -->
+  <string name="action_cursor_up_title">向上箭头</string>
+  <string name="action_cursor_down_title">向下箭头</string>
+  <string name="action_cursor_left_title">向左箭头</string>
+  <string name="action_cursor_right_title">向右箭头</string>
+  <!-- For emoji menu action -->
+  <string name="action_emoji_title">表情符号</string>
+  <!-- Refers to the most recently used emojis -->
+  <string name="action_emoji_category_most_recently_used">最近</string>
+  <string name="action_emoji_category_smileys_emotion">笑脸和表情</string>
+  <string name="action_emoji_category_people_body">人和身体</string>
+  <string name="action_emoji_category_animals_nature">动物和自然</string>
+  <string name="action_emoji_category_food_drink">食品与饮品</string>
+  <string name="action_emoji_category_travel_places">旅行和地点</string>
+  <string name="action_emoji_category_activities">活动</string>
+  <string name="action_emoji_category_objects">物体</string>
+  <string name="action_emoji_category_symbols">符号</string>
+  <string name="action_emoji_category_flags">旗帜</string>
+  <string name="action_emoji_category_ascii">美国信息交换标准代码</string>
+  <string name="action_emoji_search_no_results_found">未找到结果</string>
+  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;跳转至&lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <!-- Refers to clearing the most recently used emoji list -->
+  <string name="action_emoji_clear_recent_emojis_question">清除最近使用的表情？</string>
+  <!-- Must be fairly short -->
+  <string name="action_emoji_clear_recent_emojis_cancel">取消</string>
+  <!-- Must be fairly short -->
+  <string name="action_emoji_clear_recent_emojis_clear">清除</string>
+  <string name="action_emoji_clear_recent_emojis_content_description">清除最近使用的表情</string>
+  <!-- Must be fairly short -->
+  <string name="action_emoji_search_for_emojis">搜索</string>
+  <!-- For voice input action -->
+  <string name="action_voice_input_title">语音输入</string>
+  <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
+  <string name="action_system_voice_input_title">语音输入 (系统)</string>
+  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;没有为&lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;安装语音输入模型，点击查看选项？&lt;/string&gt;</string>
+  <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">请打开权限菜单，并授权麦克风使用权限以使用语音输入</string>
+  <!-- For clipboard manager action -->
+  <string name="action_clipboard_manager_title">剪切板管理器</string>
+  <string name="action_clipboard_manager_unpin_item">取消固定项目</string>
+  <string name="action_clipboard_manager_pin_item">固定项目</string>
+  <string name="action_clipboard_manager_remove_item">移除项目</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_cancel_action_button">取消</string>
+  <string name="action_clipboard_manager_disable_text">这里没有项目可以清除了，要不关闭剪切板记录？</string>
+  <!-- Must be fairly short, refers to disabling clipboard history -->
+  <string name="action_clipboard_manager_disable_button">关闭</string>
+  <string name="action_clipboard_manager_unpin_all_items_text">这里没有未固定的项目可以清除了，取消固定所有项目？</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_unpin_all_items_button">取消固定</string>
+  <string name="action_clipboard_manager_clear_unpinned_items_text">清除所有未固定的项目？</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_clear_unpinned_items_button">清除</string>
+  <string name="action_clipboard_manager_clear_clipboard">清除剪切板</string>
+  <string name="action_clipboard_manager_error_device_locked_title">设备已锁定</string>
+  <string name="action_clipboard_manager_error_device_locked_text">请解锁你的设备以访问剪切板记录</string>
+  <string name="action_clipboard_manager_error_general_title">剪切板出错</string>
+  <string name="action_clipboard_manager_error_general_text">无法保存或加载剪切板历史记录，可能已经损坏，你可以尝试删除或重启剪切板。请将此问题报告为错误。原因: %1$s</string>
+  <string name="action_clipboard_manager_delete_corrupted_clipboard_text">删除剪切板？你会失去所有东西。</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_retry_saving_loading">重试</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_inspect_error_via_bugs_action">在错误查看器中查看错误</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_delete_corrupted_clipboard_button">删除</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_title">剪切板记录已停用</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;要保存剪切板项目，你可以启用剪切板记录。此功能将保留最多&lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt;个项目，有效期为&lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt;天 (已固定项目除外)。你可以在设置里进行配置。&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_enable_clipboard_history_button">启用剪切板记录</string>
+  <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
+  <string name="action_clipboard_manager_error_app_image_insertion_unsupported">应用不支持插入图片</string>
+  <string name="action_clipboard_manager_settings_title">剪切板管理器设置</string>
+  <string name="action_clipboard_manager_settings_hours_to_keep_clips">保留未固定剪切项的时间</string>
+  <string name="action_clipboard_manager_settings_maximum_clips">未固定剪切项的保留数量</string>
+  <string name="action_clipboard_manager_settings_save_sensitive_clips">保存敏感项</string>
+  <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">如果启用此功能，将会保存来自密码管理器、无痕窗口等处的项目</string>
+  <string name="action_clipboard_manager_settings_list_layout">使用垂直列表而非网格布局</string>
+  <string name="action_clipboard_manager_settings_show_pinned_above_others">将固定项置顶</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">在建议栏显示最近复制的内容</string>
+  <!-- For keyboard modes action -->
+  <string name="action_keyboard_modes_title">键盘模式</string>
+  <string name="action_keyboard_modes_go_back">返回</string>
+  <string name="action_keyboard_modes_resize_keyboard">调整键盘大小</string>
+  <!-- This string must be super short (below 10 chars if possible). The title for standard QWERTYUIOP keyboard mode, filling full screen width. -->
+  <string name="action_keyboard_modes_standard">标准</string>
+  <!-- This string must be super short (below 10 chars if possible). The title for one-handed QWERTYUIOP keyboard mode, filling 2/3 screen width on one side -->
+  <string name="action_keyboard_modes_one_handed">单手</string>
+  <!-- This string must be super short (below 10 chars if possible). The title for split QWERT - - YUIOP keyboard mode, with gap in middle -->
+  <string name="action_keyboard_modes_split">分割</string>
+  <!-- This string must be super short (below 10 chars if possible). The title for free-form draggable and resizable QWERTYUIOP keyboard mode. -->
+  <string name="action_keyboard_modes_floating">悬浮</string>
+  <!-- This string must be super short (below 10 chars if possible) -->
+  <string name="action_keyboard_modes_resizing_reset_size">重置</string>
+  <!-- This string must be super short (below 10 chars if possible) -->
+  <string name="action_keyboard_modes_resizing_apply_new_size">应用</string>
+  <!-- For Font Typer action -->
+  <string name="action_fonttyper_title">字体样式</string>
+  <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
+  <string name="action_fonttyper_app_unsupported_warning">此应用可能不支持插入图片，这个功能可能不起效。</string>
+  <string name="action_fonttyper_select_a_preset">选择预设</string>
+  <!-- Abstract, fragmented orange characters on a black background, resembling an alien script -->
+  <string name="action_fonttyper_preset_title_scratch">Scratch</string>
+  <!-- Comic book style text: bold, italicized yellow-orange letters with a thick shadow, looking 3d -->
+  <string name="action_fonttyper_preset_title_superhero">超人</string>
+  <!-- Large, bold 3d white letters in a powerful cinematic perspective -->
+  <string name="action_fonttyper_preset_title_dramatictext">戏剧文本</string>
+  <!-- Pink candy-like cursive text -->
+  <string name="action_fonttyper_preset_title_candy">糖果</string>
+  <!-- Rainbow colored text with a skewed shadow -->
+  <string name="action_fonttyper_preset_title_rainbow">彩虹</string>
+  <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
+  <string name="action_fonttyper_preset_title_horizon">地平线</string>
+  <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
+  <string name="action_fonttyper_preset_title_opening_crawl">片头滚字</string>
+  <string name="action_fonttyper_finish">完成</string>
+  <!-- Keyboard action kinds -->
+  <string name="action_kind_action_key">操作键</string>
+  <string name="action_kind_pinned_key">固定操作项</string>
+  <string name="action_kind_favorites">最喜欢的操作项</string>
+  <string name="action_kind_more">更多操作项</string>
+  <string name="action_kind_disabled">隐藏的操作项</string>
+  <!-- Keyboard themes -->
+  <string name="theme_default_dark">深色模式</string>
+  <string name="theme_default_light">浅色模式</string>
+  <string name="theme_amoled_dark">AMOLED 深紫色</string>
+  <string name="theme_classic_dark">AOSP Material 深色</string>
+  <string name="theme_classic_light">AOSP Material 浅色</string>
+  <string name="theme_vi">FUTO VI 主题</string>
+  <string name="theme_deepsea_dark">深海深色</string>
+  <string name="theme_deepsea_light">深海浅色</string>
+  <string name="theme_emerald">翡翠</string>
+  <string name="theme_gradient1">梯度 1</string>
+  <string name="theme_gradient2">梯度 2</string>
+  <string name="theme_rainbow">彩虹</string>
+  <string name="theme_snowfall">落雪</string>
+  <string name="theme_steel_gray">钢灰色</string>
+  <string name="theme_sunflower">向日葵</string>
+  <string name="theme_cotton_candy">棉花糖</string>
+  <string name="theme_hotdog">热狗</string>
+  <string name="theme_high_contrast_yellow">高对比度黄色</string>
+  <string name="theme_dev">建筑主题</string>
+  <string name="theme_dynamic_system">动态自动</string>
+  <string name="theme_dynamic_dark">动态深色</string>
+  <string name="theme_dynamic_light">动态浅色</string>
+  <!-- Auto update strings (note: the auto updater is currently inactive) -->
+  <string name="autoupdater_service_title">更新检查服务</string>
+  <string name="autoupdater_update_available_title">有新更新可用</string>
+  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;一个更新可用 (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;)。点击下载&lt;/string&gt;</string>
+  <string name="autoupdater_dismiss_update">无视</string>
+  <string name="autoupdater_perform_update">更新</string>
+  <!-- These strings can appear in the keyboard itself -->
+  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;将单词 \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; 加入黑名单，使其不会再被建议？&lt;/string&gt;</string>
+  <!-- Must be fairly short -->
+  <string name="keyboard_suggest_add_word_to_blacklist">黑名单</string>
+  <!-- Must be fairly short -->
+  <string name="keyboard_suggest_disable_emojis">关闭表情建议</string>
+  <!-- Must be fairly short -->
+  <string name="keyboard_version_status">阿尔法</string>
+  <string name="keyboard_switch_keyboard">切换键盘</string>
+  <string name="keyboard_language_settings">设置</string>
+  <string name="keyboard_actionbar_manual_update_check_notice">请单击检查更新，或在设置内检查</string>
+  <!--
+    Talkback descriptions (screen readers)
+
+    Expands the action bar above the keyboard
+  -->
+  <string name="keyboard_actionbar_expand_actions_talkback">打开操作栏</string>
+  <!-- Dismisses/closes an important notice (usually the update check notice) -->
+  <string name="keyboard_actionbar_dismiss_important_notice_talkback">关闭</string>
+  <!--
+    When an action window is opened, but it's not docked above keyboard, a back button is shown
+    to close the window and return to the keyboard, this is the talkback description for it
+  -->
+  <string name="keyboard_actionbar_return_from_action_window_talkback">返回</string>
+  <!--
+    When an action window is opened, but it's not docked above keyboard, this button allows the
+    user to dock it above the keyboard, showing the keyboard below the action window
+  -->
+  <string name="keyboard_actionbar_dock_action_window_above_keyboard_talkback">显示键盘</string>
+  <!--
+    When an action window is opened and docked, an X button is shown to close the action window
+    This is the talkback description for it
+  -->
+  <string name="keyboard_actionbar_close_docked_action_window_talkback">关闭</string>
+  <!--
+    When an action window is opened and docked, a down arrow allows the user to collapse it back
+    into the keyboard, undocking it from above the keyboard.
+  -->
+  <string name="keyboard_actionbar_undock_action_window_collapse_into_keyboard_talkback">折叠</string>
+  <!-- Payment screen -->
+  <string name="payment_screen_short_title">支付</string>
+  <string name="payment_screen_title">为FUTO Keyboard支付</string>
+  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;你已经使用FUTO Keyboard&lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt;天了。若你觉得这个软件十分好用，请考虑通过支付支持FUTO软件的后续开发。&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1_alt">感谢你试用FUTO Keyboard！如果你觉得这款软件十分不错，请考虑通过支付支持FUTO软件的后续开发。</string>
+  <string name="payment_screen_sales_paragraph_2">FUTO致力于打造优质软件，绝不侵犯用户权益。本应用绝不会向您展示广告或收集您的个人数据。</string>
+  <string name="payment_screen_sales_point_development_title">可持续开发</string>
+  <string name="payment_screen_sales_point_development_body">FUTO的使命是让开源软件和非恶意软件的商业实践成为项目及其开发者的可持续收入来源。因此，我们支持用户实际为软件付费。</string>
+  <string name="payment_screen_sales_point_privacy_title">对隐私的承诺</string>
+  <string name="payment_screen_sales_point_privacy_body">该应用绝不会向您展示广告或出售您的数据。我们不从事此类业务。</string>
+  <string name="payment_screen_error_build_unsupported_payment">此版本不支持支付功能</string>
+  <string name="payment_screen_already_paid_title">已经支付了？</string>
+  <string name="payment_screen_already_paid_body">如果你已经为FUTO Keyboard或FUTO Voice Input支付，点击下方。</string>
+  <string name="payment_screen_already_paid_button">我已经支付</string>
+  <string name="payment_screen_already_paid_confirmation">确认你的选择</string>
+  <string name="payment_screen_already_paid_confirmation_body">你真的确定你要确认你已付款吗？一旦确认，你将不会收到任何关于支付的请求。</string>
+  <string name="payment_screen_already_paid_confirmation_confirm">我已经付款了</string>
+  <string name="payment_screen_already_paid_confirmation_cancel">取消</string>
+  <string name="payment_screen_set_reminder_title">还没有准备好付款？</string>
+</resources>

@@ -140,6 +140,7 @@
   <string name="theme_snowfall">Nevicata</string>
   <string name="theme_steel_gray">Grigio Acciaio</string>
   <string name="theme_sunflower">Girasole</string>
+  <string name="theme_cotton_candy">Zucchero filato</string>
   <string name="theme_hotdog">Hot Dog</string>
   <string name="theme_high_contrast_yellow">Giallo ad Alto Contrasto</string>
   <string name="theme_dev">Tema Costruzione</string>
@@ -162,6 +163,8 @@
   <string name="keyboard_switch_keyboard">Cambia Tastiera</string>
   <string name="keyboard_language_settings">Impostazioni</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Toccare per verificare la presenza di aggiornamenti o controllare nelle impostazioni</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Nessun dizionario installato, tocca per scaricarlo?</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -316,15 +319,28 @@
   <string name="file_kind_transformer_model">Modello del Trasformatore</string>
   <string name="file_kind_dictionary">Dizionario</string>
   <string name="file_kind_invalid_file">File non valido</string>
+  <string name="file_kind_cfg_backup">Backup della configurazione</string>
   <string name="resource_importer_import_title">Importa - %1$s</string>
   <string name="resource_importer_error_wordlist_1">Errore: Questo file sembra essere un elenco di parole di origine (_wordlist.combined) invece di un file dizionario compilato (.dict).</string>
   <string name="resource_importer_error_wordlist_2">Scarica il file del dizionario compilato, non l\'elenco di parole. Se hai creato tu stesso questo elenco di parole, compila esternamente utilizzando dicttool.</string>
   <string name="resource_importer_error_invalid_fiile">Errore: impossibile riconoscere questo file. Potrebbe non essere valido o potrebbe essere danneggiato. Prova a scaricarlo nuovamente o prova con un altro file.</string>
   <string name="resource_importer_cancel_button">Annulla</string>
+  <string name="resource_importer_import_button">Importa</string>
   <string name="resource_importer_file_info">Informazioni sul file: %1$s</string>
   <string name="resource_importer_importing">Importazione per lingua: %1$s</string>
+  <string name="resource_importer_importing_cfg">Importazione della configurazione… Non chiudere questo menu finché il processo non sarà stato completato (da 5 a 10 secondi)</string>
   <string name="resource_importer_select_language">Seleziona la lingua per la quale importare:</string>
   <string name="resource_importer_warning_language_missing">Questo file sembra essere destinato a una lingua (%1$s) che non è abilitata nelle impostazioni</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Vuoi davvero importare questo backup di configurazione? Questo sostituirà tutte le tue impostazioni, il dizionario personale (a livello di sistema), le parole apprese del dizionario, tutte le risorse importate e altro ancora. In caso di dubbi, esegui un altro backup prima di procedere.</string>
+  <string name="resource_importer_warning_cfg_backup_newer_version">Questo backup di configurazione è stato creato da una versione più recente della Tastiera FUTO e potrebbe non essere importato correttamente. Prova prima ad aggiornare la Tastiera FUTO.</string>
+  <string name="settings_export_configuration_title">Backup delle impostazioni</string>
+  <string name="settings_export_configuration">Esportazione della configurazione</string>
+  <string name="settings_export_configuration_subtitle">Esegui il backup di tutte le tue impostazioni, degli appunti, delle parole apprese, delle risorse e altro ancora.</string>
+  <string name="settings_export_configuration_exporting">Esportazione della configurazione…</string>
+  <string name="settings_export_configuration_exporting_text">Si prega di non chiudere questo menu finché il processo non è completato (da 5 a 10 secondi)</string>
+  <string name="settings_import_configuration">Importa configurazione</string>
+  <string name="settings_import_configuration_subtitle">Se hai esportato la tua configurazione in precedenza, puoi reimportarla qui.</string>
+  <string name="settings_import_export_tags">backup, ripristino, salvataggio, caricamento, esportazione, importazione, trasferimento dispositivo</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Modifica Azioni</string>
   <string name="action_editor_subtitle">Modifica le azioni preferite, le azioni aggiunte ai preferiti e il tasto azione accanto alla barra spaziatrice</string>
@@ -333,8 +349,198 @@
   <string name="action_editor_error_more_than_one_action_key">Assegna solo un tasto funzione. Non è possibile assegnare più di un\'azione al tasto funzione.</string>
   <string name="action_editor_warning_too_many_pinned">Si prega di considerare la possibilità di aggiungere meno azioni. La barra dei suggerimenti dovrà essere ridotta per poter contenere tutte queste azioni.</string>
   <string name="action_editor_add_next_action">Aggiungi prossimo</string>
+  <!-- Action settings -->
+  <string name="action_settings_title">Azioni</string>
+  <string name="action_settings_quick_options_title">Opzioni rapide</string>
+  <string name="action_settings_quick_option_enable_action_key">Abilita tasto azione</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Mostra un tasto a sinistra della barra spaziatrice per accedere rapidamente a un\'azione. Abilitando questa opzione verrà visualizzato un tasto emoji, ma è possibile personalizzarlo in “Modifica azioni“</string>
+  <string name="action_settings_quick_option_language_switch_key">Tasto cambio lingua</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Sostituisci il tasto emoji con un tasto per cambiare lingua. Vai su “Modifica azioni” per aggiungere qualcos\'altro.</string>
+  <string name="action_settings_action_settings">Impostazioni di azione</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Ridimensiona Tastiera</string>
+  <string name="size_settings_subtitle2">Cambia le dimensioni della tastiera, rendila utilizzabile con una sola mano, mobile, divisa</string>
   <string name="size_settings_resize_tip">Tocca il pulsante \"Ridimensiona tastiera\" per ridimensionarla.</string>
   <string name="size_settings_keyboard_modes_tip">Puoi accedervi ovunque con l\'azione Modalità tastiera:</string>
+  <string name="size_settings_keyboard_modes_portrait_landscape_tip">Le dimensioni e la modalità vengono memorizzate separatamente per verticale e orizzontale.</string>
+  <string name="size_settings_reset">Ripristina le impostazioni delle dimensioni</string>
+  <string name="size_settings_reset_subtitle">Tocca per ripristinare tutte le dimensioni e le modalità predefinite, sia per il formato verticale che per quello orizzontale</string>
+  <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
+  <string name="morekey_settings_title">Pressione prolungata dei tasti &amp; barra spaziatrice</string>
+  <string name="morekey_settings_subtitle">Configura la durata della pressione prolungata, come ordinare lettere/simboli e il comportamento della barra spaziatrice e del tasto di cancellazione.</string>
+  <string name="morekey_settings_layout">Disposizione dei tasti a pressione prolungata</string>
+  <string name="morekey_settings_reset">Ripristina impostazioni predefinite</string>
+  <string name="morekey_settings_move_kind_up">Sposta verso l\'alto</string>
+  <string name="morekey_settings_move_kind_down">Sposta verso il basso</string>
+  <string name="morekey_settings_move_kind_up_to_top">Sposta in alto</string>
+  <string name="morekey_settings_move_kind_down_to_bottom">Sposta in basso</string>
+  <string name="morekey_settings_kind_position">Posizione %1$s di %2$s</string>
+  <string name="morekey_settings_active">Attivo</string>
+  <string name="morekey_settings_inactive">Non attivo</string>
+  <string name="morekey_settings_reactivate">Riattiva</string>
+  <string name="morekey_settings_disable">Disattiva</string>
+  <string name="morekey_settings_keys">Tasti a pressione prolungata</string>
+  <string name="morekey_settings_show_hints">Mostra suggerimenti</string>
+  <string name="morekey_settings_show_hints_tags">caratteri aggiuntivi, tasti alt, simboli, tasti popup</string>
+  <string name="morekey_settings_duration">Durata della pressione prolungata</string>
+  <string name="morekey_settings_duration_subtitle">Per quanto tempo un tasto deve essere premuto per essere considerato una pressione prolungata</string>
+  <string name="morekey_settings_backspace_behavior">Comportamento del tasto Backspace quando si tiene premuto o si scorre</string>
+  <string name="morekey_settings_backspace_behavior_delete_chars">Elimina caratteri</string>
+  <string name="morekey_settings_backspace_behavior_delete_words">Elimina parole intere</string>
+  <string name="morekey_settings_space_behavior">Comportamento della barra spaziatrice</string>
+  <string name="morekey_settings_space_behavior_swipe_cursor">Lo scorrimento sposta il cursore, la pressione prolungata cambia la lingua</string>
+  <string name="morekey_settings_space_behavior_swipe_lang">Lo scorrimento cambia la lingua, la pressione prolungata sposta il cursore</string>
+  <string name="morekey_settings_space_behavior_only_cursor">Lo scorrimento e la pressione prolungata spostano solo il cursore</string>
+  <!-- Types of morekeys that can be configured, and examples of them -->
+  <string name="morekey_settings_kind_numbers">Numeri</string>
+  <string name="morekey_settings_kind_numbers_example">ad es. [1] su [q]</string>
+  <string name="morekey_settings_kind_language_keys">Tasti di lingua</string>
+  <!-- This example can be adjusted per language for better understanding -->
+  <string name="morekey_settings_kind_language_keys_example">ad es. [ñ] su [n] in Spagnolo</string>
+  <string name="morekey_settings_kind_symbols">Simboli</string>
+  <string name="morekey_settings_kind_symbols_example">ad es. [@] su [a]</string>
+  <string name="morekey_settings_kind_actions">Azioni rapide</string>
+  <string name="morekey_settings_kind_actions_example">ad es. [Copia] su [c]</string>
+  <string name="morekey_settings_kind_misc_common">Lettere varie da lingue comuni</string>
+  <string name="morekey_settings_kind_misc_common_example">ad es. [ß] su [s] in tutte le lingue con alfabeto latino</string>
+  <!-- typing settings -->
+  <string name="typing_settings_title">Preferenze di digitazione</string>
+  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
+  <string name="typing_settings_swipe">Digitazione a scorrimento (alpha)</string>
+  <string name="typing_settings_swipe_subtitle">Consenti di scorrere da un tasto all\'altro per scrivere le parole.</string>
+  <string name="typing_settings_suggest_emojis">Suggerimenti emoji</string>
+  <string name="typing_settings_suggest_emojis_subtitle">Suggerisci emoji mentre scrivi</string>
+  <string name="typing_settings_vibration_strength">Vibrazione</string>
+  <string name="typing_settings_keypress_sound_volume">Volume del suono</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">L\'impostazione del volume potrebbe non avere alcun effetto su alcune versioni di Android.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Il suono non verrà riprodotto se la modalità suoneria è impostata su silenzioso o vibrazione.</string>
+  <string name="typing_settings_enable_clipboard_history">Cronologia degli appunti</string>
+  <string name="typing_settings_enable_clipboard_history_tags">copia, incolla</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Elimina il testo incollato/inserito con il tasto backspace</string>
+  <string name="typing_settings_revert_correction_on_backspace">Annulla la correzione automatica con il tasto backspace</string>
+  <!-- Automatic space insertion -->
+  <string name="typing_settings_auto_space_mode">Modalità spazi automatici</string>
+  <!-- Misc keyboard settings -->
+  <string name="keyboard_settings_title">Tastiera</string>
+  <string name="keyboard_settings_show_number_row">Mostra numero di riga</string>
+  <string name="keyboard_settings_show_number_row_subtitle">Quando è attiva, la riga dei numeri viene visualizzata nella parte superiore della tastiera nei layout supportati</string>
+  <string name="keyboard_settings_show_arrow_row">Mostra tasti freccia</string>
+  <string name="keyboard_settings_show_arrow_row_subtitle">Quando è attiva, la riga dei tasti freccia viene visualizzata nella parte inferiore della tastiera</string>
+  <string name="keyboard_settings_extra_layouts">Layout aggiuntivi</string>
+  <string name="keyboard_settings_extra_layouts_subtitle">Configura layout aggiuntivi nella schermata delle lingue</string>
+  <string name="keyboard_settings_show_suggestion_row">Mostra barra azioni/suggerimenti</string>
+  <string name="keyboard_settings_show_suggestion_row_subtitle">Mostra la barra contenente i suggerimenti. Si raccomanda di mantenerla abilitata</string>
+  <string name="keyboard_settings_inline_autofill">Riempimento automatico in linea</string>
+  <string name="keyboard_settings_inline_autofill_subtitle">Visualizza i suggerimenti di compilazione automatica e risposta automatica del gestore di password (forniti dall\'app) nella barra dei suggerimenti</string>
+  <string name="keyboard_settings_period_key_subtitle">Scorri il tasto punto per inserire rapidamente i simboli più comuni</string>
+  <string name="keyboard_settings_number_row_title">Numero di riga</string>
+  <string name="keyboard_settings_number_row_style">Stile del numero di riga</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Compatto</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Tasto</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Utilizza sempre i numeri occidentali</string>
+  <!-- misc titles -->
+  <string name="settings_keyboard_typing_title">Tastiera &amp; Digitazione</string>
+  <!-- Theme, as in visual style -->
+  <string name="theme_settings_title">Tema</string>
+  <string name="theme_settings_key_borders">Bordi dei tasti</string>
+  <string name="dev_settings_title">Impostazioni sviluppatore</string>
+  <!-- Voice input settings menu -->
+  <string name="voice_input_settings_title">Input Vocale</string>
+  <string name="voice_input_settings_builtin_disabled_notice">L\'input vocale integrato è disattivato!</string>
+  <string name="voice_input_settings_disable_builtin_voice_input">Disattiva l\'input vocale integrato</string>
+  <string name="voice_input_settings_disable_builtin_voice_input_subtitle">Utilizzare l\'input vocale fornito da un\'app esterna</string>
+  <string name="voice_input_settings_indication_sounds">Suoni di indicazione</string>
+  <string name="voice_input_settings_indication_sounds_subtitle">Riproduci un breve suono all\'avvio e all\'annullamento</string>
+  <string name="voice_input_settings_verbose_progress_subtitle">Visualizza informazioni aggiuntive, come il microfono utilizzato</string>
+  <string name="voice_input_settings_use_bluetooth_mic">Preferisci il microfono Bluetooth</string>
+  <string name="voice_input_settings_use_bluetooth_mic_subtitle">Potrebbe verificarsi un ritardo aggiuntivo nell\'avvio della registrazione poiché è necessario negoziare la connessione Bluetooth SCO</string>
+  <string name="voice_input_settings_audio_focus_subtitle">Metti in pausa video/musica quando viene attivato l\'input vocale</string>
+  <string name="voice_input_settings_suppress_symbols">Sopprimi i simboli</string>
+  <string name="voice_input_settings_suppress_symbols_subtitle">Impedisci all\'input vocale di produrre simboli</string>
+  <string name="voice_input_settings_long_form">Input vocale esteso</string>
+  <string name="voice_input_settings_long_form_subtitle">Se disabilitato, l\'input vocale si interromperà automaticamente dopo 30 secondi.</string>
+  <string name="voice_input_settings_autostop_vad">Arresta automaticamente se c\'è silenzio</string>
+  <string name="voice_input_settings_autostop_vad_subtitle">Arresta automaticamente quando viene rilevato il silenzio. Potrebbe essere necessario arrestare manualmente la riproduzione se il rumore di fondo è eccessivo.</string>
+  <string name="voice_input_settings_change_models">Modelli</string>
+  <string name="voice_input_settings_change_models_subtitle">Per cambiare i modelli, visita il menu Lingue &amp; Modelli</string>
+  <!-- Prediction menu -->
+  <string name="prediction_settings_title">Previsione del testo</string>
+  <string name="prediction_settings_transformer_finetuning_subtitle">Potrebbe scaricare la batteria se abilitata! Questa funzione è in attesa di ulteriori sviluppi</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Queste impostazioni sono sperimentali e rilevanti solo per l\'inglese. Non hanno alcun effetto sulle altre lingue.</string>
+  <string name="prediction_settings_smart_keyhit_detection_subtitle">Utilizza il dizionario per determinare i tasti successivi rilevanti e ne aumenta l\'area di attivazione. L\'aumento viene evitato dopo un backspace</string>
+  <string name="prediction_settings_word_blacklist">Lista nera delle parole</string>
+  <string name="prediction_settings_word_blacklist_add">Aggiungi alla lista nera</string>
+  <string name="prediction_settings_word_blacklist_none">Non ci sono parole nella lista nera.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Visualizza e modifica le parole nella lista nera</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Clicca qui per visualizzare l\'elenco dei suggerimenti nella lista nera, aggiungere o rimuovere voci</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Elimina parola</string>
+  <!-- Help & feedback menu -->
+  <string name="help_menu_title">Aiuto &amp; Feedback</string>
+  <string name="help_menu_version_name">Nome della versione: %1$s</string>
+  <string name="help_menu_version_code">Codice della versione: %1$s</string>
+  <string name="help_menu_version_tip">Vogliamo sentire la tua opinione! Se stai segnalando un problema, la tua versione potrebbe essere pertinente: v%1$s</string>
+  <string name="help_menu_website">Sito web FUTO</string>
+  <string name="help_menu_website_subtitle">Impara di più su di noi e sulla nostra filosofia</string>
+  <string name="help_menu_website_tags">download, app, input vocale</string>
+  <string name="help_menu_documentation">Documentazione</string>
+  <string name="help_menu_documentation_subtitle">Scopri di più sulle caratteristiche e le capacità della tastiera</string>
+  <string name="help_menu_discord">Server Discord</string>
+  <string name="help_menu_discord_subtitle">Vuoi parlare ma non ti piace Zulip? Chatta qui</string>
+  <string name="help_menu_futo_chat">Chat di FUTO (Zulip)</string>
+  <string name="help_menu_futo_chat_subtitle">Vuoi parlare ma non ti piace Discord? Chatta qui</string>
+  <string name="help_menu_github_subtitle">Hai una richiesta specifica su un bug o una funzionalità? Pubblica qui</string>
+  <string name="help_menu_email">Email keyboard@futo.org</string>
+  <string name="help_menu_email_subtitle">Feedback privato, aiuto o non usi GitHub? Scrivici un\'e-mail</string>
+  <!-- Setup configuration -->
+  <string name="setup_step_1">Configurazione - Fase 1</string>
+  <string name="setup_step_2">Configurazione - Fase 2</string>
+  <string name="setup_step_3">Configurazione - Fase 3</string>
+  <string name="setup_welcome_text">Benvenuto alla tastiera FUTO (alpha)! Questo prodotto è ancora in fase di sviluppo e non è ancora completato. Apprezziamo la tua pazienza e la tua comprensione.\n\nPer iniziare, abilita la tastiera FUTO come metodo di input.</string>
+  <string name="setup_open_input_settings">Apri le impostazioni del metodo di input</string>
+  <string name="setup_warning_multiple_versions">Attenzione: sembra che tu abbia installato sia la versione del Play Store che quella Standalone. Ti consigliamo di installarne solo una</string>
+  <string name="setup_active_input_method">Seleziona la tastiera FUTO come metodo di input attivo.</string>
+  <string name="setup_switch_input_methods">Cambia metodo di input</string>
+  <!-- Credits menu -->
+  <string name="credits_menu_title">Crediti</string>
+  <string name="credits_menu_header_text">Grazie a queste persone per avere contribuito a rendere Tastiera FUTO un\'app fantastica!</string>
+  <string name="credits_menu_team_translators_title">Traduttori</string>
+  <string name="credits_menu_team_keyboard_layouts_title">Collaboratori ai layout</string>
+  <string name="credits_menu_team_code_title">Collaboratori al codice</string>
+  <string name="credits_menu_team_third_party_libraries_title">Codice di terze parti</string>
+  <string name="credits_menu_nonaffiliation_notice">Gli autori sopra elencati non sono affiliati a noi e non necessariamente ci sostengono o ci promuovono. La loro inclusione non implica alcuna affiliazione o approvazione.</string>
+  <string name="credits_menu_contribute_translations_button">Aiuta a tradurre l\'app</string>
+  <string name="credits_menu_contribute_keyboard_layouts_button">Contribuisci ai layout</string>
+  <string name="credits_menu_contribute_code_button">Contribuisci al codice</string>
+  <string name="credits_menu_project_url_link">URL del progetto</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Impostazioni specifiche della lingua</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Impostazioni per input giapponese</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Disabilita il passaggio tra le vocali premendo ripetutamente i tasti (input Keitai)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Usa lo spazio a metà larghezza</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Usa sempre lo spazio a metà larghezza</string>
+  <!-- Advanced parameters, these are only really relevant for English -->
+  <string name="prediction_settings_transformer_advanced_params">Parametri avanzati</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Le opzioni seguenti sono sperimentali e potrebbero essere rimosse o modificate in futuro in base a cambiamenti nel funzionamento interno dell\'app. La modifica di questi valori potrebbe avere un impatto negativo sulla tua esperienza.
+
+Nota: queste riguardano solo la lingua inglese</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Un valore più basso renderà il comportamento della correzione automatica più simile a quello della tastiera AOSP standard, mentre un valore più alto la renderà più dipendente dalla rete neurale
+Il valore predefinito è %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">sempre BinaryDictionary</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Soglia di correzione automatica</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Una soglia più bassa eseguirà la correzione automatica più spesso (e correggerà più spesso in modo errato), mentre una soglia più alta eseguirà la correzione automatica meno spesso (e correggerà meno spesso in modo errato).
+Il valore predefinito è %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Errore: la scorciatoia non può iniziare con un simbolo</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">File</string>
+  <string name="personal_dictionary_import_additional_file">Importa</string>
+  <string name="personal_dictionary_words_list_header">Parole</string>
+  <string name="personal_dictionary_cancel_action">Annulla</string>
+  <string name="personal_dictionary_delete_additional_file">Eliminare il file del dizionario extra?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s sarà cancellato</string>
 </resources>

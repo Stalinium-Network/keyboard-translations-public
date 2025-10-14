@@ -87,6 +87,7 @@
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Guardar elementos sensibles</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Si es habilitado, se guardarán elementos de administradores de contraseñas, páginas en incógnito, etc</string>
   <string name="action_clipboard_manager_settings_list_layout">Usar lista vertical en vez de cuadrícula</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">Muestra el texto copiado recientemente en la barra de sugerencias</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Modos de Teclado</string>
   <string name="action_keyboard_modes_go_back">Regresar</string>
@@ -173,6 +174,8 @@
     Expands the action bar above the keyboard
   -->
   <string name="keyboard_actionbar_expand_actions_talkback">Abrir acciones</string>
+  <!-- Collapses the action bar (same element as above, but when action bar is open) -->
+  <string name="keyboard_actionbar_collapse_actions_talkback">Cerrar barra de acciones</string>
   <!-- Dismisses/closes an important notice (usually the update check notice) -->
   <string name="keyboard_actionbar_dismiss_important_notice_talkback">Cerrar</string>
   <!--
@@ -258,6 +261,16 @@
   <string name="settings_external_model_name">Modelo importado externamente</string>
   <string name="settings_check_for_updates_manually">Comprobar actualizaciones manualmente</string>
   <string name="settings_update_available">Actualización Disponible</string>
+  <!--
+    May be translated as "Start", "All", etc. This is the starting menu where all settings live.
+    Usually the string `english_ime_settings` is used instead, but this title is used in search
+    results.
+  -->
+  <string name="settings_home_title">Inicio</string>
+  <string name="settings_search_menu_title">Buscar</string>
+  <string name="settings_search_enter_your_search">Introduce un término de búsqueda…</string>
+  <string name="settings_search_no_options_found">No se encontraron resultados</string>
+  <string name="misc_settings_title">Misceláneos</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Idiomas y Modelos</string>
   <string name="language_settings_add_language_button">Agregar idioma</string>
@@ -270,6 +283,7 @@
   <string name="language_settings_add_layout_for_this_language">Agregar Diseño de Teclado</string>
   <string name="language_settings_enable_multilingual_typing_for_this_language">Escritura Multilingüe</string>
   <string name="language_settings_remove_this_language">Eliminar Idioma</string>
+  <string name="language_settings_manage_languages_title">Administrar idiomas y distribuciones</string>
   <string name="language_settings_resource_imported_indicator">(Importado)</string>
   <string name="language_settings_resource_unsupported_indicator">(No Compatible)</string>
   <string name="language_settings_resource_builtin_dictionary_name">Diccionario Incorporado</string>
@@ -350,8 +364,11 @@
   <string name="morekey_settings_subtitle">Configura la duración de la pulsación larga, cómo ordenar letras/símbolos y el comportamiento de la barra espaciadora y la tecla de retroceso.</string>
   <string name="morekey_settings_layout">Diseño de teclas de pulsación larga</string>
   <string name="morekey_settings_reset">Restablecer a predeterminado</string>
+  <string name="morekey_settings_move_kind_up">Subir</string>
+  <string name="morekey_settings_move_kind_down">Bajar</string>
   <string name="morekey_settings_active">Activo</string>
   <string name="morekey_settings_inactive">Inactivo</string>
+  <string name="morekey_settings_reactivate">Reactivar</string>
   <string name="morekey_settings_disable">Desactivar</string>
   <string name="morekey_settings_keys">Teclas de Pulsación Larga</string>
   <string name="morekey_settings_show_hints">Mostrar pistas</string>
@@ -386,6 +403,7 @@
   <string name="typing_settings_suggest_emojis_subtitle">Sugerir emojis mientras escribes</string>
   <string name="typing_settings_vibration_strength">Vibración</string>
   <string name="typing_settings_vibration_strength_default">Predeterminado</string>
+  <string name="typing_settings_keypress_sound_volume_default">Predeterminado</string>
   <string name="typing_settings_enable_clipboard_history">Historial del Portapapeles</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Modo de espacios automáticos</string>
@@ -401,6 +419,10 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Mostrar la barra que contiene sugerencias. Se recomienda mantener habilitada</string>
   <string name="keyboard_settings_inline_autofill">Autocompletar en línea</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Mostrar el autocompletado del administrador de contraseñas en la barra de sugerencias</string>
+  <string name="keyboard_settings_number_row_title">Fila de números</string>
+  <string name="keyboard_settings_number_row_style">Estilo de la fila de números</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Compacto</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Teclado y Escritura</string>
   <!-- Theme, as in visual style -->
@@ -440,11 +462,16 @@
   <string name="prediction_settings_word_blacklist">Lista Negra de Palabras</string>
   <string name="prediction_settings_word_blacklist_add">Agregar a la lista negra</string>
   <string name="prediction_settings_word_blacklist_none">No hay palabras en la lista negra.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Ver y editar palabras en lista negra</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Presiona aquí para ver la lista de sugerencias en lista negra, añadir o removerlas</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Remover palabra</string>
   <!-- Help & feedback menu -->
   <string name="help_menu_title">Ayuda y Comentarios</string>
   <string name="help_menu_version_name">Nombre de la Versión: %1$s</string>
   <string name="help_menu_version_code">Código de la Versión: %1$s</string>
   <string name="help_menu_version_tip">¡Queremos saber de ti! Si estás reportando un problema, tu versión puede ser relevante: v%1$s</string>
+  <string name="help_menu_website">Sitio web de FUTO</string>
+  <string name="help_menu_website_subtitle">Aprende más sobre nosotros y nuestra filosofía</string>
   <string name="help_menu_documentation">Documentación</string>
   <string name="help_menu_documentation_subtitle">Aprende más sobre las características y capacidades del teclado</string>
   <string name="help_menu_discord">Servidor de Discord</string>
@@ -479,4 +506,7 @@
   <string name="credits_menu_project_url_link">URL del proyecto</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Parámetros Avanzados</string>
+  <string name="personal_dictionary_import_additional_file">Importar</string>
+  <string name="personal_dictionary_words_list_header">Palabras</string>
+  <string name="personal_dictionary_cancel_action">Cancelar</string>
 </resources>

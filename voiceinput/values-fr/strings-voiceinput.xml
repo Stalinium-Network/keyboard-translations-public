@@ -35,4 +35,8 @@
   <string name="base_name">Multilingue-74 (par défaut)</string>
   <!-- Model name for the small model -->
   <string name="small_name">Multilingue-244 (lent)</string>
+  <!-- Indicates that a bluetooth mic is being used -->
+  <string name="using_bluetooth_mic">Utilise le microphone Bluetooth (%1$s)</string>
+  <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
+  <string name="using_built_in_mic">Utilise le microphone intégré (%1$s)</string>
 </resources>

@@ -74,6 +74,10 @@
   <string name="spoken_description_action_next">"Successivo"</string>
   <!-- Spoken description for the "Previous" action keyboard key. -->
   <string name="spoken_description_action_previous">"Precedente"</string>
+  <!-- Spoken description for the "To Numbers" keyboard key. -->
+  <string name="spoken_description_to_alt_0">Pagina 1</string>
+  <string name="spoken_description_to_alt_1">Pagina 2</string>
+  <string name="spoken_description_to_alt_2">Pagina 3</string>
   <!-- Spoken feedback after turning "Shift" mode on. -->
   <string name="spoken_description_shiftmode_on">"Maiusc attivo"</string>
   <!-- Spoken feedback after turning "Caps lock" mode on. -->
@@ -88,6 +92,8 @@
   <string name="spoken_description_mode_phone">"Modalità telefono"</string>
   <!-- Spoken feedback after changing to the shifted phone dialer (symbols) keyboard. -->
   <string name="spoken_description_mode_phone_shift">"Modalità simboli telefono"</string>
+  <!-- Spoken feedback after changing to the digits keyboard. -->
+  <string name="spoken_description_mode_digits">Modalità cifre</string>
   <!-- Spoken feedback when the keyboard is hidden. -->
   <string name="announce_keyboard_hidden">"Tastiera nascosta"</string>
   <!-- Spoken feedback when the keyboard mode changes. -->
@@ -172,4 +178,7 @@
   <string name="spoken_open_more_suggestions">"Sono disponibili suggerimenti alternativi"</string>
   <!-- Spoken descriptions when closing a more suggestions panel that has alternative suggested words. -->
   <string name="spoken_close_more_suggestions">"I suggerimenti alternativi vengono ignorati"</string>
+  <string name="quick_clip_content_obscured">Collega un auricolare per ascoltare i contenuti.</string>
+  <!-- Spoken description for the button to exit one-handed mode -->
+  <string name="one_handed_mode_exit">Esci dalla modalità con una sola mano</string>
 </resources>

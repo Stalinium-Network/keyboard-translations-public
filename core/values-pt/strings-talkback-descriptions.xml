@@ -74,6 +74,10 @@
   <string name="spoken_description_action_next">"Próximo"</string>
   <!-- Spoken description for the "Previous" action keyboard key. -->
   <string name="spoken_description_action_previous">"Anterior"</string>
+  <!-- Spoken description for the "To Numbers" keyboard key. -->
+  <string name="spoken_description_to_alt_0">Página 1</string>
+  <string name="spoken_description_to_alt_1">Página 2</string>
+  <string name="spoken_description_to_alt_2">Página 3</string>
   <!-- Spoken feedback after turning "Shift" mode on. -->
   <string name="spoken_description_shiftmode_on">"Shift ativado"</string>
   <!-- Spoken feedback after turning "Caps lock" mode on. -->
@@ -88,6 +92,8 @@
   <string name="spoken_description_mode_phone">"Modo de telefone"</string>
   <!-- Spoken feedback after changing to the shifted phone dialer (symbols) keyboard. -->
   <string name="spoken_description_mode_phone_shift">"Modo de símbolos do telefone"</string>
+  <!-- Spoken feedback after changing to the digits keyboard. -->
+  <string name="spoken_description_mode_digits">Modo de dígitos</string>
   <!-- Spoken feedback when the keyboard is hidden. -->
   <string name="announce_keyboard_hidden">"Teclado oculto"</string>
   <!-- Spoken feedback when the keyboard mode changes. -->
@@ -172,4 +178,19 @@
   <string name="spoken_open_more_suggestions">"Sugestões alternativas estão disponíveis"</string>
   <!-- Spoken descriptions when closing a more suggestions panel that has alternative suggested words. -->
   <string name="spoken_close_more_suggestions">"Sugestões alternativas foram descartadas"</string>
+  <!-- Spoken description when opening an action menu, such as emoji, text editor, theme picker -->
+  <string name="action_menu_opened">Modo %1$s</string>
+  <!-- Spoken description when closing an action menu, returning back to main keyboard -->
+  <string name="action_menu_closed">%1$s fechado</string>
+  <!-- Quick clipboard items appear in the suggestion bar after something was recently copied -->
+  <string name="quick_clip_full_string">Item rápido da área de transferência: “%s”. Toque duas vezes para colá-lo. Digite qualquer coisa para descartar.</string>
+  <string name="quick_clip_numeric_code">Item rápido de um código numérico extraído: “%s”. Toque duas vezes para colá-lo. Digite qualquer coisa para descartar.</string>
+  <string name="quick_clip_email_address">Item rápido de um endereço de e-mail extraído: “%s”. Toque duas vezes para colá-lo. Digite qualquer coisa para descartar.</string>
+  <string name="quick_clip_url">Item rápido de uma URL extraída: “%s”. Toque duas vezes para colá-la. Digite qualquer coisa para descartar.</string>
+  <string name="quick_clip_image">Item rápido de imagem da área de transferência. Toque duas vezes para colar a imagem. Digite qualquer coisa para descartar.</string>
+  <string name="quick_clip_content_obscured">Conecte um fone de ouvido para ouvir os conteúdos.</string>
+  <!-- Spoken description for the button to switch which hand the one-handed mode is on -->
+  <string name="one_handed_mode_switch_hand">Alterar a mão</string>
+  <!-- Spoken description for the button to exit one-handed mode -->
+  <string name="one_handed_mode_exit">Sair do modo de uma mão</string>
 </resources>
