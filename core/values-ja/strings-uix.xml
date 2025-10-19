@@ -135,6 +135,7 @@
   <string name="theme_default_dark">ダークモード</string>
   <string name="theme_default_light">ライトモード</string>
   <string name="theme_amoled_dark">AMOLED ダークパープル</string>
+  <string name="theme_catppuccin_mocha">キャットプチノ・モカ</string>
   <string name="theme_classic_dark">AOSP マテリアダーク</string>
   <string name="theme_classic_light">AOSP マテリアライト</string>
   <string name="theme_vi">FUTO VI テーマ</string>
@@ -434,6 +435,7 @@
   <string name="typing_settings_revert_correction_on_backspace">バックスペースで自動修正を元に戻す</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">自動スペースモード</string>
+  <string name="typing_settings_auto_space_mode_auto2">候補や句読点の直後にスペースを挿入</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">キーボード</string>
   <string name="keyboard_settings_show_number_row">数字行を表示</string>
@@ -562,4 +564,13 @@
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">自動修正しきい値</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">しきい値を低くすると自動修正がより頻繁に行われますが、その分、誤修正も増えます。逆にしきい値を高くすると自動修正が少なくなりますが、その分、誤修正も減ります。
 デフォルトは %1$s です。</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">エラー：ショートカットを記号で始めることはできません</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">ファイル</string>
+  <string name="personal_dictionary_import_additional_file">インポート</string>
+  <string name="personal_dictionary_words_list_header">単語</string>
+  <string name="personal_dictionary_cancel_action">キャンセル</string>
+  <string name="personal_dictionary_delete_additional_file">追加の辞書ファイルを削除しますか?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s は削除されます</string>
 </resources>
