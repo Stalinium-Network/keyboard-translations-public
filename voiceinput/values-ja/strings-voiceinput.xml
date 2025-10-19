@@ -39,4 +39,10 @@
   <string name="using_bluetooth_mic">Bluetooth マイクを使用中 (%1$s)</string>
   <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
   <string name="using_built_in_mic">内蔵マイク(%1$s)を使用中</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">モデルの読み込みに失敗しました。ファイルが破損しているか、不完全な可能性があります。デフォルト設定に戻すか、再度ダウンロードしてください。</string>
 </resources>

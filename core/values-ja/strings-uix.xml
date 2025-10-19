@@ -435,7 +435,10 @@
   <string name="typing_settings_revert_correction_on_backspace">バックスペースで自動修正を元に戻す</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">自動スペースモード</string>
-  <string name="typing_settings_auto_space_mode_auto2">候補や句読点の直後にスペースを挿入</string>
+  <string name="typing_settings_auto_space_mode_auto2">候補と句読点の直後にスペースを挿入</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">候補の直後にスペースを挿入</string>
+  <string name="typing_settings_auto_space_mode_legacy2">候補確定後、遅延したスペースを挿入（レガシー機能）</string>
+  <string name="typing_settings_auto_space_mode_none2">無効化（非推奨）</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">キーボード</string>
   <string name="keyboard_settings_show_number_row">数字行を表示</string>
@@ -473,6 +476,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">開始時とキャンセル時に短い音を再生します</string>
   <string name="voice_input_settings_verbose_progress">進行状況の詳細表示</string>
   <string name="voice_input_settings_verbose_progress_subtitle">使用中のマイクなどの追加情報を表示します</string>
+  <string name="voice_input_settings_use_personal_dict">音声入力用ユーザー辞書</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">音声入力でユーザー辞書を使用する</string>
   <string name="voice_input_settings_use_bluetooth_mic">Bluetooth マイクを優先する</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Bluetooth SCO 接続に時間がかかるため、録音の開始が遅れる場合があります</string>
   <string name="voice_input_settings_audio_focus">音声合焦（オーディオフォーカス）</string>
