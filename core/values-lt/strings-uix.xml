@@ -244,8 +244,8 @@
   <string name="payment_screen_aftersales_paragraph_2_pending">Jūsų mokėjimas vis dar laukia, tačiau jis turėtų būti apdorotas greitai.</string>
   <string name="payment_screen_aftersales_paragraph_3">Jei ką tik sumokėjote, jūsų mokėjimas gali dar būti apdorojamas, turėtumėte gauti el. laišką su daugiau informacijos.</string>
   <string name="payment_screen_payment_failed_title">Mokėjimo klaida</string>
-  <string name="payment_screen_payment_failed_body">Deja, jūsų mokėjimas nepavyko dėl vienos ar kitos priežasties. Prašome susisiekti su mumis, jei jums reikia pagalbos. Galite susisiekti su mumis adresu keyboard@futo.org, naudodami žemiau esantį mygtuką arba pasirinkdami „Atsiliepimai“ pagalbos skiltyje.</string>
-  <string name="payment_screen_payment_failed_body_unconfident">Gali būti, kad kilo problema su jūsų mokėjimu. Jei jis buvo sėkmingas, turėtumėte gauti el. laišką su licencijos raktu. Prašome susisiekti su mumis, jei jums reikia pagalbos. Galite susisiekti su mumis adresu keyboard@futo.org, naudodami žemiau esantį mygtuką arba pasirinkdami „Atsiliepimai“ pagrindiniame ekrane.</string>
+  <string name="payment_screen_payment_failed_body">Deja, jūsų mokėjimas nepavyko dėl vienos ar kitos priežasties. Prašome susisiekti su mumis, jei jums reikia pagalbos. Galite susisiekti su mumis adresu keyboard@futo.org, naudodami žemiau esantį mygtuką arba pasirinkdami „Pagalba“ pagalbos skiltyje.</string>
+  <string name="payment_screen_payment_failed_body_unconfident">Gali būti, kad kilo problema su jūsų mokėjimu. Jei jis buvo sėkmingas, turėtumėte gauti el. laišką su licencijos raktu. Prašome susisiekti su mumis, jei jums reikia pagalbos. Galite susisiekti su mumis adresu keyboard@futo.org, naudodami žemiau esantį mygtuką arba pasirinkdami „Pagalba“ pagrindiniame ekrane.</string>
   <string name="payment_screen_license_integrity_error">Nepavyko patvirtinti licencijos. Jei manote, kad tai klaida, prašome susisiekti su mumis.</string>
   <string name="payment_screen_continue_button">Tęsti</string>
   <string name="payment_unpaid_version_title">Neapmokėta FUTO klaviatūra</string>
@@ -290,7 +290,7 @@
   <string name="language_settings_select_language">Pasirinkite kalbą, kurią norite pridėti</string>
   <string name="language_settings_search">Ieškoti</string>
   <string name="language_settings_select_layout">Pasirinkite išdėstymą, kurį norite pridėti</string>
-  <string name="language_settings_warning_language_has_no_dict">Ši kalba neturi integruoto žodyno. Rekomenduojame atsisiųsti ir importuoti žodyną, kad gautumėte automatinį taisymą ir žodžių pasiūlymus.</string>
+  <string name="language_settings_warning_language_has_no_dict">Ši kalba neturi integruoto žodyno. Rekomenduojame atsisiųsti žodyną, kad veiktų automatinio taisymo ir žodžio pasiūlymų funkcija.</string>
   <string name="language_settings_resource_none">(Nėra)</string>
   <string name="language_settings_layouts_of_this_language">Klaviatūros išdėstymai</string>
   <string name="language_settings_add_layout_for_this_language">Pridėti klaviatūros išdėstymą</string>
@@ -476,6 +476,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Groti trumpą garsą pradėjus ir atšaukus</string>
   <string name="voice_input_settings_verbose_progress">Išsamus pažangos rodymas</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Rodyti papildomą informaciją, pvz., naudojamą mikrofoną</string>
+  <string name="voice_input_settings_use_personal_dict">Asmeninis žodynas balso įvesčiai</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Ar naudoti asmeninį žodyną balso įvesčiai</string>
   <string name="voice_input_settings_use_bluetooth_mic">Teikti pirmenybę „Bluetooth“ mikrofonui</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Gali būti papildomas vėlavimas pradedant įrašymą, nes reikia suderinti „Bluetooth SCO“ ryšį</string>
   <string name="voice_input_settings_audio_focus">Garso fokusas</string>
@@ -506,7 +508,7 @@
   <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Spauskite čia, kad peržiūrėti žodžių juodąjį sąrašą, pridėti arba pašalinti iš jo</string>
   <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Išimti žodį</string>
   <!-- Help & feedback menu -->
-  <string name="help_menu_title">Pagalba ir atsiliepimai</string>
+  <string name="help_menu_title">Pagalba</string>
   <string name="help_menu_version_name">Versijos pavadinimas: %1$s</string>
   <string name="help_menu_version_code">Versijos kodas: %1$s</string>
   <string name="help_menu_version_tip">Norime išgirsti jūsų nuomonę! Jei pranešate apie problemą, jūsų versija gali būti svarbi: v%1$s</string>
