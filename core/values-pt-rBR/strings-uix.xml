@@ -135,6 +135,7 @@
   <string name="theme_default_dark">Modo escuro</string>
   <string name="theme_default_light">Modo claro</string>
   <string name="theme_amoled_dark">Roxo escuro para AMOLED</string>
+  <string name="theme_catppuccin_mocha">Mocha de Gatoccino</string>
   <string name="theme_classic_dark">Material AOSP Escuro</string>
   <string name="theme_classic_light">Material AOSP claro</string>
   <string name="theme_vi">Tema FUTO VI</string>
@@ -475,6 +476,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Tocar um som curto no início e ao cancelar</string>
   <string name="voice_input_settings_verbose_progress">Progresso verboso</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Exibir informações adicionais, como o microfone sendo usado</string>
+  <string name="voice_input_settings_use_personal_dict">Dicionário pessoal para voz</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Se você quer ou não usar o dicionário pessoal para a entrada de voz</string>
   <string name="voice_input_settings_use_bluetooth_mic">Preferir microfone Bluetooth</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Pode houver um atraso extra ao iniciar a gravação pois a conexão Bluetooth SCO tem que ser negociada</string>
   <string name="voice_input_settings_audio_focus">Foco do áudio</string>
