@@ -235,6 +235,7 @@
   <string name="payment_screen_need_help_subtitle">Precisa de ajuda? Visite nosso site</string>
   <string name="payment_screen_pay_via_google">Pagar pelo Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + taxa)</string>
   <string name="payment_screen_pay_via_futopay">Pagar (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + taxa)</string>
+  <string name="payment_screen_pay_via_futopay2">Pagar pelo FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + tax)</string>
   <string name="payment_screen_more_options">Mais opções</string>
   <string name="payment_screen_payment_complete_title">Pagamento concluído</string>
   <string name="payment_screen_aftersales_title">Obrigado</string>
