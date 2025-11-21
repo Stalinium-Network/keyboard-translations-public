@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Desafixar item</string>
   <string name="action_clipboard_manager_pin_item">Fixar item</string>
   <string name="action_clipboard_manager_remove_item">Remover item</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Confirmar remoção:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Cancelar</string>
   <string name="action_clipboard_manager_disable_text">Não há itens para limpar. Você quer desativar o histórico da área de transferência?</string>
