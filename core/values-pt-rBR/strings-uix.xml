@@ -103,14 +103,14 @@
   <!-- This string must be super short (below 10 chars if possible). The title for free-form draggable and resizable QWERTYUIOP keyboard mode. -->
   <string name="action_keyboard_modes_floating">Flutuante</string>
   <!-- This string must be super short (below 10 chars if possible) -->
-  <string name="action_keyboard_modes_resizing_reset_size">Redefinir</string>
+  <string name="action_keyboard_modes_resizing_reset_size">Reconfigurar</string>
   <!-- This string must be super short (below 10 chars if possible) -->
   <string name="action_keyboard_modes_resizing_apply_new_size">Aplicar</string>
   <!-- For Font Typer action -->
   <string name="action_fonttyper_title">Texto estilizado</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_fonttyper_app_unsupported_warning">Caso o app não suporta a inserção de imagens, o recurso pode não funcionar.</string>
-  <string name="action_fonttyper_select_a_preset">Selecionar predefinição</string>
+  <string name="action_fonttyper_select_a_preset">Selecionar pré-configuração</string>
   <!-- Abstract, fragmented orange characters on a black background, resembling an alien script -->
   <string name="action_fonttyper_preset_title_scratch">Arranhado</string>
   <!-- Comic book style text: bold, italicized yellow-orange letters with a thick shadow, looking 3d -->
@@ -377,13 +377,13 @@
   <string name="size_settings_resize_tip">Toque no botão \"Redimensionar teclado\" para redimensioná-lo.</string>
   <string name="size_settings_keyboard_modes_tip">Você pode acessar isso de qualquer lugar com a ação de Modos do teclado:</string>
   <string name="size_settings_keyboard_modes_portrait_landscape_tip">O tamanho e o modo são armazenados separadamente para o modo retrato e o modo paisagem.</string>
-  <string name="size_settings_reset">Redefinir configurações de tamanho</string>
-  <string name="size_settings_reset_subtitle">Toque para redefinir todos os tamanhos e modos tanto retrato como paisagem para os padrões</string>
+  <string name="size_settings_reset">Reconfigurar o tamanho</string>
+  <string name="size_settings_reset_subtitle">Toque para reconfigurar todos os tamanhos e modos tanto retrato como paisagem para os padrões</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
   <string name="morekey_settings_title">Teclas pressionadas e barra de espaço</string>
   <string name="morekey_settings_subtitle">Configure a duração do pressionamento, como ordenar letras/símbolos, e o comportamento das teclas de barra de espaço e de apagar.</string>
   <string name="morekey_settings_layout">Layout das teclas pressionadas</string>
-  <string name="morekey_settings_reset">Redefinir para o padrão</string>
+  <string name="morekey_settings_reset">Reconfigurar para o padrão</string>
   <string name="morekey_settings_move_kind_up">Mover para cima</string>
   <string name="morekey_settings_move_kind_down">Mover para baixo</string>
   <string name="morekey_settings_move_kind_up_to_top">Mover para o topo</string>

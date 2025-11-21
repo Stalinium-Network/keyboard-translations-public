@@ -190,7 +190,7 @@
   <string name="quick_clip_image">Item rápido de imagem da área de transferência. Toque duas vezes para colar a imagem. Digite qualquer coisa para descartar.</string>
   <string name="quick_clip_content_obscured">Conecte um fone de ouvido para ouvir os conteúdos.</string>
   <!-- Spoken description for the button to switch which hand the one-handed mode is on -->
-  <string name="one_handed_mode_switch_hand">Alterar a mão</string>
+  <string name="one_handed_mode_switch_hand">Mudar de mão</string>
   <!-- Spoken description for the button to exit one-handed mode -->
   <string name="one_handed_mode_exit">Sair do modo de uma mão</string>
 </resources>
