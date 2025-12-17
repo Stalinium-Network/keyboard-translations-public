@@ -533,7 +533,6 @@
   <string name="credits_menu_team_translators_title">Traducteurs</string>
   <string name="credits_menu_team_keyboard_layouts_title">Contributeurs de layouts</string>
   <string name="credits_menu_team_code_title">Contributeurs du code</string>
-  <string name="credits_menu_team_third_party_libraries_title">Code tiers</string>
   <string name="credits_menu_nonaffiliation_notice">Les auteurs cités ci-dessus ne sont pas affiliés à notre organisation et peuvent ne pas nous soutenir ou nous promouvoir. Citer n\'implique pas d\'affiliation ou d\'approbation.</string>
   <string name="credits_menu_contribute_translations_button">Aidez dans la traduction de l\'Application</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Contribuer aux dispositions de clavier</string>

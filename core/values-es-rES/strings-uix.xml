@@ -126,7 +126,6 @@
   <string name="credits_menu_title">Créditos</string>
   <string name="credits_menu_team_translators_title">Traductores</string>
   <string name="credits_menu_team_keyboard_layouts_title">Colaboradores de distribuciones</string>
-  <string name="credits_menu_team_third_party_libraries_title">Código de terceros</string>
   <string name="credits_menu_contribute_translations_button">Ayuda a traducir la aplicación</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Aportar distribuciones</string>
 </resources>

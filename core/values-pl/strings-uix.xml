@@ -534,7 +534,6 @@
   <string name="credits_menu_team_translators_title">Tłumacze</string>
   <string name="credits_menu_team_keyboard_layouts_title">Współtwórcy układu</string>
   <string name="credits_menu_team_code_title">Współtwórcy kodu</string>
-  <string name="credits_menu_team_third_party_libraries_title">Zewnętrzne biblioteki</string>
   <string name="credits_menu_nonaffiliation_notice">Autorzy na powyższej liście nie są z nami powiązani i nie muszą nas popierać, ani promować. Niniejsza lista nie sugeruje przynależności ani poparcia.</string>
   <string name="credits_menu_contribute_translations_button">Pomóż przetłumaczyć aplikację</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Pomóż ulepszyć układy</string>

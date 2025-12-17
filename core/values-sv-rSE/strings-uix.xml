@@ -472,7 +472,6 @@
   <string name="credits_menu_team_translators_title">Översättare</string>
   <string name="credits_menu_team_keyboard_layouts_title">Har bidragit med layouter</string>
   <string name="credits_menu_team_code_title">Har bidragit med kod</string>
-  <string name="credits_menu_team_third_party_libraries_title">Tredjepartskod</string>
   <string name="credits_menu_nonaffiliation_notice">Författarna ovan är inte knutna till oss, och kanske inte stödjer eller rekommenderar oss. Att någon listas innebär inte att vi stödjer eller är knutna till den.</string>
   <string name="credits_menu_contribute_translations_button">Hjälp till att översätta appen</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Bidra med layouter</string>

@@ -534,7 +534,6 @@
   <string name="credits_menu_team_translators_title">Prevoditelji</string>
   <string name="credits_menu_team_keyboard_layouts_title">Suradnici za rasporede</string>
   <string name="credits_menu_team_code_title">Suradnici za kod</string>
-  <string name="credits_menu_team_third_party_libraries_title">Biblioteke treće strane</string>
   <string name="credits_menu_nonaffiliation_notice">Autori navedeni iznad nisu povezani s nama i ne moraju nužno podržavati ili promovirati nas. Navođenje ne implicira povezanost ili podršku.</string>
   <string name="credits_menu_contribute_translations_button">Pomozite prevesti aplikaciju</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Doprinijeti rasporedima</string>

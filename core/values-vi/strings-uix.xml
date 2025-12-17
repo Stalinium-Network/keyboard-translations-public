@@ -446,7 +446,6 @@
   <string name="credits_menu_team_translators_title">Người dịch</string>
   <string name="credits_menu_team_keyboard_layouts_title">Người đóng góp bố cục</string>
   <string name="credits_menu_team_code_title">Người đóng góp mã</string>
-  <string name="credits_menu_team_third_party_libraries_title">Mã của bên thứ ba</string>
   <string name="credits_menu_contribute_translations_button">Giúp dịch ứng dụng</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Đóng góp bố cục</string>
   <string name="credits_menu_contribute_code_button">Đóng góp mã</string>

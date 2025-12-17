@@ -541,7 +541,6 @@
   <string name="credits_menu_team_translators_title">Vertėjai</string>
   <string name="credits_menu_team_keyboard_layouts_title">Klaviatūros išdėstymai</string>
   <string name="credits_menu_team_code_title">Programinis kodas</string>
-  <string name="credits_menu_team_third_party_libraries_title">Trečiųjų šalių bibliotekos</string>
   <string name="credits_menu_nonaffiliation_notice">Aukščiau išvardyti autoriai nėra su mumis susiję ir nebūtinai mus remia ar reklamuoja. Įrašymas į sąrašą nereiškia, kad jie yra susiję su jumis ar remiami.</string>
   <string name="credits_menu_contribute_translations_button">Padėkite versti programėlę</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Dalyvaukite kuriant klaviatūros išdėstymus</string>

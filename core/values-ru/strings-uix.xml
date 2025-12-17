@@ -455,7 +455,6 @@
   <string name="credits_menu_team_translators_title">Переводчики</string>
   <string name="credits_menu_team_keyboard_layouts_title">Раскладки клавиатуры</string>
   <string name="credits_menu_team_code_title">Код</string>
-  <string name="credits_menu_team_third_party_libraries_title">Сторонние библиотеки</string>
   <string name="credits_menu_nonaffiliation_notice">Указанные выше авторы не связаны с нами и не обязательно поддерживают или продвигают нас. Упоминание не означает сотрудничество или одобрение.</string>
   <string name="credits_menu_contribute_translations_button">Помогите перевести клавиатуру</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Добавьте свои раскладки</string>

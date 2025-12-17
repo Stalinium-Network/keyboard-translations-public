@@ -543,7 +543,6 @@
   <string name="credits_menu_team_translators_title">Tradutores</string>
   <string name="credits_menu_team_keyboard_layouts_title">Contribuidores de layouts</string>
   <string name="credits_menu_team_code_title">Contribuidores de código</string>
-  <string name="credits_menu_team_third_party_libraries_title">Código de terceiros</string>
   <string name="credits_menu_nonaffiliation_notice">Os autores na lista acima não estão afiliados conosco, e não necessariamente aprovam ou promovem-nos. Essa lista não sugere afiliação ou apoio.</string>
   <string name="credits_menu_contribute_translations_button">Ajude a traduzir o app</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Contribua com layouts</string>

@@ -541,7 +541,6 @@
   <string name="credits_menu_team_translators_title">翻訳者</string>
   <string name="credits_menu_team_keyboard_layouts_title">配列貢献者</string>
   <string name="credits_menu_team_code_title">コード貢献者</string>
-  <string name="credits_menu_team_third_party_libraries_title">サードパーティーコード</string>
   <string name="credits_menu_nonaffiliation_notice">上記の著者らは当社と提携しておらず、必ずしも当社を支持または推奨しているわけではありません。掲載は提携や支持を意味するものではありません。</string>
   <string name="credits_menu_contribute_translations_button">アプリの翻訳に協力してください</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">配列を貢献する</string>
