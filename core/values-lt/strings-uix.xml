@@ -452,7 +452,6 @@
   <string name="keyboard_settings_inline_autofill">Inline automatinis užpildymas</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Rodyti slaptažodžių tvarkyklės automatinį užpildymą pasiūlymų juostoje</string>
   <string name="keyboard_settings_period_key">Greiti skyrybos ženklai</string>
-  <string name="keyboard_settings_period_key_subtitle">Įjungus, galima greitai braukti taško klavišą, kad pasiekti skyrybos ženklus</string>
   <string name="keyboard_settings_number_row_title">Skaičių eilutė</string>
   <string name="keyboard_settings_number_row_style">Skaičių eilutės stilius</string>
   <!-- Slightly more compact than a full key, has no background -->

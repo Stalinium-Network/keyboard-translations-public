@@ -432,7 +432,6 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Mostra la barra contenente i suggerimenti. Si raccomanda di mantenerla abilitata</string>
   <string name="keyboard_settings_inline_autofill">Riempimento automatico in linea</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Visualizza i suggerimenti di compilazione automatica e risposta automatica del gestore di password (forniti dall\'app) nella barra dei suggerimenti</string>
-  <string name="keyboard_settings_period_key_subtitle">Scorri il tasto punto per inserire rapidamente i simboli più comuni</string>
   <string name="keyboard_settings_number_row_title">Numero di riga</string>
   <string name="keyboard_settings_number_row_style">Stile del numero di riga</string>
   <!-- Slightly more compact than a full key, has no background -->

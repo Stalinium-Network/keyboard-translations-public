@@ -410,7 +410,6 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Die Leiste mit Vorschlägen anzeigen. Es wird empfohlen, diese aktiviert zu lassen</string>
   <string name="keyboard_settings_inline_autofill">Inline-Autofill</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Passwortmanager-Autofill in der Vorschlagsleiste anzeigen</string>
-  <string name="keyboard_settings_period_key_subtitle">Flick die Komma-Taste um schnell häufige Symbole beizutragen</string>
   <string name="keyboard_settings_number_row_title">Zahlenreihe</string>
   <string name="keyboard_settings_number_row_style">Zahlenreihen-Style</string>
   <!-- Slightly more compact than a full key, has no background -->

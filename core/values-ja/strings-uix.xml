@@ -452,7 +452,6 @@
   <string name="keyboard_settings_inline_autofill">行内補完</string>
   <string name="keyboard_settings_inline_autofill_subtitle">パスワードマネージャーの自動入力およびアプリによる自動返信の提案を候補バーに表示する</string>
   <string name="keyboard_settings_period_key">クイックピリオドキー</string>
-  <string name="keyboard_settings_period_key_subtitle">ピリオドキーをフリックして、よく使う記号を素早く入力できます。</string>
   <string name="keyboard_settings_number_row_title">数字行</string>
   <string name="keyboard_settings_number_row_style">数字行スタイル</string>
   <!-- Slightly more compact than a full key, has no background -->

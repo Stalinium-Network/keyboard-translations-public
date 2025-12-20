@@ -447,7 +447,6 @@
   <string name="keyboard_settings_inline_autofill">Preenchimento automático em linha</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Exibir preenchimento automático do gestor de senhas na barra de sugestões</string>
   <string name="keyboard_settings_period_key">Tecla rápida de ponto</string>
-  <string name="keyboard_settings_period_key_subtitle">Dê um toque rápido na tecla de ponto para inserir rapidamente os símbolos mais comuns</string>
   <string name="keyboard_settings_number_row_title">Linha de números</string>
   <string name="keyboard_settings_number_row_style">Estilo da linha de números</string>
   <!-- Slightly more compact than a full key, has no background -->
