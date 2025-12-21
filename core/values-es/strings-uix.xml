@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Desanclar elemento</string>
   <string name="action_clipboard_manager_pin_item">Anclar elemento</string>
   <string name="action_clipboard_manager_remove_item">Eliminar elemento</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Confirmas la eliminación:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Cancelar</string>
   <string name="action_clipboard_manager_disable_text">No hay elementos para limpiar. ¿Desactivar el historial del portapapeles?</string>
@@ -87,6 +88,7 @@
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Guardar elementos sensibles</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Si es habilitado, se guardarán elementos de administradores de contraseñas, páginas en incógnito, etc</string>
   <string name="action_clipboard_manager_settings_list_layout">Usar lista vertical en vez de cuadrícula</string>
+  <string name="action_clipboard_manager_settings_show_pinned_above_others">Mantener los elementos fijados en la parte superior</string>
   <string name="action_clipboard_manager_settings_show_quick_clips">Muestra el texto copiado recientemente en la barra de sugerencias</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Modos de Teclado</string>
@@ -121,6 +123,8 @@
   <string name="action_fonttyper_preset_title_rainbow">Arcoíris</string>
   <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
   <string name="action_fonttyper_preset_title_horizon">Horizonte</string>
+  <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
+  <string name="action_fonttyper_preset_title_opening_crawl">Apertura de película</string>
   <string name="action_fonttyper_finish">Final</string>
   <!-- Keyboard action kinds -->
   <string name="action_kind_action_key">Tecla de Acción</string>
@@ -132,6 +136,7 @@
   <string name="theme_default_dark">Modo Oscuro</string>
   <string name="theme_default_light">Modo Claro</string>
   <string name="theme_amoled_dark">Morado Oscuro AMOLED</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">Oscuro Material AOSP</string>
   <string name="theme_classic_light">Claro Material AOSP</string>
   <string name="theme_vi">Tema FUTO VI</string>
@@ -168,6 +173,8 @@
   <string name="keyboard_switch_keyboard">Cambiar Teclado</string>
   <string name="keyboard_language_settings">Configuraciones</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Por favor presionar para buscar actualizaciones, o revisar en configuración</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Sin diccionario, toca para descargar uno</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -229,6 +236,7 @@
   <string name="payment_screen_need_help_subtitle">¿Necesitas ayuda? Visita nuestro sitio web</string>
   <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Pagar a través de Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + impuestos)&lt;/string&gt;</string>
   <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Pagar (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + impuestos)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_futopay2">&lt;string name="payment_screen_pay_via_futopay2"&gt;Pagar por FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + tax)&lt;/string&gt;</string>
   <string name="payment_screen_more_options">Más opciones</string>
   <string name="payment_screen_payment_complete_title">Pago Completo</string>
   <string name="payment_screen_aftersales_title">Gracias</string>
@@ -267,6 +275,13 @@
     results.
   -->
   <string name="settings_home_title">Inicio</string>
+  <!--
+    When a setting exists but is hidden due to another option being disabled (or enabled), the search
+    will display the option title with this subtitle. Tapping will visit the menu where the setting
+    lives, and usually the user can figure out what option to toggle to show the option. For example,
+    all voice input options are hidden if the "Use System Voice Input" toggle is on.
+  -->
+  <string name="settings_search_option_exists_but_disabled">Opción desactivada porque depende de otra opción, toca para visitar el menú: %1$s</string>
   <string name="settings_search_menu_title">Buscar</string>
   <string name="settings_search_enter_your_search">Introduce un término de búsqueda…</string>
   <string name="settings_search_no_options_found">No se encontraron resultados</string>
@@ -284,6 +299,7 @@
   <string name="language_settings_enable_multilingual_typing_for_this_language">Escritura Multilingüe</string>
   <string name="language_settings_remove_this_language">Eliminar Idioma</string>
   <string name="language_settings_manage_languages_title">Administrar idiomas y distribuciones</string>
+  <string name="language_settings_manage_languages_subtitle">Visualiza los idiomas que has activado, elimina idiomas, cambia o añade distribuciones adicionales o habilita la escritura multilingüe</string>
   <string name="language_settings_resource_imported_indicator">(Importado)</string>
   <string name="language_settings_resource_unsupported_indicator">(No Compatible)</string>
   <string name="language_settings_resource_builtin_dictionary_name">Diccionario Incorporado</string>
@@ -328,6 +344,7 @@
   <string name="resource_importer_importing_cfg">Importando configuración… Por favor no cierre este menú hasta que el proceso esté completado (5 a 10 segundos)</string>
   <string name="resource_importer_select_language">Selecciona el idioma para importar:</string>
   <string name="resource_importer_warning_language_missing">Este archivo parece estar destinado a un idioma (%1$s) que no está habilitado en la configuración.</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">¿Confirmas que quieres importar esta copia de seguridad de la configuración? Esto remplazará todas tus configuraciones, diccionarios personales (en todo el sistema), palabras aprendidas, etcétera. Si tienes dudas, realiza otra copia de seguridad antes de continuar.</string>
   <string name="resource_importer_warning_cfg_backup_newer_version">Esta copia de configuración fue creada por una versión más nueva del Teclado FUTO, y puede que no se importe correctamente. Intente actualizando el Teclado FUTO, y intente de nuevo.</string>
   <string name="settings_export_configuration_title">Copia de seguridad de configuración</string>
   <string name="settings_export_configuration">Exportar configuración</string>
@@ -336,6 +353,7 @@
   <string name="settings_export_configuration_exporting_text">Por favor no cierre este menú hasta que el proceso haya terminado (5 a 10 segundos)</string>
   <string name="settings_import_configuration">Importar configuración</string>
   <string name="settings_import_configuration_subtitle">Si has exportado tu configuración previamente, puedes importarlo acá.</string>
+  <string name="settings_import_export_tags">copia de seguridad, respaldo, guardar, cargar, importar, exportar, transferir dispositivo</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Editar Acciones</string>
   <string name="action_editor_subtitle">Edita las acciones favoritas, las acciones ancladas y la tecla de acción junto a la barra espaciadora</string>
@@ -355,8 +373,10 @@
   <string name="action_settings_action_settings">Configuración de acciones</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Redimensionar Teclado</string>
+  <string name="size_settings_subtitle2">Cambiar tamaño de teclado, modo a una mano, flotante, dividido</string>
   <string name="size_settings_resize_tip">Toca el botón "Redimensionar Teclado" para redimensionar.</string>
   <string name="size_settings_keyboard_modes_tip">Puedes acceder a esto en cualquier lugar con la acción de Modos de Teclado:</string>
+  <string name="size_settings_keyboard_modes_portrait_landscape_tip">El tamaño y modo se guardan por separado para las orientaciones vertical y horizontal.</string>
   <string name="size_settings_reset">Restablecer configuraciones de tamaño</string>
   <string name="size_settings_reset_subtitle">Toca para restablecer todos los tamaños y modos tanto en vertical como en horizontal a los valores predeterminados</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
@@ -366,6 +386,9 @@
   <string name="morekey_settings_reset">Restablecer a predeterminado</string>
   <string name="morekey_settings_move_kind_up">Subir</string>
   <string name="morekey_settings_move_kind_down">Bajar</string>
+  <string name="morekey_settings_move_kind_up_to_top">Mover a la parte superior</string>
+  <string name="morekey_settings_move_kind_down_to_bottom">Mover al fondo</string>
+  <string name="morekey_settings_kind_position">Posición %1$s de %2$s</string>
   <string name="morekey_settings_active">Activo</string>
   <string name="morekey_settings_inactive">Inactivo</string>
   <string name="morekey_settings_reactivate">Reactivar</string>
@@ -373,6 +396,7 @@
   <string name="morekey_settings_keys">Teclas de Pulsación Larga</string>
   <string name="morekey_settings_show_hints">Mostrar pistas</string>
   <string name="morekey_settings_show_hints_subtitle">Mostrar una pequeña pista en cada tecla, indicando la tecla principal de pulsación larga</string>
+  <string name="morekey_settings_show_hints_tags">caracteres adicionales, teclas alternas, símbolos, ampliar al pulsar tecla</string>
   <string name="morekey_settings_duration">Duración de la Pulsación Larga</string>
   <string name="morekey_settings_duration_subtitle">Cuánto tiempo debe ser presionada una tecla para considerarse una pulsación larga</string>
   <string name="morekey_settings_backspace_behavior">Comportamiento de la tecla de retroceso al mantener o deslizar</string>
@@ -403,10 +427,20 @@
   <string name="typing_settings_suggest_emojis_subtitle">Sugerir emojis mientras escribes</string>
   <string name="typing_settings_vibration_strength">Vibración</string>
   <string name="typing_settings_vibration_strength_default">Predeterminado</string>
+  <string name="typing_settings_keypress_sound_volume">Volumen de sonido</string>
   <string name="typing_settings_keypress_sound_volume_default">Predeterminado</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">La configuración de volumen puede no tener efecto en algunas versiones de Android.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">El sonido no será reproducido si el dispositivo está en modo silencioso o vibración.</string>
   <string name="typing_settings_enable_clipboard_history">Historial del Portapapeles</string>
+  <string name="typing_settings_enable_clipboard_history_tags">copiar, pegar</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Eliminar texto pegado o instertado al presionar tecla de retroceso</string>
+  <string name="typing_settings_revert_correction_on_backspace">Deshacer autocorrección al presionar tecla de retroceso</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Modo de espacios automáticos</string>
+  <string name="typing_settings_auto_space_mode_auto2">Espacio inmediato después de colocar una sugerencia o puntuación</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Espacio inmediato después de colocar una sugerencia</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Espacio atrasado después de colocar una sugerencia (modo heredado)</string>
+  <string name="typing_settings_auto_space_mode_none2">Desactivado (no recomendado)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Teclado</string>
   <string name="keyboard_settings_show_number_row">Mostrar Fila de Números</string>
@@ -419,10 +453,15 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Mostrar la barra que contiene sugerencias. Se recomienda mantener habilitada</string>
   <string name="keyboard_settings_inline_autofill">Autocompletar en línea</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Mostrar el autocompletado del administrador de contraseñas en la barra de sugerencias</string>
+  <string name="keyboard_settings_period_key">Tecla rápida de punto</string>
   <string name="keyboard_settings_number_row_title">Fila de números</string>
   <string name="keyboard_settings_number_row_style">Estilo de la fila de números</string>
   <!-- Slightly more compact than a full key, has no background -->
   <string name="keyboard_settings_number_row_style_default">Compacto</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Tecla</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Usar siempre números arábigos</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Teclado y Escritura</string>
   <!-- Theme, as in visual style -->
@@ -438,6 +477,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Reproducir un sonido corto al iniciar y cancelar</string>
   <string name="voice_input_settings_verbose_progress">Progreso Detallado</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Mostrar información adicional, como el micrófono que se está utilizando</string>
+  <string name="voice_input_settings_use_personal_dict">Diccionario personal para entrada de voz</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Usar el diccionario personal para la entrada de voz</string>
   <string name="voice_input_settings_use_bluetooth_mic">Preferir Micrófono Bluetooth</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Puede haber un retraso adicional al iniciar la grabación, ya que se debe negociar la conexión SCO de Bluetooth</string>
   <string name="voice_input_settings_audio_focus">Enfoque de Audio</string>
@@ -457,6 +498,8 @@
   <string name="prediction_settings_transformer_finetuning_subtitle">¡Puede agotar tu batería si está habilitado! Esta función está pendiente de más trabajo</string>
   <string name="prediction_settings_transformer_models">Modelos de Transformer</string>
   <string name="prediction_settings_transformer_alpha_notice">Nota: Transformer LM está en estado alpha</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Estas configuraciones son experimentales y solo relevantes para el idioma inglés. La escritura en español y el resto de idiomas no se verá afectada.</string>
   <string name="prediction_settings_smart_keyhit_detection">Detección inteligente de pulsaciones de teclas</string>
   <string name="prediction_settings_smart_keyhit_detection_subtitle">Utiliza un diccionario para determinar las teclas relevantes a continuación y amplía su área de pulsación. Se evita el aumento después de una tecla de retroceso</string>
   <string name="prediction_settings_word_blacklist">Lista Negra de Palabras</string>
@@ -472,6 +515,7 @@
   <string name="help_menu_version_tip">¡Queremos saber de ti! Si estás reportando un problema, tu versión puede ser relevante: v%1$s</string>
   <string name="help_menu_website">Sitio web de FUTO</string>
   <string name="help_menu_website_subtitle">Aprende más sobre nosotros y nuestra filosofía</string>
+  <string name="help_menu_website_tags">descargas, aplicaciones, entrada de voz</string>
   <string name="help_menu_documentation">Documentación</string>
   <string name="help_menu_documentation_subtitle">Aprende más sobre las características y capacidades del teclado</string>
   <string name="help_menu_discord">Servidor de Discord</string>
@@ -482,6 +526,7 @@
   <string name="help_menu_github_subtitle">¿Problema específico o solicitud de función? Publica aquí</string>
   <string name="help_menu_email">Email a keyboard@futo.org</string>
   <string name="help_menu_email_subtitle">¿Comentarios privados, ayuda o no usas GitHub? Envíanos un correo</string>
+  <string name="help_menu_email_tags">gmail, soporte, contacto, ayuda, bug, falla, error, problema, reclamación, reportar, ticket, pago, glitch, mal funcionamiento, reparación, servicio al cliente, cierre, pregunta, consulta, asistencia</string>
   <!-- Setup configuration -->
   <string name="setup_step_1">Configuración - Paso 1</string>
   <string name="setup_step_2">Configuración - Paso 2</string>
@@ -503,9 +548,34 @@
   <string name="credits_menu_contribute_code_button">Contribuir código</string>
   <string name="credits_menu_project_information_title">información  %s</string>
   <string name="credits_menu_project_url_link">URL del proyecto</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Configuraciones específicas de idioma</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Configuraciones de entrada en japonés</string>
+  <string name="japanese_settings_toggle_flick_only">Solamente toque rápido</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Desactiva el ciclo entre vocales al pulsar teclas repetidamente (entrada Keitai)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Usar el espacio de ancho medio</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Usar siempre el espacio de ancho medio</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Parámetros Avanzados</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Las opciones de abajo son experimentales y posiblemente sean modificadas o eliminadas conforme el funcionamiento de la aplicación evolucione. Al cambiar estos valores se podría entorpecer tu experiencia.
+
+Nota: estas opciones solo afectarán la escritura en inglés</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Intensidad del transformador ML</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Un valor menor hará que el autocorrector se comporte de forma más similar a un teclado AOSP estándar, mientras que un valor mayor lo hará más dependiente en la red neuronal.
+El valor predeterminado es %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">siempre el Transformador ML</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">siempre BinaryDictionary</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Umbral del autocorrector</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Un umbral menor hará que el autocorrector actúe por su cuenta más seguido (posiblemente, con correcciones equivocadas), mientras que un umbral mayor lo hará menos activo.
+El valor predeterminado es %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Error: el atajo no puede iniciar con un símbolo</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Archivos</string>
   <string name="personal_dictionary_import_additional_file">Importar</string>
   <string name="personal_dictionary_words_list_header">Palabras</string>
   <string name="personal_dictionary_cancel_action">Cancelar</string>
+  <string name="personal_dictionary_delete_additional_file">¿Eliminar el archivo del diccionario adicional?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s será eliminado</string>
 </resources>

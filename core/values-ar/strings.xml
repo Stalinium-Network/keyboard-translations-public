@@ -52,6 +52,8 @@
   <string name="prefs_block_potentially_offensive_title">"حظر الكلمات المسيئة"</string>
   <!-- Summary for option to block potentially offensive words to be shown [CHAR_LIMIT=80 (two lines) or 40 (fits on one line, preferable)] -->
   <string name="prefs_block_potentially_offensive_summary">"عدم اقتراح كلمات محتمل أن تكون مسيئة"</string>
+  <!-- Search tags for the setting (these are not displayed to the user, the bad words will allow this option to appear when they search those words) -->
+  <string name="prefs_block_potentially_offensive_tags">كلمات سيئة، ألفاظ نابية، سباب، كلمات بذيئة، قائمة سوداء، تصفية</string>
   <!--
     Option to decide the auto correction threshold score
 
@@ -60,6 +62,8 @@
   <string name="auto_correction">"التصحيح التلقائي"</string>
   <!-- Description for auto correction [CHAR LIMIT=65 (two lines) or 30 (fits on one line, preferable)] -->
   <string name="auto_correction_summary">"تؤدي المسافة والترقيم إلى تصحيح الكلمات المكتوبة بشكل غير صحيح"</string>
+  <!-- Search tags for the setting -->
+  <string name="auto_correction_tags">مصحح تلقائي</string>
   <!-- Option to enable using next word suggestions. After the user types a space, with this option on, the keyboard will try to predict the next word. -->
   <string name="bigram_prediction">"اقتراحات الكلمات التالية"</string>
   <!-- Description for "next word suggestion" option. This displays suggestions even when there is no input, based on the previous word. -->
@@ -85,11 +89,13 @@
   <string name="subtype_es_US">"الإسبانية (الأميركية)"</string>
   <!-- Description for Hinglish (https://en.wikipedia.org/wiki/Hinglish) keyboard subtype [CHAR LIMIT=25] -->
   <string name="subtype_hi_ZZ">"هنجليزية"</string>
+  <string name="subtype_hi__Latn">هنجليزية</string>
   <!--
     Description for Serbian (Latin) keyboard subtype [CHAR LIMIT=25]
     (Latin) can be an abbreviation to fit in the CHAR LIMIT.
   -->
   <string name="subtype_sr_ZZ">"الصربية (اللاتينية)"</string>
+  <string name="subtype_ipa">الألفبائية الصوتية الدولية</string>
   <!--
     Description for English (UK) keyboard subtype with explicit keyboard layout [CHAR LIMIT=25]
     (UK) should be an abbreviation of United Kingdom to fit in the CHAR LIMIT.
