@@ -74,6 +74,10 @@
   <string name="spoken_description_action_next">"下一个"</string>
   <!-- Spoken description for the "Previous" action keyboard key. -->
   <string name="spoken_description_action_previous">"上一个"</string>
+  <!-- Spoken description for the "To Numbers" keyboard key. -->
+  <string name="spoken_description_to_alt_0">第 1 页</string>
+  <string name="spoken_description_to_alt_1">第 2 页</string>
+  <string name="spoken_description_to_alt_2">第 3 页</string>
   <!-- Spoken feedback after turning "Shift" mode on. -->
   <string name="spoken_description_shiftmode_on">"已开启Shift模式"</string>
   <!-- Spoken feedback after turning "Caps lock" mode on. -->
@@ -88,6 +92,8 @@
   <string name="spoken_description_mode_phone">"电话模式"</string>
   <!-- Spoken feedback after changing to the shifted phone dialer (symbols) keyboard. -->
   <string name="spoken_description_mode_phone_shift">"电话符号模式"</string>
+  <!-- Spoken feedback after changing to the digits keyboard. -->
+  <string name="spoken_description_mode_digits">数字键盘</string>
   <!-- Spoken feedback when the keyboard is hidden. -->
   <string name="announce_keyboard_hidden">"键盘已隐藏"</string>
   <!-- Spoken feedback when the keyboard mode changes. -->
@@ -172,4 +178,19 @@
   <string name="spoken_open_more_suggestions">"有可用的其他建议字词"</string>
   <!-- Spoken descriptions when closing a more suggestions panel that has alternative suggested words. -->
   <string name="spoken_close_more_suggestions">"已关闭其他建议字词"</string>
+  <!-- Spoken description when opening an action menu, such as emoji, text editor, theme picker -->
+  <string name="action_menu_opened">%1$s模式</string>
+  <!-- Spoken description when closing an action menu, returning back to main keyboard -->
+  <string name="action_menu_closed">%1$s已关闭</string>
+  <!-- Quick clipboard items appear in the suggestion bar after something was recently copied -->
+  <string name="quick_clip_full_string">剪贴板项目：“%s”。双击粘贴文本，键入任意文本以取消。</string>
+  <string name="quick_clip_numeric_code">剪贴板提取到数字代码：“%s”。 双击粘贴，键入任意文本以取消。</string>
+  <string name="quick_clip_email_address">剪贴板提取到电子邮箱：“%s”。 双击粘贴，键入任意文本以取消。</string>
+  <string name="quick_clip_url">剪贴板提取到网址链接：“%s”。 双击粘贴，键入任意文本以取消。</string>
+  <string name="quick_clip_image">剪贴板图像项目。双击粘贴图像，键入任意文本以取消。</string>
+  <string name="quick_clip_content_obscured">插入耳机以收听内容。</string>
+  <!-- Spoken description for the button to switch which hand the one-handed mode is on -->
+  <string name="one_handed_mode_switch_hand">切换惯用手</string>
+  <!-- Spoken description for the button to exit one-handed mode -->
+  <string name="one_handed_mode_exit">退出单手模式</string>
 </resources>

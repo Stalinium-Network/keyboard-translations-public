@@ -39,4 +39,10 @@
   <string name="using_bluetooth_mic">正在使用蓝牙设备麦克风 (%1$s)</string>
   <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
   <string name="using_built_in_mic">正在使用内部麦克风 (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">模型加载错误，它可能已经损坏或仍不完整。尝试切换为默认模型或重新下载。</string>
 </resources>

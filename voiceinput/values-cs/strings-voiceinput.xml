@@ -39,4 +39,10 @@
   <string name="using_bluetooth_mic">Používání Bluetooth mikrofonu (%1$s)</string>
   <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
   <string name="using_built_in_mic">Používání vestavěného mikrofonu (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">Chyba při načítání modelu. Soubor modelu by mohl být porušený nebo neúplný. Zkuste vrátit nastavení na výchozí hodnotu nebo model stáhnout znovu.</string>
 </resources>

@@ -74,6 +74,10 @@
   <string name="spoken_description_action_next">"Další"</string>
   <!-- Spoken description for the "Previous" action keyboard key. -->
   <string name="spoken_description_action_previous">"Předchozí"</string>
+  <!-- Spoken description for the "To Numbers" keyboard key. -->
+  <string name="spoken_description_to_alt_0">Strana 1</string>
+  <string name="spoken_description_to_alt_1">Strana 2</string>
+  <string name="spoken_description_to_alt_2">Strana 3</string>
   <!-- Spoken feedback after turning "Shift" mode on. -->
   <string name="spoken_description_shiftmode_on">"Klávesa Shift je aktivní"</string>
   <!-- Spoken feedback after turning "Caps lock" mode on. -->
@@ -88,6 +92,8 @@
   <string name="spoken_description_mode_phone">"Režim telefonu"</string>
   <!-- Spoken feedback after changing to the shifted phone dialer (symbols) keyboard. -->
   <string name="spoken_description_mode_phone_shift">"Režim telefonních symbolů"</string>
+  <!-- Spoken feedback after changing to the digits keyboard. -->
+  <string name="spoken_description_mode_digits">Režim cifer</string>
   <!-- Spoken feedback when the keyboard is hidden. -->
   <string name="announce_keyboard_hidden">"Klávesnice je skrytá"</string>
   <!-- Spoken feedback when the keyboard mode changes. -->
@@ -172,4 +178,13 @@
   <string name="spoken_open_more_suggestions">"Alternativní návrhy jsou k dispozici"</string>
   <!-- Spoken descriptions when closing a more suggestions panel that has alternative suggested words. -->
   <string name="spoken_close_more_suggestions">"Alternativní návrhy jsou ignorovány"</string>
+  <!-- Spoken description when opening an action menu, such as emoji, text editor, theme picker -->
+  <string name="action_menu_opened">%1$s mód</string>
+  <!-- Spoken description when closing an action menu, returning back to main keyboard -->
+  <string name="action_menu_closed">Zavřeno %1$s</string>
+  <string name="quick_clip_content_obscured">Zapojte headset abyste slyšeli obsah.</string>
+  <!-- Spoken description for the button to switch which hand the one-handed mode is on -->
+  <string name="one_handed_mode_switch_hand">Přepnout na druhou ruku</string>
+  <!-- Spoken description for the button to exit one-handed mode -->
+  <string name="one_handed_mode_exit">Opustit režim jedné ruky</string>
 </resources>

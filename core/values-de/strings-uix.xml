@@ -105,6 +105,8 @@
   <string name="action_keyboard_modes_resizing_reset_size">Zurücksetzen</string>
   <!-- This string must be super short (below 10 chars if possible) -->
   <string name="action_keyboard_modes_resizing_apply_new_size">Übernehmen</string>
+  <!-- For Font Typer action -->
+  <string name="action_fonttyper_title">Fontwork</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_fonttyper_app_unsupported_warning">Die App unterstützt das Einfügen von Bildern möglicherweise nicht.</string>
   <string name="action_fonttyper_select_a_preset">Wähle eine Voreinstellung</string>
@@ -120,6 +122,8 @@
   <string name="action_fonttyper_preset_title_rainbow">Regenbogen</string>
   <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
   <string name="action_fonttyper_preset_title_horizon">Horizont</string>
+  <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
+  <string name="action_fonttyper_preset_title_opening_crawl">3D-Titel</string>
   <string name="action_fonttyper_finish">Vervollständigen</string>
   <!-- Keyboard action kinds -->
   <string name="action_kind_action_key">Aktionstaste</string>
@@ -131,6 +135,7 @@
   <string name="theme_default_dark">Dunkler Modus</string>
   <string name="theme_default_light">Heller Modus</string>
   <string name="theme_amoled_dark">AMOLED Dunkel-Lila</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">AOSP Material Dunkel</string>
   <string name="theme_classic_light">AOSP Material Hell</string>
   <string name="theme_vi">FUTO VI Thema</string>
@@ -167,12 +172,16 @@
   <string name="keyboard_switch_keyboard">Tastatur wechseln</string>
   <string name="keyboard_language_settings">Einstellungen</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Tippe um auf updates zu überprüfen, oder gehe in die Einstellungen</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Kein Wörterbuch installiert, tippen zum Herunterladen.</string>
   <!--
     Talkback descriptions (screen readers)
 
     Expands the action bar above the keyboard
   -->
   <string name="keyboard_actionbar_expand_actions_talkback">Öffne Aktionsmenu</string>
+  <!-- Collapses the action bar (same element as above, but when action bar is open) -->
+  <string name="keyboard_actionbar_collapse_actions_talkback">Aktionsleiste schließen</string>
   <!-- Dismisses/closes an important notice (usually the update check notice) -->
   <string name="keyboard_actionbar_dismiss_important_notice_talkback">Schließen</string>
   <!--
@@ -185,6 +194,16 @@
     user to dock it above the keyboard, showing the keyboard below the action window
   -->
   <string name="keyboard_actionbar_dock_action_window_above_keyboard_talkback">Tastatur anzeigen</string>
+  <!--
+    When an action window is opened and docked, an X button is shown to close the action window
+    This is the talkback description for it
+  -->
+  <string name="keyboard_actionbar_close_docked_action_window_talkback">Schließen</string>
+  <!--
+    When an action window is opened and docked, a down arrow allows the user to collapse it back
+    into the keyboard, undocking it from above the keyboard.
+  -->
+  <string name="keyboard_actionbar_undock_action_window_collapse_into_keyboard_talkback">Einklappen</string>
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Zahlung</string>
   <string name="payment_screen_title">Für FUTO Tastatur bezahlen</string>
@@ -193,7 +212,7 @@
   <string name="payment_screen_sales_paragraph_2">FUTO hat sich der Entwicklung guter Software verschrieben, die Sie nicht ausnutzt. Diese App wird Ihnen niemals Werbung anzeigen oder Ihre persönlichen Daten sammeln.</string>
   <string name="payment_screen_sales_point_development_title">Nachhaltige Entwicklung</string>
   <string name="payment_screen_sales_point_development_body">FUTOs Mission ist es, dass Open-Source-Software und nicht böswillige Geschäftspraktiken eine nachhaltige Einkommensquelle für Projekte und deren Entwickler werden. Aus diesem Grund sind wir dafür, dass Benutzer tatsächlich für Software bezahlen.</string>
-  <string name="payment_screen_sales_point_privacy_title">Verpflichtung zum Datenschutz</string>
+  <string name="payment_screen_sales_point_privacy_title">Verpflichtung zu Datenschutz</string>
   <string name="payment_screen_sales_point_privacy_body">Diese App wird Ihnen niemals Werbung anzeigen oder Ihre Daten verkaufen. Das ist nicht unser Geschäft.</string>
   <string name="payment_screen_error_build_unsupported_payment">Zahlung wird in dieser Version nicht unterstützt</string>
   <string name="payment_screen_already_paid_title">Bereits bezahlt?</string>
@@ -323,6 +342,15 @@
   <string name="resource_importer_importing_cfg">Importiere Konfiguration… Schließe das Menu nicht bis der Prozess vollendet ist (5 bis 10 Sekunden)</string>
   <string name="resource_importer_select_language">Wählen Sie die Sprache aus, für die importiert werden soll:</string>
   <string name="resource_importer_warning_language_missing">Diese Datei scheint für eine Sprache (%1$s) bestimmt zu sein, die in den Einstellungen nicht aktiviert ist.</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Bist du sicher, dass du dieses Konfigurations-Backup importieren möchtest? Dadurch werden alle deine Einstellungen, dein persönliches Wörterbuch (systemweit), gelernte Wörterbuchwörter, alle importierten Ressourcen und mehr ersetzt. Wenn du dir unsicher bist, mach vorher lieber noch ein Backup.</string>
+  <string name="resource_importer_warning_cfg_backup_newer_version">Diese Konfigurationssicherung wurde mit einer neueren Version der FUTO-Tastatur erstellt und lässt sich möglicherweise nicht korrekt importieren. Versuchen Sie zuerst, die FUTO-Tastatur zu aktualisieren.</string>
+  <string name="settings_export_configuration_title">Backup Einstellungen</string>
+  <string name="settings_export_configuration">Konfiguration exportieren</string>
+  <string name="settings_export_configuration_subtitle">Sichere all deine Einstellungen, die Zwischenablage, gelernte Wörter, Ressourcen und mehr.</string>
+  <string name="settings_export_configuration_exporting">Exportiere Konfiguration…</string>
+  <string name="settings_export_configuration_exporting_text">Schließe das Menü nicht, bis der Prozess vollendet ist (5 bis 10 Sekunden)</string>
+  <string name="settings_import_configuration">Konfiguration importieren</string>
+  <string name="settings_import_configuration_subtitle">Wenn du deine Konfiguration exportiert hast, kannst du sie hier wieder importieren.</string>
   <string name="settings_import_export_tags">Backup erstellen/wiederherstellen, speichern, laden, exportieren, importieren, Gerät wechseln</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Aktionen bearbeiten</string>
@@ -332,6 +360,15 @@
   <string name="action_editor_error_more_than_one_action_key">Bitte weisen Sie nur eine Aktionstaste zu. Sie können nicht mehr als eine Aktion der Aktionstaste zuweisen.</string>
   <string name="action_editor_warning_too_many_pinned">Bitte überlegen Sie, weniger Aktionen anzuheften. Die Vorschlagsleiste muss verkleinert werden, um so viele Aktionen unterzubringen.</string>
   <string name="action_editor_add_next_action">Nächste hinzufügen</string>
+  <!-- Action settings -->
+  <string name="action_settings_title">Aktionen</string>
+  <string name="action_settings_quick_options_title">Schnelleinstellungen</string>
+  <string name="action_settings_quick_option_enable_action_key">Aktiviere Aktions-Taste</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Zeige eine Taste links neben der Leertaste für den Schnellzugriff auf eine Aktion. Es wird ein Emoji-Taste platziert, welche in “Aktionen anpassen“ angepasst werden kann</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Zeige eine Taste links neben der Leertaste, um schnell auf eine Aktion zuzugreifen. Bei Deaktivierung wird die zugewiesene Aktion %s verschoben.</string>
+  <string name="action_settings_quick_option_language_switch_key">Sprachumschalttaste</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Ersetze die Emoji-Taste durch eine Taste zum Wechseln der Sprache. Geh zu "Aktionen bearbeiten", um etwas anderes einzustellen.</string>
+  <string name="action_settings_action_settings">Aktionseinstellungen</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Tastaturgröße ändern</string>
   <string name="size_settings_subtitle2">Ändere die Tastaturgröße, stelle Einhandmodus, Schwebemodus, geteilter Modus</string>
@@ -370,7 +407,7 @@
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Zahlen</string>
   <string name="morekey_settings_kind_numbers_example">z.B. [1] auf [q]</string>
-  <string name="morekey_settings_kind_language_keys">Sprachentasten</string>
+  <string name="morekey_settings_kind_language_keys">Sprachtasten</string>
   <!-- This example can be adjusted per language for better understanding -->
   <string name="morekey_settings_kind_language_keys_example">z.B. [ñ] auf [n] im Spanischen</string>
   <string name="morekey_settings_kind_symbols">Symbole</string>
@@ -398,6 +435,10 @@
   <string name="typing_settings_revert_correction_on_backspace">Mache Autokorrektur rückgängig mit der Rücktaste</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Automatischer Leerzeichenmodus</string>
+  <string name="typing_settings_auto_space_mode_auto2">Sofortiges Leerzeichen nach Autokorrektur &amp; Satzzeichen</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Sofortiges Leerzeichen nach Autokorrektur</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Verspätetes Leerzeichen nach Autokorrektur (legacy Modus)</string>
+  <string name="typing_settings_auto_space_mode_none2">Deaktiviert (nicht empfohlen)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Tastatur</string>
   <string name="keyboard_settings_show_number_row">Zahlenreihe anzeigen</string>
@@ -410,6 +451,7 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Die Leiste mit Vorschlägen anzeigen. Es wird empfohlen, diese aktiviert zu lassen</string>
   <string name="keyboard_settings_inline_autofill">Inline-Autofill</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Passwortmanager-Autofill in der Vorschlagsleiste anzeigen</string>
+  <string name="keyboard_settings_period_key">Schnelle Komma-Taste</string>
   <string name="keyboard_settings_number_row_title">Zahlenreihe</string>
   <string name="keyboard_settings_number_row_style">Zahlenreihen-Style</string>
   <!-- Slightly more compact than a full key, has no background -->
@@ -433,6 +475,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Einen kurzen Ton beim Starten und Abbrechen abspielen</string>
   <string name="voice_input_settings_verbose_progress">Detaillierter Fortschritt</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Zusätzliche Informationen anzeigen, z. B. welches Mikrofon verwendet wird</string>
+  <string name="voice_input_settings_use_personal_dict">Persönliches Wörterbuch für die Spracheingabe</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Ob das persönliche Wörterbuch für die Spracheingabe verwendet werden soll oder nicht</string>
   <string name="voice_input_settings_use_bluetooth_mic">Bluetooth-Mikrofon bevorzugen</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Es kann zu einer zusätzlichen Verzögerung beim Starten der Aufnahme kommen, da die Bluetooth-SCO-Verbindung ausgehandelt werden muss</string>
   <string name="voice_input_settings_audio_focus">Audiofokus</string>
@@ -490,6 +534,16 @@
   <string name="setup_warning_multiple_versions">Warnung: Es scheint, dass Sie sowohl die Play Store- als auch die Standalone-Version installiert haben. Wir empfehlen, nur eine zu installieren.</string>
   <string name="setup_active_input_method">Bitte wählen Sie die FUTO Tastatur als Ihre aktive Eingabemethode aus.</string>
   <string name="setup_switch_input_methods">Eingabemethoden wechseln</string>
+  <!-- Credits menu -->
+  <string name="credits_menu_title">Mitwirkende</string>
+  <string name="credits_menu_header_text">Danke an diese Leute, die geholfen haben, FUTO Keyboard zu einer super App zu machen!</string>
+  <string name="credits_menu_team_translators_title">Übersetzer</string>
+  <string name="credits_menu_team_keyboard_layouts_title">Layout Mitwirkende</string>
+  <string name="credits_menu_team_code_title">Code Mitwirkende</string>
+  <string name="credits_menu_nonaffiliation_notice">Die oben genannten Autoren stehen in keiner Verbindung zu uns und unterstützen oder bewerben uns nicht zwangsläufig. Die Auflistung bedeutet keine Zugehörigkeit oder Unterstützung.</string>
+  <string name="credits_menu_contribute_translations_button">Hilf mit, die App zu übersetzen</string>
+  <string name="credits_menu_contribute_keyboard_layouts_button">Layouts einreichen</string>
+  <string name="credits_menu_contribute_code_button">Code einreichen</string>
   <string name="credits_menu_project_information_title">%s Informationen</string>
   <string name="credits_menu_project_url_link">Projekt URL</string>
   <!-- Settings category title -->

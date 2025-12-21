@@ -39,4 +39,10 @@
   <string name="using_bluetooth_mic">Используется Bluetooth микрофон (%1$s)</string>
   <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
   <string name="using_built_in_mic">Используется встроенный микрофон (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">Ошибка загрузки модели. Модель возможно повреждена или не загрузилась полностью. Попробуйте скачать заново или установите настройки по умолчанию.</string>
 </resources>

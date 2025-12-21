@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Atsegti elementą</string>
   <string name="action_clipboard_manager_pin_item">Prisegti elementą</string>
   <string name="action_clipboard_manager_remove_item">Pašalinti elementą</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Ar tikrai norite ištrinti?\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Atšaukti</string>
   <string name="action_clipboard_manager_disable_text">Nėra elementų, kuriuos būtų galima išvalyti. Išjungti iškarpinės istoriją?</string>
@@ -155,6 +156,7 @@
   <string name="theme_dynamic_system">Dinaminė automatinė</string>
   <string name="theme_dynamic_dark">Dinaminė tamsi</string>
   <string name="theme_dynamic_light">Dinaminė šviesi</string>
+  <string name="theme_custom_named">Asmeninė: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Atnaujinimo tikrinimo paslauga</string>
   <string name="autoupdater_update_available_title">Yra naujinys</string>
@@ -235,6 +237,7 @@
   <string name="payment_screen_need_help_subtitle">Reikia pagalbos? Apsilankykite mūsų svetainėje</string>
   <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Mokėti per Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PVM)&lt;/string&gt;</string>
   <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Mokėti (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PVM)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_futopay2">Mokėti naudojant FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PVM)</string>
   <string name="payment_screen_more_options">Daugiau galimybių</string>
   <string name="payment_screen_payment_complete_title">Mokėjimas baigtas</string>
   <string name="payment_screen_aftersales_title">Ačiū</string>
@@ -452,6 +455,7 @@
   <string name="keyboard_settings_inline_autofill">Inline automatinis užpildymas</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Rodyti slaptažodžių tvarkyklės automatinį užpildymą pasiūlymų juostoje</string>
   <string name="keyboard_settings_period_key">Greiti skyrybos ženklai</string>
+  <string name="keyboard_settings_period_key_subtitle2">Pakeičia ilgai paspaudus taško klavišą pasiekiamą išdėstymą į greitai perbraukiamą išdėstymą: ! , . ?</string>
   <string name="keyboard_settings_number_row_title">Skaičių eilutė</string>
   <string name="keyboard_settings_number_row_style">Skaičių eilutės stilius</string>
   <!-- Slightly more compact than a full key, has no background -->
@@ -465,6 +469,26 @@
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Tema</string>
   <string name="theme_settings_key_borders">Klavišų ribos</string>
+  <string name="theme_settings_default_themes">Numatytosios</string>
+  <string name="theme_settings_seasonal_themes">Sezoninės</string>
+  <string name="theme_settings_custom_themes">Asmeninės</string>
+  <string name="theme_settings_custom_theme_delete_title">Ištrinti asmeninę temą?</string>
+  <string name="theme_settings_custom_theme_delete_body">Tema: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">"Ištrinti"</string>
+  <string name="theme_settings_custom_theme_delete_cancel">Atšaukti</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Pasirinkti nuotrauką</string>
+  <string name="theme_customizer_adjust_background_image_hint">Nureguliuokite nuotrauką tempdami ją</string>
+  <string name="theme_customizer_transparency_slider_name">Permatomumas</string>
+  <string name="theme_customizer_blur_slider_name">Suliejimas</string>
+  <string name="theme_customizer_color_sliders_name">Spalva</string>
+  <string name="theme_customizer_dark_mode_toggle">Tamsus režimas</string>
+  <string name="theme_customizer_light_mode_toggle">Šviesus režimas</string>
+  <string name="theme_customizer_finish_theme_adjustment">Baigti</string>
+  <string name="theme_customizer_load_custom_theme_file">Pridėti iš ZIP failo</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Įdiegti asmeninę temą</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Temos pavadinimas: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Temos autorius: %s</string>
   <string name="dev_settings_title">Kūrėjo nustatymai</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Balsinė įvestis</string>
@@ -540,6 +564,7 @@
   <string name="credits_menu_team_translators_title">Vertėjai</string>
   <string name="credits_menu_team_keyboard_layouts_title">Klaviatūros išdėstymai</string>
   <string name="credits_menu_team_code_title">Programinis kodas</string>
+  <string name="credits_menu_team_third_party_libraries_title2">Tretieji šaltiniai</string>
   <string name="credits_menu_nonaffiliation_notice">Aukščiau išvardyti autoriai nėra su mumis susiję ir nebūtinai mus remia ar reklamuoja. Įrašymas į sąrašą nereiškia, kad jie yra susiję su jumis ar remiami.</string>
   <string name="credits_menu_contribute_translations_button">Padėkite versti programėlę</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Dalyvaukite kuriant klaviatūros išdėstymus</string>

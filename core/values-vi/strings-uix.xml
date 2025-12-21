@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Mục bỏ ghim</string>
   <string name="action_clipboard_manager_pin_item">Mục ghim</string>
   <string name="action_clipboard_manager_remove_item">Xóa mục</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Xác nhận xóa:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Hủy</string>
   <string name="action_clipboard_manager_disable_text">Không có mục nào để xóa. Tắt lịch sử bảng nhớ tạm?</string>
@@ -135,6 +136,7 @@
   <string name="theme_default_dark">Chế độ Tối</string>
   <string name="theme_default_light">Chế độ Sáng</string>
   <string name="theme_amoled_dark">AMOLED Tím Tối</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">AOSP Material Tối</string>
   <string name="theme_classic_light">AOSP Material Sáng</string>
   <string name="theme_vi">Chủ đề FUTO VI</string>
@@ -154,6 +156,7 @@
   <string name="theme_dynamic_system">Màu động Tự động</string>
   <string name="theme_dynamic_dark">Màu động Tối</string>
   <string name="theme_dynamic_light">Màu động Sáng</string>
+  <string name="theme_custom_named">Tùy chỉnh: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Dịch vụ kiểm tra cập nhật</string>
   <string name="autoupdater_update_available_title">Bản cập nhật có sẵn</string>
@@ -234,6 +237,7 @@
   <string name="payment_screen_need_help_subtitle">Cần hỗ trợ? Truy cập trang web của chúng tôi</string>
   <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Thanh toán qua Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + thuế)&lt;/string&gt;</string>
   <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Thanh toán (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + thuế)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_futopay2">&lt;string name="payment_screen_pay_via_futopay2"&gt;Thanh toán qua FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + thuế)&lt;/string&gt;</string>
   <string name="payment_screen_more_options">Thêm tùy chọn</string>
   <string name="payment_screen_payment_complete_title">Thanh toán hoàn tất</string>
   <string name="payment_screen_aftersales_title">Cảm ơn bạn</string>
@@ -341,9 +345,15 @@
   <string name="resource_importer_importing_cfg">Nhập thiết lập… Vui lòng không đóng cửa sổ này cho đến khi quá trình nhập hoàn tất (5 đến 10 giây)</string>
   <string name="resource_importer_select_language">Chọn ngôn ngữ để nhập: </string>
   <string name="resource_importer_warning_language_missing">Tệp này có vẻ như dành cho ngôn ngữ (%1$s) không được bật trong cài đặt</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Bạn có chắc chắn muốn nhập bản sao lưu cấu hình này không? Tác vụ này sẽ thay thế tất cả cài đặt của bạn, từ điển cá nhân (toàn hệ thống), từ vựng đã học, bất kỳ tài nguyên đã nhập nào, và nhiều hơn nữa. Nếu bạn không chắc chắn, hãy sao lưu dữ liệu thêm một lần nữa trước khi thực hiện việc này.</string>
   <string name="resource_importer_warning_cfg_backup_newer_version">Bản sao lưu thiết lập này được tạo bằng phiên bản Bàn phím FUTO mới hơn, và có thể không được nhập đúng cách. Hãy thử cập nhật Bàn phím FUTO trước.</string>
   <string name="settings_export_configuration_title">Cài đặt sao lưu</string>
+  <string name="settings_export_configuration">Xuất cấu hình</string>
   <string name="settings_export_configuration_subtitle">Sao lưu tất cả cài đặt, bảng nhớ tạm, từ đã học, tài nguyên, và hơn thế nữa.</string>
+  <string name="settings_export_configuration_exporting">Đang xuất cấu hình…</string>
+  <string name="settings_export_configuration_exporting_text">Vui lòng không đóng menu này cho đến khi quá trình hoàn tất (5 đến 10 giây)</string>
+  <string name="settings_import_configuration">Nhập cấu hình</string>
+  <string name="settings_import_configuration_subtitle">Nếu trước đây bạn đã xuất cấu hình, bạn có thể nhập lại nó ở đây.</string>
   <string name="settings_import_export_tags">sao lưu, khôi phục, lưu, tải, xuất, nhập, chuyển thiết bị</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Sửa hành động</string>
@@ -357,7 +367,10 @@
   <string name="action_settings_title">Hành động</string>
   <string name="action_settings_quick_options_title">Tùy chọn nhanh</string>
   <string name="action_settings_quick_option_enable_action_key">Bật phím hành động</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Hiển thị một phím ở bên trái phím cách để truy cập nhanh vào một tác vụ. Kích hoạt tính năng này sẽ hiển thị một phím biểu tượng cảm xúc, nhưng bạn có thể tùy chỉnh nó trong mục "Chỉnh sửa tác vụ"</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Hiển thị một phím ở bên trái phím cách để truy cập nhanh vào một tác vụ. Vô hiệu hóa chức năng này sẽ di chuyển tác vụ hiện đang được gán: %s</string>
   <string name="action_settings_quick_option_language_switch_key">Phím chuyển ngôn ngữ</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Thay thế phím biểu tượng cảm xúc bằng phím chuyển đổi ngôn ngữ. Vào mục “Chỉnh sửa tác vụ” để thêm chức năng khác.</string>
   <string name="action_settings_action_settings">Cài đặt hành động</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Đổi kích cỡ bàn phím</string>
@@ -376,12 +389,15 @@
   <string name="morekey_settings_move_kind_down">Di chuyển xuống</string>
   <string name="morekey_settings_move_kind_up_to_top">Di chuyển lên trên</string>
   <string name="morekey_settings_move_kind_down_to_bottom">Di chuyển xuống dưới</string>
+  <string name="morekey_settings_kind_position">Vị trí %1$s của %2$s</string>
   <string name="morekey_settings_active">Hoạt động</string>
   <string name="morekey_settings_inactive">Vô hoạt</string>
+  <string name="morekey_settings_reactivate">Kích hoạt lại</string>
   <string name="morekey_settings_disable">Vô hiệu hóa</string>
   <string name="morekey_settings_keys">Phím nhấn giữ</string>
   <string name="morekey_settings_show_hints">Hiện các ký hiệu</string>
   <string name="morekey_settings_show_hints_subtitle">Hiện các ký hiệu nhỏ trên mỗi phím, cho biết ký hiệu chính khi nhấn giữ</string>
+  <string name="morekey_settings_show_hints_tags">ký tự bổ sung, phím alt, biểu tượng, phím bật lên</string>
   <string name="morekey_settings_duration">Thời gian nhấn giữ</string>
   <string name="morekey_settings_duration_subtitle">Cần phải nhấn giữ phím trong bao lâu để được coi là nhấn lâu</string>
   <string name="morekey_settings_backspace_behavior">Hành vi của phím xóa khi bấm giữ hoặc vuốt</string>
@@ -390,6 +406,7 @@
   <string name="morekey_settings_space_behavior">Hành vi của phím cách</string>
   <string name="morekey_settings_space_behavior_swipe_cursor">Vuốt để di chuyển con trỏ, nhấn giữ để chuyển đổi ngôn ngữ</string>
   <string name="morekey_settings_space_behavior_swipe_lang">Vuốt để chuyển ngôn ngữ, nhấn giữ để di chuyển con trỏ</string>
+  <string name="morekey_settings_space_behavior_only_cursor">Vuốt và nhấn giữ chỉ di chuyển con trỏ</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Số</string>
   <string name="morekey_settings_kind_numbers_example">v.d. [1] trên [q]</string>
@@ -400,13 +417,31 @@
   <string name="morekey_settings_kind_symbols_example">v.d. [@] trên [a]</string>
   <string name="morekey_settings_kind_actions">Hành động nhanh</string>
   <string name="morekey_settings_kind_actions_example">v.d. [Sao chép] trên [c]</string>
+  <string name="morekey_settings_kind_misc_common">Các bức thư khác nhau từ các ngôn ngữ thông dụng</string>
+  <string name="morekey_settings_kind_misc_common_example">ví dụ: [ß] trên [s] trong tất cả các ngôn ngữ viết bằng chữ Latinh</string>
+  <!-- typing settings -->
+  <string name="typing_settings_title">Tùy chọn gõ</string>
+  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
+  <string name="typing_settings_swipe">Gõ bằng cách vuốt (Phiên bản alpha)</string>
+  <string name="typing_settings_swipe_subtitle">Cho phép vuốt từ phím này sang phím khác để viết chữ.</string>
   <string name="typing_settings_suggest_emojis">Gợi ý biểu tượng cảm xúc</string>
   <string name="typing_settings_suggest_emojis_subtitle">Gợi ý emoji khi đang gõ chữ</string>
   <string name="typing_settings_vibration_strength">Rung</string>
   <string name="typing_settings_vibration_strength_default">Mặc định</string>
+  <string name="typing_settings_keypress_sound_volume">Âm lượng</string>
   <string name="typing_settings_keypress_sound_volume_default">Mặc định</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">Cài đặt âm lượng có thể không có tác dụng trên một số phiên bản Android.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Âm thanh sẽ không phát nếu chế độ chuông của bạn được đặt ở chế độ im lặng hoặc rung.</string>
   <string name="typing_settings_enable_clipboard_history">Lịch sử Bảng nhớ tạm</string>
   <string name="typing_settings_enable_clipboard_history_tags">sao chép, dán</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Xóa văn bản đã dán/chèn bằng phím backspace</string>
+  <string name="typing_settings_revert_correction_on_backspace">Hoàn tác tự động sửa lỗi khi nhấn phím xóa</string>
+  <!-- Automatic space insertion -->
+  <string name="typing_settings_auto_space_mode">Chế độ tự động cách</string>
+  <string name="typing_settings_auto_space_mode_auto2">Khoảng trắng ngay sau các gợi ý và dấu câu</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Khoảng trống ngay sau các đề xuất</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Khoảng trắng bị trì hoãn sau khi hiển thị gợi ý (chế độ cũ)</string>
+  <string name="typing_settings_auto_space_mode_none2">Đã tắt (không khuyến nghị)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Bàn phím</string>
   <string name="keyboard_settings_show_number_row">Hiện hàng số</string>
@@ -416,15 +451,43 @@
   <string name="keyboard_settings_extra_layouts">Bố cục bổ sung</string>
   <string name="keyboard_settings_extra_layouts_subtitle">Thiết lập các bố cục bổ sung trong phần ngôn ngữ</string>
   <string name="keyboard_settings_show_suggestion_row">Hiện thanh hành động/gợi ý</string>
+  <string name="keyboard_settings_show_suggestion_row_subtitle">Hiển thị thanh chứa các gợi ý từ. Nên để chế độ này được bật</string>
   <string name="keyboard_settings_inline_autofill">Tự động điền trong dòng</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Hiện các đề xuất tự động điền của trình quản lý mật khẩu và tự động trả lời (do ứng dụng cung cấp) trên thanh gợi ý</string>
+  <string name="keyboard_settings_period_key">Khóa thời gian nhanh</string>
   <string name="keyboard_settings_number_row_title">Hàng số</string>
   <string name="keyboard_settings_number_row_style">Kiểu hàng số</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Nhỏ gọn</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Chìa khóa</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Luôn sử dụng chữ số phương Tây</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Bàn phím &amp; Nhập chữ</string>
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Chủ đề</string>
   <string name="theme_settings_key_borders">Phím bo tròn</string>
+  <string name="theme_settings_default_themes">Tích hợp sẵn</string>
+  <string name="theme_settings_seasonal_themes">Theo mùa</string>
+  <string name="theme_settings_custom_themes">Chủ đề của bạn</string>
+  <string name="theme_settings_custom_theme_delete_title">Xóa chủ đề tùy chỉnh?</string>
+  <string name="theme_settings_custom_theme_delete_body">Chủ đề: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">Xóa</string>
+  <string name="theme_settings_custom_theme_delete_cancel">Hủy</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Chọn hình ảnh</string>
+  <string name="theme_customizer_adjust_background_image_hint">Kéo hoặc chụm hai ngón tay để điều chỉnh hình ảnh</string>
+  <string name="theme_customizer_transparency_slider_name">Tính minh bạch</string>
+  <string name="theme_customizer_blur_slider_name">Mờ</string>
+  <string name="theme_customizer_color_sliders_name">Màu</string>
+  <string name="theme_customizer_dark_mode_toggle">Chế độ tối</string>
+  <string name="theme_customizer_light_mode_toggle">Chế độ sáng</string>
+  <string name="theme_customizer_finish_theme_adjustment">Hoàn thành</string>
+  <string name="theme_customizer_load_custom_theme_file">Tải từ ZIP</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Nhập chủ đề tùy chỉnh</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Tên chủ đề: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Chủ: %s</string>
   <string name="dev_settings_title">Cài đặt nhà phát triển</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Nhập bằng giọng nói</string>
@@ -432,27 +495,107 @@
   <string name="voice_input_settings_disable_builtin_voice_input">Tắt nhập bằng giọng nói</string>
   <string name="voice_input_settings_disable_builtin_voice_input_subtitle">Sử dụng nhập bằng giọng nói được cung cấp bởi ứng dụng bên ngoài</string>
   <string name="voice_input_settings_indication_sounds">Âm thanh chỉ dẫn</string>
+  <string name="voice_input_settings_indication_sounds_subtitle">Phát một đoạn âm thanh ngắn khi khởi động và khi tắt</string>
+  <string name="voice_input_settings_verbose_progress">Tiến trình chi tiết</string>
+  <string name="voice_input_settings_verbose_progress_subtitle">Hiển thị thêm thông tin, chẳng hạn như micrô đang được sử dụng</string>
+  <string name="voice_input_settings_use_personal_dict">Từ điển cá nhân dành cho giọng nói</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Có nên sử dụng từ điển cá nhân cho nhập liệu bằng giọng nói hay không</string>
+  <string name="voice_input_settings_use_bluetooth_mic">Ưu tiên sử dụng micrô Bluetooth</string>
+  <string name="voice_input_settings_use_bluetooth_mic_subtitle">Quá trình ghi âm có thể bị chậm trễ một chút do cần phải thiết lập kết nối Bluetooth SCO</string>
+  <string name="voice_input_settings_audio_focus">Tiêu điểm âm thanh</string>
+  <string name="voice_input_settings_audio_focus_subtitle">Tạm dừng video/nhạc khi kích hoạt tính năng nhập liệu bằng giọng nói</string>
+  <string name="voice_input_settings_suppress_symbols">Ẩn các ký hiệu</string>
+  <string name="voice_input_settings_suppress_symbols_subtitle">Ngăn chặn việc xuất ra các ký hiệu khi nhập liệu bằng giọng nói</string>
+  <string name="voice_input_settings_long_form">Nhập liệu giọng nói dài</string>
+  <string name="voice_input_settings_long_form_subtitle">Nếu bị vô hiệu hóa, tính năng nhập liệu bằng giọng nói sẽ tự động dừng sau 30 giây.</string>
+  <string name="voice_input_settings_autostop_vad">Tự động tắt khi im lặng</string>
+  <string name="voice_input_settings_autostop_vad_subtitle">Tự động dừng khi phát hiện im lặng. Bạn có thể cần phải dừng thủ công ngay cả khi có quá nhiều tiếng ồn xung quanh.</string>
+  <string name="voice_input_settings_change_models">Các mô hình</string>
   <string name="voice_input_settings_change_models_subtitle">Để thay đổi mô hình, truy cập mục Ngôn ngữ &amp; Mô hình</string>
   <!-- Prediction menu -->
   <string name="prediction_settings_title">Đoán từ</string>
+  <string name="prediction_settings_transformer">Máy biến áp LM</string>
+  <string name="prediction_settings_transformer_finetuning">Điều chỉnh tinh máy biến áp</string>
+  <string name="prediction_settings_transformer_finetuning_subtitle">Tính năng này có thể làm hao pin nhanh chóng nếu được bật! Tính năng này hiện đang chờ được hoàn thiện thêm</string>
+  <string name="prediction_settings_transformer_models">Mô hình máy biến áp</string>
+  <string name="prediction_settings_transformer_alpha_notice">Lưu ý: Máy biến áp LM đang ở trạng thái alpha</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Các thiết lập này mang tính thử nghiệm và chỉ áp dụng cho tiếng Anh. Chúng không có tác dụng đối với các ngôn ngữ khác.</string>
+  <string name="prediction_settings_smart_keyhit_detection">Phát hiện phím bấm thông minh</string>
+  <string name="prediction_settings_smart_keyhit_detection_subtitle">Sử dụng từ điển để xác định các phím tiếp theo có liên quan và tăng vùng tác dụng của chúng. Việc tăng vùng tác dụng sẽ bị hủy bỏ sau khi nhấn phím backspace</string>
+  <string name="prediction_settings_word_blacklist">Từ trong danh sách đen</string>
+  <string name="prediction_settings_word_blacklist_add">Thêm vào danh sách đen</string>
+  <string name="prediction_settings_word_blacklist_none">Không có từ nào bị cấm.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Xem và chỉnh sửa các từ bị cấm</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Nhấp vào đây để xem danh sách các đề xuất bị đưa vào danh sách đen, thêm hoặc xóa các mục</string>
   <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Xóa từ</string>
+  <!-- Help & feedback menu -->
+  <string name="help_menu_title">Trợ giúp &amp; Phản hồi</string>
+  <string name="help_menu_version_name">Tên phiên bản: %1$s</string>
+  <string name="help_menu_version_code">Mã phiên bản: %1$s</string>
+  <string name="help_menu_version_tip">Chúng tôi muốn nghe ý kiến từ bạn! Nếu bạn đang báo cáo sự cố, phiên bản của bạn có thể liên quan: v%1$s</string>
   <string name="help_menu_website">Trang web FUTO</string>
   <string name="help_menu_website_subtitle">Tìm hiểu thêm về chúng tôi và triết lý của chúng tôi</string>
   <string name="help_menu_website_tags">tải xuống, ứng dụng, nhập bằng giọng nói</string>
+  <string name="help_menu_documentation">Tài liệu</string>
+  <string name="help_menu_documentation_subtitle">Tìm hiểu thêm về các tính năng và khả năng của bàn phím</string>
+  <string name="help_menu_discord">Máy chủ Discord</string>
+  <string name="help_menu_discord_subtitle">Bạn muốn trò chuyện nhưng không thích Zulip? Trò chuyện tại đây</string>
+  <string name="help_menu_futo_chat">Trò chuyện FUTO (Zulip)</string>
+  <string name="help_menu_futo_chat_subtitle">Muốn trò chuyện nhưng không thích Discord? Trò chuyện tại đây</string>
+  <string name="help_menu_github">Công cụ theo dõi sự cố công khai (GitHub)</string>
+  <string name="help_menu_github_subtitle">Bạn gặp lỗi cụ thể hoặc có yêu cầu tính năng nào không? Hãy đăng tại đây</string>
   <string name="help_menu_email">Gửi email keyboard@futo.org</string>
+  <string name="help_menu_email_subtitle">Muốn gửi phản hồi riêng, cần trợ giúp hoặc không sử dụng GitHub? Hãy gửi email cho chúng tôi</string>
+  <string name="help_menu_email_tags">gmail, hỗ trợ, liên hệ, trợ giúp, hỏng, lỗi, lỗi, sự cố, vấn đề, khiếu nại, yêu cầu hỗ trợ, thanh toán, hỗ trợ, lỗi, trục trặc, sửa, dịch vụ khách hàng, lỗi, câu hỏi, điều tra, hỗ trợ</string>
+  <!-- Setup configuration -->
+  <string name="setup_step_1">Thiết lập - Bước 1</string>
+  <string name="setup_step_2">Thiết lập - Bước 2</string>
+  <string name="setup_step_3">Thiết lập - Bước 3</string>
+  <string name="setup_welcome_text">Chào mừng đến với Bàn phím FUTO (phiên bản alpha)! Sản phẩm này vẫn đang trong quá trình phát triển và chưa hoàn thiện, chúng tôi rất mong nhận được sự kiên nhẫn và thông cảm của bạn.\n\nĐể bắt đầu, hãy bật Bàn phím FUTO làm phương thức nhập liệu.</string>
+  <string name="setup_open_input_settings">Mở cài đặt phương thức nhập</string>
+  <string name="setup_warning_multiple_versions">Cảnh báo: Có vẻ như bạn đã cài đặt cả phiên bản Play Store và phiên bản độc lập, chúng tôi chỉ khuyến nghị cài đặt một trong hai</string>
+  <string name="setup_active_input_method">Vui lòng chọn Bàn phím FUTO làm phương thức nhập liệu đang hoạt động.</string>
   <string name="setup_switch_input_methods">Chuyển phương thức nhập</string>
   <!-- Credits menu -->
   <string name="credits_menu_title">Ghi công</string>
+  <string name="credits_menu_header_text">Cảm ơn những người này đã giúp Bàn phím FUTO trở thành một ứng dụng tuyệt vời!</string>
   <string name="credits_menu_team_translators_title">Người dịch</string>
   <string name="credits_menu_team_keyboard_layouts_title">Người đóng góp bố cục</string>
   <string name="credits_menu_team_code_title">Người đóng góp mã</string>
+  <string name="credits_menu_nonaffiliation_notice">Các tác giả được liệt kê ở trên không có liên hệ gì với chúng tôi và không nhất thiết phải ủng hộ hoặc quảng bá cho chúng tôi. Việc liệt kê không ngụ ý liên hệ hay ủng hộ.</string>
   <string name="credits_menu_contribute_translations_button">Giúp dịch ứng dụng</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Đóng góp bố cục</string>
   <string name="credits_menu_contribute_code_button">Đóng góp mã</string>
+  <string name="credits_menu_project_information_title">Thông tin %s</string>
+  <string name="credits_menu_project_url_link">URL dự án</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Cài đặt dành riêng cho từng ngôn ngữ</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Cài đặt nhập liệu tiếng Nhật</string>
+  <string name="japanese_settings_toggle_flick_only">Chỉ nhấp nháy</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Vô hiệu hóa việc chuyển đổi giữa các nguyên âm khi nhấn phím liên tiếp (chế độ nhập liệu Keitai)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Sử dụng khoảng cách nửa chiều rộng</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Luôn sử dụng khoảng cách nửa chiều rộng</string>
+  <!-- Advanced parameters, these are only really relevant for English -->
+  <string name="prediction_settings_transformer_advanced_params">Tham số nâng cao</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Các tùy chọn bên dưới mang tính thử nghiệm và có thể bị loại bỏ hoặc thay đổi trong tương lai khi các hoạt động nội bộ của ứng dụng thay đổi. Việc thay đổi các giá trị này có thể ảnh hưởng xấu đến trải nghiệm của bạn.
+Lưu ý: Các tùy chọn này chỉ ảnh hưởng đến ngôn ngữ Tiếng Anh</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Cường độ LM của máy biến áp</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Giá trị thấp hơn sẽ làm cho tính năng tự động sửa lỗi hoạt động giống với bàn phím AOSP tiêu chuẩn hơn, trong khi giá trị cao hơn sẽ làm cho tính năng này phụ thuộc nhiều hơn vào mạng nơ-ron
+Mặc định là %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">luôn luôn là máy biến áp LM</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">luôn luôn là BinaryDictionary</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Ngưỡng tự động sửa lỗi</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Ngưỡng thấp hơn sẽ tự động sửa lỗi thường xuyên hơn (và sửa lỗi sai thường xuyên hơn), trong khi ngưỡng cao hơn sẽ tự động sửa lỗi ít thường xuyên hơn (và sửa lỗi sai ít thường xuyên hơn).
+Mặc định là %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Lỗi: Phím tắt không được bắt đầu bằng ký hiệu</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Tệp</string>
   <string name="personal_dictionary_import_additional_file">Nhập</string>
   <string name="personal_dictionary_words_list_header">Từ</string>
   <string name="personal_dictionary_cancel_action">Hủy</string>
+  <string name="personal_dictionary_delete_additional_file">Xóa tệp từ điển thừa?</string>
   <!-- %1$s will be replaced with the custom dictionary name -->
   <string name="personal_dictionary_delete_additional_file_text">%1$s sẽ bị xóa</string>
 </resources>

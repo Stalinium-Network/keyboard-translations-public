@@ -52,6 +52,8 @@
   <string name="prefs_block_potentially_offensive_title">"Chặn các từ phản cảm"</string>
   <!-- Summary for option to block potentially offensive words to be shown [CHAR_LIMIT=80 (two lines) or 40 (fits on one line, preferable)] -->
   <string name="prefs_block_potentially_offensive_summary">"Không đề xuất các từ có thể gây xúc phạm"</string>
+  <!-- Search tags for the setting (these are not displayed to the user, the bad words will allow this option to appear when they search those words) -->
+  <string name="prefs_block_potentially_offensive_tags">những từ ngữ xấu, những từ chửi thề, chửi thề, những từ nguyền rủa, danh sách đen, lọc, chết tiệt, shit</string>
   <!--
     Option to decide the auto correction threshold score
 

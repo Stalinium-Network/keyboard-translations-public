@@ -83,6 +83,11 @@
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Приложение не поддерживает вставку изображений</string>
   <string name="action_clipboard_manager_settings_title">Настройки менеджера буфера обмена</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Через сколько часов очищать не закрепленные сохраненки</string>
+  <string name="action_clipboard_manager_settings_maximum_clips">Количество сохраняемых текстов</string>
+  <string name="action_clipboard_manager_settings_save_sensitive_clips">Сохранять конфиденциальный текст</string>
+  <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Текст из менеджерей паролей, приватных окон и т. д. будет сохраняться</string>
+  <string name="action_clipboard_manager_settings_list_layout">Распологать вертикально вместо сетки</string>
+  <string name="action_clipboard_manager_settings_show_pinned_above_others">Закрепленные буферы показывать сверху</string>
   <string name="action_clipboard_manager_settings_show_quick_clips">Показывать недавно скопированный текст в строке подсказок</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Режимы клавиатуры</string>
@@ -100,10 +105,26 @@
   <string name="action_keyboard_modes_resizing_reset_size">Сброс</string>
   <!-- This string must be super short (below 10 chars if possible) -->
   <string name="action_keyboard_modes_resizing_apply_new_size">Применить</string>
+  <!-- For Font Typer action -->
+  <string name="action_fonttyper_title">Стили слов</string>
+  <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
+  <string name="action_fonttyper_app_unsupported_warning">Приложения могут неподдерживать вставку изображений, функция может не сработать.</string>
+  <string name="action_fonttyper_select_a_preset">Выберите предустановку</string>
+  <!-- Abstract, fragmented orange characters on a black background, resembling an alien script -->
+  <string name="action_fonttyper_preset_title_scratch">Scratch</string>
+  <!-- Comic book style text: bold, italicized yellow-orange letters with a thick shadow, looking 3d -->
+  <string name="action_fonttyper_preset_title_superhero">Superhero</string>
+  <!-- Large, bold 3d white letters in a powerful cinematic perspective -->
+  <string name="action_fonttyper_preset_title_dramatictext">Драмма</string>
+  <!-- Pink candy-like cursive text -->
+  <string name="action_fonttyper_preset_title_candy">Сладость</string>
   <!-- Rainbow colored text with a skewed shadow -->
   <string name="action_fonttyper_preset_title_rainbow">Радуга</string>
   <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
   <string name="action_fonttyper_preset_title_horizon">Горизонт</string>
+  <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
+  <string name="action_fonttyper_preset_title_opening_crawl">Заставка</string>
+  <string name="action_fonttyper_finish">Финиш</string>
   <!-- Keyboard action kinds -->
   <string name="action_kind_action_key">Кнопка действия</string>
   <string name="action_kind_pinned_key">Закрепленные действия</string>
@@ -114,6 +135,7 @@
   <string name="theme_default_dark">Темный режим</string>
   <string name="theme_default_light">Светлый режим</string>
   <string name="theme_amoled_dark">AMOLED Темный Фиолетовый</string>
+  <string name="theme_catppuccin_mocha">Капучино Мокка</string>
   <string name="theme_classic_dark">AOSP Material Темный</string>
   <string name="theme_classic_light">AOSP Material Светлый</string>
   <string name="theme_vi">Тема FUTO VI</string>
@@ -149,8 +171,17 @@
   <string name="keyboard_version_status">Альфа</string>
   <string name="keyboard_switch_keyboard">Переключить клавиатуру</string>
   <string name="keyboard_language_settings">Настройки</string>
+  <string name="keyboard_actionbar_manual_update_check_notice">Нажмите для проверки обновлений, или отметьте в настройках</string>
   <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
   <string name="keyboard_actionbar_no_dictionary_installed_notice">Нет установленных словарей, скачать? </string>
+  <!--
+    Talkback descriptions (screen readers)
+
+    Expands the action bar above the keyboard
+  -->
+  <string name="keyboard_actionbar_expand_actions_talkback">Открыть строку действий</string>
+  <!-- Collapses the action bar (same element as above, but when action bar is open) -->
+  <string name="keyboard_actionbar_collapse_actions_talkback">Закрыть строку действий</string>
   <!-- Dismisses/closes an important notice (usually the update check notice) -->
   <string name="keyboard_actionbar_dismiss_important_notice_talkback">Закрыть</string>
   <!--
@@ -204,6 +235,7 @@
   <string name="payment_screen_need_help_subtitle">Нужна помощь? Посетите наш сайт</string>
   <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Оплатить через Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + налог)&lt;/string&gt;</string>
   <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Оплатить (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + налог)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_futopay2">&lt;string name="payment_screen_pay_via_futopay2"&gt;Оплатить через FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + налог)&lt;/string&gt;</string>
   <string name="payment_screen_more_options">Больше вариантов</string>
   <string name="payment_screen_payment_complete_title">Оплата завершена</string>
   <string name="payment_screen_aftersales_title">Спасибо</string>
@@ -236,6 +268,20 @@
   <string name="settings_external_model_name">Импортированная модель</string>
   <string name="settings_check_for_updates_manually">Проверить обновления вручную</string>
   <string name="settings_update_available">Доступно обновление</string>
+  <!--
+    May be translated as "Start", "All", etc. This is the starting menu where all settings live.
+    Usually the string `english_ime_settings` is used instead, but this title is used in search
+    results.
+  -->
+  <string name="settings_home_title">Начало</string>
+  <!--
+    When a setting exists but is hidden due to another option being disabled (or enabled), the search
+    will display the option title with this subtitle. Tapping will visit the menu where the setting
+    lives, and usually the user can figure out what option to toggle to show the option. For example,
+    all voice input options are hidden if the "Use System Voice Input" toggle is on.
+  -->
+  <string name="settings_search_option_exists_but_disabled">Опция отключена, так как зависит от другой опции, нажмите для показа: %1$s</string>
+  <string name="settings_search_menu_title">Поиск</string>
   <string name="settings_search_enter_your_search">Поиск…</string>
   <string name="settings_search_no_options_found">Результаты не найдены</string>
   <string name="misc_settings_title">Разное</string>
@@ -252,6 +298,7 @@
   <string name="language_settings_enable_multilingual_typing_for_this_language">Многоязычный ввод</string>
   <string name="language_settings_remove_this_language">Удалить язык</string>
   <string name="language_settings_manage_languages_title">Управление языками и раскладками</string>
+  <string name="language_settings_manage_languages_subtitle">Включенные языки, убрать языки, поменять или добавить раскладки или включить многоязычный ввод</string>
   <string name="language_settings_resource_imported_indicator">(Импортировано)</string>
   <string name="language_settings_resource_unsupported_indicator">(Не поддерживается)</string>
   <string name="language_settings_resource_builtin_dictionary_name">Встроенный словарь</string>
@@ -284,6 +331,7 @@
   <string name="file_kind_transformer_model">Модель трансформера</string>
   <string name="file_kind_dictionary">Словарь</string>
   <string name="file_kind_invalid_file">Неверный файл</string>
+  <string name="file_kind_cfg_backup">Настройки резервной копии</string>
   <string name="resource_importer_import_title">Импорт - %1$s</string>
   <string name="resource_importer_error_wordlist_1">Ошибка: Этот файл, похоже, является исходным списком слов (_wordlist.combined), а не скомпилированным словарем (.dict).</string>
   <string name="resource_importer_error_wordlist_2">Пожалуйста, скачайте скомпилированный файл словаря, а не список слов. Если вы создали этот список слов сами, скомпилируйте его с помощью dicttool.</string>
@@ -295,11 +343,16 @@
   <string name="resource_importer_importing_cfg">Импортируем конфигурацию… Пожалуйста, не закрывайте это меню, пока этот процесс не закончится (5 — 10 секунд)</string>
   <string name="resource_importer_select_language">Выберите язык для импорта:</string>
   <string name="resource_importer_warning_language_missing">Этот файл, похоже, предназначен для языка (%1$s), который не включен в настройках</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Вы уверены в импорте этой конфигурации? Будет замена всех ваших нвстроек, личного словаря (системного), выученных слов, любых импортированных ресурсов и более. Если вы не уверены, сделайте ещё один экспорт.</string>
+  <string name="resource_importer_warning_cfg_backup_newer_version">Конфигурация была создана в более новой версии FUTO Keyboard и может быть импортирована неправильно. Сначала попробуйте обновить приложение.</string>
   <string name="settings_export_configuration_title">Резервная копия настроек</string>
   <string name="settings_export_configuration">Экспортировать конфигурацию</string>
+  <string name="settings_export_configuration_subtitle">Сохранить все ваши настройки, буферы обмена, обученные слова, ресурсы и другое.</string>
   <string name="settings_export_configuration_exporting">Экспортируем конфигурацию…</string>
   <string name="settings_export_configuration_exporting_text">Пожалуйста, не закрывайте это меню, пока процесс не выполнится (5 — 10 секунд)</string>
   <string name="settings_import_configuration">Импортировать конфигурацию</string>
+  <string name="settings_import_configuration_subtitle">Если вы экспортировали ваш конфиг, вы можете импортировать его снова.</string>
+  <string name="settings_import_export_tags">резервные копии, восстановление, сохранение, загрузка, экспорт, импорт, передача другим девайсам</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Редактирование действий</string>
   <string name="action_editor_subtitle">Редактируйте избранные действия, закрепленные действия и кнопку действия рядом с пробелом</string>
@@ -311,8 +364,15 @@
   <!-- Action settings -->
   <string name="action_settings_title">Действия</string>
   <string name="action_settings_quick_options_title">Быстрые действия</string>
+  <string name="action_settings_quick_option_enable_action_key">Включить кнопку действия</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Показывает кнопку слева от пробела для быстрого доступа к действиям. Включение покажет кнопку эмодзи, которую можно поменять в “Настроить действия“</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Показывает кнопку слева от пробела для быстрого доступа к действиям. Отключение уберёт текущее действие: %s</string>
+  <string name="action_settings_quick_option_language_switch_key">Клавиша смены языка</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Заменить кнопку эмодзи на кнопку переключения языка. Зайдите в “Редактирование действий“, чтобы назначить что-то другое.</string>
+  <string name="action_settings_action_settings">Настройки действий</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Изменение размера клавиатуры</string>
+  <string name="size_settings_subtitle2">Изменить размер клавиатуры, сделать плавающей, разделённой, для одной руки</string>
   <string name="size_settings_resize_tip">Нажмите кнопку «Изменить размер клавиатуры», чтобы изменить размер.</string>
   <string name="size_settings_keyboard_modes_tip">Вы можете получить доступ к этому в любом месте с помощью действия Режимы клавиатуры:</string>
   <string name="size_settings_keyboard_modes_portrait_landscape_tip">Размер и режим сохраняются отдельно для портретной и альбомной ориентации</string>
@@ -367,13 +427,19 @@
   <string name="typing_settings_vibration_strength">Вибрация</string>
   <string name="typing_settings_vibration_strength_default">По умолчанию</string>
   <string name="typing_settings_keypress_sound_volume">Громкость звука</string>
+  <string name="typing_settings_keypress_sound_volume_default">По умолчанию</string>
   <string name="typing_settings_keypress_sound_volume_vendor_warning">Настройка громкости может не влиять на некоторых версиях Android</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Звук не будет воспроизводиться, если включен беззвучный или вибро режим.</string>
   <string name="typing_settings_enable_clipboard_history">История буфера обмена</string>
   <string name="typing_settings_enable_clipboard_history_tags">копировать, вставить</string>
   <string name="typing_settings_delete_pasted_text_on_backspace">Удалить вставленный текст клавишей Backspace</string>
   <string name="typing_settings_revert_correction_on_backspace">Отменить автозамену клавишей Backspace</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Режим автоматической вставки пробелов</string>
+  <string name="typing_settings_auto_space_mode_auto2">Ставить пробел после предложений или пунктуации</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Ставить пробел после предложений</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Ставить пробел после предложений с задержкой (устаревшее)</string>
+  <string name="typing_settings_auto_space_mode_none2">Отключить (не рекомендуется)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Клавиатура</string>
   <string name="keyboard_settings_show_number_row">Показать строку цифр</string>
@@ -386,6 +452,15 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Показать панель с предложениями. Рекомендуется оставить включенной</string>
   <string name="keyboard_settings_inline_autofill">Встраиваемая автозаполнение</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Отображать автозаполнение менеджера паролей в панели предложений</string>
+  <string name="keyboard_settings_period_key">Быстрая кнопка точки</string>
+  <string name="keyboard_settings_number_row_title">Строка цифр</string>
+  <string name="keyboard_settings_number_row_style">Стиль строки цифр</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Компактный</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Полный</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Всегда использовать арабские цифры</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Клавиатура и ввод</string>
   <!-- Theme, as in visual style -->
@@ -401,6 +476,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Проигрывать короткий звук при запуске и отмене</string>
   <string name="voice_input_settings_verbose_progress">Подробный прогресс</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Отображать дополнительную информацию, такую как использование микрофона</string>
+  <string name="voice_input_settings_use_personal_dict">Личный словарь для голоса</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Использование личного словаря для ввода голоса</string>
   <string name="voice_input_settings_use_bluetooth_mic">Предпочитать Bluetooth-микрофон</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Может быть дополнительная задержка при запуске записи, так как необходимо установить соединение Bluetooth SCO</string>
   <string name="voice_input_settings_audio_focus">Аудио-фокус</string>
@@ -420,16 +497,24 @@
   <string name="prediction_settings_transformer_finetuning_subtitle">Может разрядить вашу батарею, если включено! Эта функция требует доработки</string>
   <string name="prediction_settings_transformer_models">Модели трансформера</string>
   <string name="prediction_settings_transformer_alpha_notice">Примечание: Трансформер LM находится в альфа-версии</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Настройки экспериментальны и работают только для английского языка. Другие не будут задействованы.</string>
   <string name="prediction_settings_smart_keyhit_detection">Умное определение нажатий клавиш</string>
   <string name="prediction_settings_smart_keyhit_detection_subtitle">Использует словарь для определения релевантных следующих клавиш и увеличивает их область нажатия. Увеличение избегается после нажатия клавиши Backspace</string>
   <string name="prediction_settings_word_blacklist">Черный список слов</string>
   <string name="prediction_settings_word_blacklist_add">Добавить в черный список</string>
   <string name="prediction_settings_word_blacklist_none">Нет слов в черном списке.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Редактировать чёрный список слов</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Нажмите для просмотра и редактирования черного списка предложений</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Убрать слово</string>
   <!-- Help & feedback menu -->
   <string name="help_menu_title">Помощь и обратная связь</string>
   <string name="help_menu_version_name">Название версии: %1$s</string>
   <string name="help_menu_version_code">Код версии: %1$s</string>
   <string name="help_menu_version_tip">Мы хотим услышать ваше мнение! Если вы сообщаете о проблеме, ваша версия может быть важна: v%1$s</string>
+  <string name="help_menu_website">Сайт FUTO</string>
+  <string name="help_menu_website_subtitle">Узнайте больше о нашей философии</string>
+  <string name="help_menu_website_tags">загрузка, приложения, ввод голоса</string>
   <string name="help_menu_documentation">Документация</string>
   <string name="help_menu_documentation_subtitle">Узнайте больше о функциях и возможностях клавиатуры</string>
   <string name="help_menu_discord">Сервер Discord</string>
@@ -440,6 +525,7 @@
   <string name="help_menu_github_subtitle">Конкретная ошибка или запрос функции? Напишите здесь</string>
   <string name="help_menu_email">Напишите на keyboard@futo.org</string>
   <string name="help_menu_email_subtitle">Личная обратная связь, помощь или не используете GitHub? Напишите нам</string>
+  <string name="help_menu_email_tags">почта, техподдержка, связь, помощь, поломка, баг, ошибка, проблема, замечание, талон, оплата, техподдержка, глитч, неисправность, починка, помощь клиентам, краш, вопрос, помощь</string>
   <!-- Setup configuration -->
   <string name="setup_step_1">Настройка - Шаг 1</string>
   <string name="setup_step_2">Настройка - Шаг 2</string>
@@ -461,6 +547,34 @@
   <string name="credits_menu_contribute_code_button">Предоставьте код</string>
   <string name="credits_menu_project_information_title">Детали проекта «%s»</string>
   <string name="credits_menu_project_url_link">Адрес проекта</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Языковые настройки</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Настройки японского ввода</string>
+  <string name="japanese_settings_toggle_flick_only">Только быстрое нажатие</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Убрать переключение между гласными при цикличном нажатии кнопки (Кейтай ввод)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Использовать половинчатый пробел</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Всегда использовать половинчатый пробел</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Расширенные параметры</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Опции снизу экспериментальные и могут быть удалены/изменены в будущем. Редактирование опций может повлиять на опыт в бущуем.
+
+Внимание: опции влияют только на ангийский</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Использование LM трансформера</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Понижение значения сделать автозамену более похожую на таковую у AOSP клавиатуры. Повышение значения повышет влияние нейронной сети
+Значение по умолчанию %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">всегда использовать LM трансформер</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">всегда использовать BinaryDictionary</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Порог автозамены</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Низкий порог череват частым автозаменам (и частым ошибкам), когда высокий порог будет показывать редкие автозамены (и редкие ошибки).
+Порог поумолчанию: %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Ошибка: ярлык не может начинаться с символа</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Файлы</string>
+  <string name="personal_dictionary_import_additional_file">Импортировать</string>
+  <string name="personal_dictionary_words_list_header">Слова</string>
+  <string name="personal_dictionary_cancel_action">Отмена</string>
+  <string name="personal_dictionary_delete_additional_file">Удалить внешний словарь?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">Словарь %1$s будет удалён</string>
 </resources>
