@@ -156,6 +156,7 @@
   <string name="theme_dynamic_system">Dinâmico automático</string>
   <string name="theme_dynamic_dark">Dinâmico escuro</string>
   <string name="theme_dynamic_light">Dinâmico claro</string>
+  <string name="theme_custom_named">Personalizado: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Serviço de busca por atualizações</string>
   <string name="autoupdater_update_available_title">Atualização disponível</string>
@@ -172,7 +173,7 @@
   <string name="keyboard_version_status">Alpha</string>
   <string name="keyboard_switch_keyboard">Alterar teclado</string>
   <string name="keyboard_language_settings">Configurações</string>
-  <string name="keyboard_actionbar_manual_update_check_notice">Toque para buscar atualizações, ou verifique nas configurações</string>
+  <string name="keyboard_actionbar_manual_update_check_notice">Toque para conferir se há atualizações, ou verifique nas configurações</string>
   <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
   <string name="keyboard_actionbar_no_dictionary_installed_notice">Nenhum dicionário instalado, toque para baixar</string>
   <!--
@@ -255,7 +256,7 @@
   <string name="payment_paid_version_indicator">Obrigado por usar a versão paga do Teclado FUTO!</string>
   <!-- Lack of automatic updates notice -->
   <string name="manual_update_notice_title">Comunicado sobre atualizações</string>
-  <string name="manual_update_notice_paragraph_1">Este app não se conecta a internet e não consegue buscar por atualizações automaticamente. Mas, você pode verificar se há alguma atualização manualmente. </string>
+  <string name="manual_update_notice_paragraph_1">Este app não se conecta a internet e não consegue atualizações automaticamente. Mas, você pode verificar se há alguma atualização manualmente. </string>
   <string name="manual_update_notice_paragraph_2">Por favor o F-Droid ou o Obtainium para atualizações automáticas. Visite keyboard.futo.org para opções de download.</string>
   <string name="manual_update_notice_dev_paragraph">Você está na versão de desenvolvimento do Teclado FUTO. Visite keyboard.futo.org se você deseja baixar a versão estável.</string>
   <string name="manual_update_notice_visit_site_button">Visitar</string>
@@ -267,7 +268,7 @@
   <string name="settings_unknown_error_subtitle">Ocorreu um erro desconhecido.</string>
   <string name="settings_try_typing_here">Tente digitar aqui…</string>
   <string name="settings_external_model_name">Modelo importado externamente</string>
-  <string name="settings_check_for_updates_manually">Buscar atualizações manualmente</string>
+  <string name="settings_check_for_updates_manually">Conferir se há atualizações</string>
   <string name="settings_update_available">Atualização disponível</string>
   <!--
     May be translated as "Start", "All", etc. This is the starting menu where all settings live.
@@ -454,6 +455,7 @@
   <string name="keyboard_settings_inline_autofill">Preenchimento automático integrado</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Exibir o preenchimento automático do gerenciador de senhas na barra de sugestões</string>
   <string name="keyboard_settings_period_key">Tecla rápida de ponto</string>
+  <string name="keyboard_settings_period_key_subtitle2">Substitui o layout da tecla de ponto segurada com um layout de toque rápido: !,.? </string>
   <string name="keyboard_settings_number_row_title">Linha de números</string>
   <string name="keyboard_settings_number_row_style">Estilo da linha de números</string>
   <!-- Slightly more compact than a full key, has no background -->
@@ -467,6 +469,26 @@
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Tema</string>
   <string name="theme_settings_key_borders">Bordas das teclas</string>
+  <string name="theme_settings_default_themes">Embutidos</string>
+  <string name="theme_settings_seasonal_themes">Estacionais</string>
+  <string name="theme_settings_custom_themes">Seus temas</string>
+  <string name="theme_settings_custom_theme_delete_title">Apagar tema personalizado?</string>
+  <string name="theme_settings_custom_theme_delete_body">Tema: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">Apagar</string>
+  <string name="theme_settings_custom_theme_delete_cancel">Cancelar</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Selecionar imagem</string>
+  <string name="theme_customizer_adjust_background_image_hint">Arraste ou puxe para ajustar a imagem</string>
+  <string name="theme_customizer_transparency_slider_name">Transparência</string>
+  <string name="theme_customizer_blur_slider_name">Borrado</string>
+  <string name="theme_customizer_color_sliders_name">Cor</string>
+  <string name="theme_customizer_dark_mode_toggle">Modo escuro</string>
+  <string name="theme_customizer_light_mode_toggle">Modo claro</string>
+  <string name="theme_customizer_finish_theme_adjustment">Pronto</string>
+  <string name="theme_customizer_load_custom_theme_file">Carregar de um ZIP</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Importar tema personalizado</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Nome do tema: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Autor: %s</string>
   <string name="dev_settings_title">Configurações de desenvolvedor</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Entrada por voz</string>
@@ -542,6 +564,7 @@
   <string name="credits_menu_team_translators_title">Tradutores</string>
   <string name="credits_menu_team_keyboard_layouts_title">Contribuidores de layouts</string>
   <string name="credits_menu_team_code_title">Contribuidores de código</string>
+  <string name="credits_menu_team_third_party_libraries_title2">Código e recursos de terceiros</string>
   <string name="credits_menu_nonaffiliation_notice">Os autores na lista acima não estão afiliados conosco, e não necessariamente aprovam ou promovem-nos. Essa lista não sugere afiliação ou apoio.</string>
   <string name="credits_menu_contribute_translations_button">Ajude a traduzir o app</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Contribua com layouts</string>
