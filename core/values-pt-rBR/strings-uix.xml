@@ -54,6 +54,7 @@
   <string name="action_clipboard_manager_pin_item">Fixar item</string>
   <string name="action_clipboard_manager_remove_item">Remover item</string>
   <string name="action_clipboard_manager_remove_item_confirm_dialog">Confirmar remoção:\n\"%s\"</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog_image">Confirmar remoção da imagem</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Cancelar</string>
   <string name="action_clipboard_manager_disable_text">Não há itens para limpar. Você quer desativar o histórico da área de transferência?</string>
@@ -83,6 +84,7 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">O app não suporta a inserção de imagens</string>
   <string name="action_clipboard_manager_settings_title">Configurações da área de transferência</string>
+  <string name="action_clipboard_manager_settings_save_images">Salvar imagens copiadas</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Número de horas para manter itens desafixados</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Número de itens desafixados para manter</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Salvar itens sensíveis</string>
@@ -583,6 +585,8 @@
   <string name="chinese_setting_simplification_simplify_by_language_country">Padrão (por país)</string>
   <string name="chinese_setting_simplification_force_simplified">Simplificado</string>
   <string name="chinese_setting_simplification_force_traditional">Tradicional</string>
+  <string name="chinese_setting_pinyin_scheme">Esquema Pinyin</string>
+  <string name="chinese_setting_fuzzy_pinyin">Pinyin vago</string>
   <!-- Specific to Japanese input method -->
   <string name="japanese_settings_title">Configurações de entrada em Japonês</string>
   <string name="japanese_settings_toggle_flick_only">Somente toque rápido</string>
