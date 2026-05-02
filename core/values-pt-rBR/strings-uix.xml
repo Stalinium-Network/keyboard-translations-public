@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Bandeiras</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nenhum resultado encontrado</string>
-  <string name="action_emoji_jump_to_category">Pular para &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[Pular para <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Limpar os emojis recentes?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Entrada por voz</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Entrada por voz (do sistema)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">Nenhum modelo de entrada por voz instalado para &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, toque para verificar as opções?</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[Nenhum modelo de entrada por voz instalado para <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, toque para verificar as opções?]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Por favor vá às Permissões, e ative a permissão de Microfone para usar a entrada por voz</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Area de transferência</string>
@@ -79,12 +79,14 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Apagar</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Histórico da área de transferência inativo</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">Para salvar itens da área de transferência, você pode ativar o histórico da área de transferência. Deste modo, até &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; itens serão mantidos por &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dias (exceto itens fixados). Você pode configurar isto nas configurações.</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[Para salvar itens da área de transferência, você pode ativar o histórico da área de transferência. Deste modo, até <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> itens serão mantidos por <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dias (exceto itens fixados). Você pode configurar isto nas configurações.]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Ativar histórico da área de transferência</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">O app não suporta a inserção de imagens</string>
   <string name="action_clipboard_manager_settings_title">Configurações da área de transferência</string>
   <string name="action_clipboard_manager_settings_save_images">Salvar imagens copiadas</string>
+  <string name="action_clipboard_manager_settings_save_screenshots">Salvar capturas de tela recentes</string>
+  <string name="action_clipboard_manager_settings_save_screenshots_subtitle">Você precisará dar a permissão para acessar suas capturas de tela</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Número de horas para manter itens desafixados</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Número de itens desafixados para manter</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Salvar itens sensíveis</string>
@@ -163,11 +165,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Serviço de busca por atualizações</string>
   <string name="autoupdater_update_available_title">Atualização disponível</string>
-  <string name="autoupdater_update_available_body">Uma atualização está disponível (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Toque para baixar</string>
+  <string name="autoupdater_update_available_body"><![CDATA[Uma atualização está disponível (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Toque para baixar]]></string>
   <string name="autoupdater_dismiss_update">Entendi</string>
   <string name="autoupdater_perform_update">Atualizar</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">Bloquear a palavra \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; de ser sugerida?</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[Bloquear a palavra \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot; de ser sugerida?]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">Bloquear</string>
   <!-- Must be fairly short -->
@@ -212,7 +214,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Pagamento</string>
   <string name="payment_screen_title">Pagar pelo Teclado FUTO</string>
-  <string name="payment_screen_sales_paragraph_1">Você está usando o Teclado FUTO há &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dias. Se você acha esse app útil, considere pagar pelo app para apoiar o desenvolvimento futuro de software do FUTO.</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[Você está usando o Teclado FUTO há <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dias. Se você acha esse app útil, considere pagar pelo app para apoiar o desenvolvimento futuro de software do FUTO.]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Obrigado por testar o Teclado FUTO! Se você acha esse app útil, considere pagar por ele para apoiar o desenvolvimento futuro de software do FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">O FUTO é dedicado em fazer software ótimo que não te abusa. Esse app nunca te mostrará anúncios ou coletar seus dados pessoais.</string>
   <string name="payment_screen_sales_point_development_title">Desenvolvimento sustentável</string>
@@ -238,9 +240,9 @@
   <string name="payment_screen_other_options">Outras opções</string>
   <string name="payment_screen_need_help_title">Ajuda</string>
   <string name="payment_screen_need_help_subtitle">Precisa de ajuda? Visite nosso site</string>
-  <string name="payment_screen_pay_via_google">Pagar pelo Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + taxa)</string>
-  <string name="payment_screen_pay_via_futopay">Pagar (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + taxa)</string>
-  <string name="payment_screen_pay_via_futopay2">Pagar pelo FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + tax)</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[Pagar pelo Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + taxa)]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[Pagar (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + taxa)]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[Pagar pelo FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + tax)]]></string>
   <string name="payment_screen_more_options">Mais opções</string>
   <string name="payment_screen_payment_complete_title">Pagamento concluído</string>
   <string name="payment_screen_aftersales_title">Obrigado</string>
@@ -259,7 +261,7 @@
   <string name="payment_paid_version_indicator">Obrigado por usar a versão paga do Teclado FUTO!</string>
   <!-- Lack of automatic updates notice -->
   <string name="manual_update_notice_title">Comunicado sobre atualizações</string>
-  <string name="manual_update_notice_paragraph_1">Este app não se conecta a internet e não consegue atualizações automaticamente. Mas, você pode verificar se há alguma atualização manualmente. </string>
+  <string name="manual_update_notice_paragraph_1">Este app não se conecta a internet e não consegue atualizações automaticamente. Mas, você pode verificar se há alguma atualização manualmente.</string>
   <string name="manual_update_notice_paragraph_2">Por favor o F-Droid ou o Obtainium para atualizações automáticas. Visite keyboard.futo.org para opções de download.</string>
   <string name="manual_update_notice_dev_paragraph">Você está na versão de desenvolvimento do Teclado FUTO. Visite keyboard.futo.org se você deseja baixar a versão estável.</string>
   <string name="manual_update_notice_visit_site_button">Visitar</string>
@@ -460,7 +462,7 @@
   <string name="keyboard_settings_inline_autofill">Preenchimento automático integrado</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Exibir o preenchimento automático do gerenciador de senhas na barra de sugestões</string>
   <string name="keyboard_settings_period_key">Tecla rápida de ponto</string>
-  <string name="keyboard_settings_period_key_subtitle2">Substitui o layout da tecla de ponto segurada com um layout de toque rápido: !,.? </string>
+  <string name="keyboard_settings_period_key_subtitle2">Substitui o layout da tecla de ponto segurada com um layout de toque rápido: !,.?</string>
   <string name="keyboard_settings_number_row_title">Linha de números</string>
   <string name="keyboard_settings_number_row_style">Estilo da linha de números</string>
   <!-- Slightly more compact than a full key, has no background -->
@@ -596,17 +598,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Sempre usar o espaço de meia-largura</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Parâmetros avançados</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">As opções abaixo são experimentais e podem serem removidas ou alteradas no futuro, de acordo com mudanças no funcionamento interno do app. Alterar estes valores pode causar um impacto negativo na sua experiência.
-
-Observação: Estas opções afetam somente o Inglês</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">As opções abaixo são experimentais e podem serem removidas ou alteradas no futuro, de acordo com mudanças no funcionamento interno do app. Alterar estes valores pode causar um impacto negativo na sua experiência. Observação: Estas opções afetam somente o Inglês</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Intensidade do Transformador LM</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Um valor menor fará com que a correção automática se comporte mais como o do teclado padrão do AOSP, já um valor maior fará dela mais dependente da rede neural
-O padrão é %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Um valor menor fará com que a correção automática se comporte mais como o do teclado padrão do AOSP, já um valor maior fará dela mais dependente da rede neural O padrão é %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">sempre o Transformador LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">sempre o BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Valor limite da correção automática</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Um valor menor fará que a correção automática seja mais frequente (com mais chances de correções erradas), já um valor maior fará que a correção automática seja menos frequente (com menos chances de correções erradas).
-O padrão é %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Um valor menor fará que a correção automática seja mais frequente (com mais chances de correções erradas), já um valor maior fará que a correção automática seja menos frequente (com menos chances de correções erradas). O padrão é %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Erro: O atalho não pode iniciar com um símbolo</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Arquivos</string>
