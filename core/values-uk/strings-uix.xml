@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Прапори</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Результатів не знайдено</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Перейти до &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Перейти до <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Очистити нещодавні емоджі?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Голосовий ввід</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Голосовий ввід (Система)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Модель голосового вводу для &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt; не встановлена, натисніть, щоб перевірити варіанти?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Модель голосового вводу для <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g> не встановлена, натисніть, щоб перевірити варіанти?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Перейдіть до розділу «Дозволи» та ввімкніть дозвіл на використання мікрофона для голосового введення</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Менеджер буфера обміну</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Видалити</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Історія буфера обміну неактивна</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Аби зберегти елементи буфера обміну, можна ввімкнути історію буфера обміну.  Це дозволить зберегти до &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; елементів на &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; дні (закріплені елементи не враховуються). Ви можете налаштувати це в налаштуваннях.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Аби зберегти елементи буфера обміну, можна ввімкнути історію буфера обміну. Це дозволить зберегти до <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> елементів на <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> дні (закріплені елементи не враховуються). Ви можете налаштувати це в налаштуваннях.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Увімкнути історію буфера обміну</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Застосунок не підтримує вставку зображень</string>
@@ -152,7 +152,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Служба перевірки оновлень</string>
   <string name="autoupdater_update_available_title">Доступне оновлення</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Доступне оновлення (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Натисніть, щоб завантажити&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Доступне оновлення (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Натисніть, щоб завантажити</string>]]></string>
   <string name="autoupdater_dismiss_update">Відхилити</string>
   <string name="autoupdater_perform_update">Оновити</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -199,12 +199,12 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Оплата</string>
   <string name="payment_screen_title">Оплатити FUTO Клавіатуру</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Ви користуєтеся FUTO Клавіатурою вже &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; днів. Якщо ви вважаєте цей застосунок корисним, розгляньте можливість оплати для підтримки подальшого розвитку програмного забезпечення FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Ви користуєтеся FUTO Клавіатурою вже <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> днів. Якщо ви вважаєте цей застосунок корисним, розгляньте можливість оплати для підтримки подальшого розвитку програмного забезпечення FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Дякуємо, що спробували FUTO Клавіатуру! Якщо ви вважаєте цей застосунок корисним, розгляньте можливість оплати для підтримки подальшого розвитку програмного забезпечення FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO прагне створювати якісне програмне забезпечення, яке не зловживає вами. Цей застосунок ніколи не показуватиме вам рекламу або не збиратиме ваші особисті дані.</string>
   <string name="payment_screen_sales_point_development_title">Сталий розвиток</string>
   <string name="payment_screen_sales_point_development_body">Місія FUTO полягає в тому, щоб програмне забезпечення з відкритим кодом та добросовісні бізнес-практики стали сталим джерелом доходу для проєктів та їхніх розробників. З цієї причини ми підтримуємо ідею, що користувачі повинні платити за програмне забезпечення.</string>
-  <string name="payment_screen_sales_point_privacy_title">"Зобов\'язання щодо приватності"</string>
+  <string name="payment_screen_sales_point_privacy_title">\"Зобов\'язання щодо приватності\"</string>
   <string name="payment_screen_sales_point_privacy_body">Цей застосунок ніколи не показуватиме вам рекламу або не продаватиме ваші дані. Ми не займаємося цим бізнесом.</string>
   <string name="payment_screen_error_build_unsupported_payment">Оплата не підтримується в цій версії</string>
   <string name="payment_screen_already_paid_title">Вже оплатили?</string>
@@ -225,8 +225,8 @@
   <string name="payment_screen_other_options">Інші варіанти</string>
   <string name="payment_screen_need_help_title">Допомога</string>
   <string name="payment_screen_need_help_subtitle">Потрібна допомога? Відвідайте наш вебсайт</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Оплатити через Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + податок)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Оплатити (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + податок)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Оплатити через Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + податок)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Оплатити (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + податок)</string>]]></string>
   <string name="payment_screen_more_options">Більше варіантів</string>
   <string name="payment_screen_payment_complete_title">Оплата завершена</string>
   <string name="payment_screen_aftersales_title">Дякуємо</string>
@@ -236,9 +236,9 @@
   <string name="payment_screen_aftersales_paragraph_2_pending">Ваша оплата ще в обробці, але вона повинна пройти незабаром.</string>
   <string name="payment_screen_aftersales_paragraph_3">Якщо ви щойно оплатили, ваша оплата може ще оброблятися, ви повинні отримати лист з додатковою інформацією.</string>
   <string name="payment_screen_payment_failed_title">Помилка оплати</string>
-  <string name="payment_screen_payment_failed_body">"На жаль, ваша оплата не пройшла з тієї чи іншої причини. Зв\'яжіться з нами, якщо вам потрібна допомога. Ви можете зв\'язатися з нами за адресою keyboard@futo.org, за допомогою кнопки нижче або через «Надіслати відгук» у розділі «Допомога»."</string>
-  <string name="payment_screen_payment_failed_body_unconfident">"Можливо, виникла проблема з вашою оплатою. Якщо вона пройшла, ви повинні отримати лист з ліцензійним ключем. Зв\'яжіться з нами, якщо вам потрібна допомога. Ви можете зв\'язатися з нами за адресою keyboard@futo.org, за допомогою кнопки нижче або через «Поділитися відгуком« на головному екрані."</string>
-  <string name="payment_screen_license_integrity_error">"Не вдалося перевірити ліцензію. Якщо ви вважаєте, що це помилка, зв\'яжіться з нами."</string>
+  <string name="payment_screen_payment_failed_body">\"На жаль, ваша оплата не пройшла з тієї чи іншої причини. Зв\'яжіться з нами, якщо вам потрібна допомога. Ви можете зв\'язатися з нами за адресою keyboard@futo.org, за допомогою кнопки нижче або через «Надіслати відгук» у розділі «Допомога».\"</string>
+  <string name="payment_screen_payment_failed_body_unconfident">\"Можливо, виникла проблема з вашою оплатою. Якщо вона пройшла, ви повинні отримати лист з ліцензійним ключем. Зв\'яжіться з нами, якщо вам потрібна допомога. Ви можете зв\'язатися з нами за адресою keyboard@futo.org, за допомогою кнопки нижче або через «Поділитися відгуком« на головному екрані.\"</string>
+  <string name="payment_screen_license_integrity_error">\"Не вдалося перевірити ліцензію. Якщо ви вважаєте, що це помилка, зв\'яжіться з нами.\"</string>
   <string name="payment_screen_continue_button">Продовжити</string>
   <string name="payment_unpaid_version_title">Неоплачена FUTO Клавіатура</string>
   <string name="payment_unpaid_version_indicator">Неоплачена</string>
@@ -308,7 +308,7 @@
   <string name="language_settings_resource_remove_button">Видалити</string>
   <string name="language_settings_resource_explore_online_button">Дослідити</string>
   <string name="language_settings_remove_language_title">Видалити %1$s?</string>
-  <string name="language_settings_remove_language_body">"Видалити %1$s, всі його пов\'язані розкладки та користувацькі ресурси?"</string>
+  <string name="language_settings_remove_language_body">\"Видалити %1$s, всі його пов\'язані розкладки та користувацькі ресурси?\"</string>
   <string name="language_settings_remove_language_remove_button">Видалити</string>
   <string name="language_settings_remove_language_cancel_button">Скасувати</string>
   <string name="language_settings_other_options">Інші варіанти</string>
@@ -450,7 +450,7 @@
   <string name="voice_input_settings_verbose_progress">Детальний прогрес</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Відображати додаткову інформацію, таку як використання мікрофона</string>
   <string name="voice_input_settings_use_bluetooth_mic">Використовувати Bluetooth мікрофон</string>
-  <string name="voice_input_settings_use_bluetooth_mic_subtitle">"Може бути додаткова затримка перед початком запису, оскільки потрібно узгодити з\'єднання Bluetooth SCO"</string>
+  <string name="voice_input_settings_use_bluetooth_mic_subtitle">\"Може бути додаткова затримка перед початком запису, оскільки потрібно узгодити з\'єднання Bluetooth SCO\"</string>
   <string name="voice_input_settings_audio_focus">Аудіо фокус</string>
   <string name="voice_input_settings_audio_focus_subtitle">Пауза відео/музики при активації голосового вводу</string>
   <string name="voice_input_settings_suppress_symbols">Приховати символи</string>

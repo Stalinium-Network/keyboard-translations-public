@@ -18,7 +18,7 @@
   <string name="action_cursor_left_title">Pijl Links</string>
   <string name="action_cursor_right_title">Pijl Rechts</string>
   <!-- For emoji menu action -->
-  <string name="action_emoji_title">"Emoji\'s"</string>
+  <string name="action_emoji_title">\"Emoji\'s\"</string>
   <!-- Refers to the most recently used emojis -->
   <string name="action_emoji_category_most_recently_used">Recent</string>
   <string name="action_emoji_category_smileys_emotion">Smileys &amp; Emoties</string>
@@ -32,21 +32,21 @@
   <string name="action_emoji_category_flags">Vlaggen</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Geen resultaten gevonden</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Spring naar &lt;xliff:g name="category" example="Vlaggen"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Spring naar <xliff:g name=\\\"category\\\" example=\\\"Vlaggen\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
-  <string name="action_emoji_clear_recent_emojis_question">"Recente emoji\'s wissen?"</string>
+  <string name="action_emoji_clear_recent_emojis_question">\"Recente emoji\'s wissen?\"</string>
   <!-- Must be fairly short -->
   <string name="action_emoji_clear_recent_emojis_cancel">Annuleren</string>
   <!-- Must be fairly short -->
   <string name="action_emoji_clear_recent_emojis_clear">Wissen</string>
-  <string name="action_emoji_clear_recent_emojis_content_description">"Recente emoji\'s wissen"</string>
+  <string name="action_emoji_clear_recent_emojis_content_description">\"Recente emoji\'s wissen\"</string>
   <!-- Must be fairly short -->
   <string name="action_emoji_search_for_emojis">Zoeken</string>
   <!-- For voice input action -->
   <string name="action_voice_input_title">Steminvoer</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Steminput (Systeem)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Er is geen steminvoermodel geïnstalleerd voor &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, tik om opties te bekijken?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Er is geen steminvoermodel geïnstalleerd voor <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, tik om opties te bekijken?</string>]]></string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Klembordbeheer</string>
   <string name="action_clipboard_manager_unpin_item">Item losmaken</string>
@@ -123,7 +123,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Updatecontrole service</string>
   <string name="autoupdater_update_available_title">Update Beschikbaar</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Er is een update beschikbaar (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Tik om te downloaden&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Er is een update beschikbaar (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Tik om te downloaden</string>]]></string>
   <string name="autoupdater_dismiss_update">Afwijzen</string>
   <string name="autoupdater_perform_update">Bijwerken</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -139,7 +139,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Betaling</string>
   <string name="payment_screen_title">Betaal voor FUTO Toetsenbord</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;U gebruikt FUTO Toetsenbord al &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dagen. Als u deze app nuttig vindt, overweeg dan alstublieft om te betalen ter ondersteuning van de toekomstige ontwikkeling van FUTO-software.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">U gebruikt FUTO Toetsenbord al <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dagen. Als u deze app nuttig vindt, overweeg dan alstublieft om te betalen ter ondersteuning van de toekomstige ontwikkeling van FUTO-software.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Bedankt voor het uitproberen van FUTO Toetsenbord! Als u deze app nuttig vindt, overweeg dan alstublieft om te betalen ter ondersteuning van de toekomstige ontwikkeling van FUTO-software.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO is toegewijd aan het maken van goede software die u niet misbruikt. Deze app zal u nooit advertenties tonen of uw persoonlijke gegevens verzamelen.</string>
   <string name="payment_screen_sales_point_development_title">Duurzame Ontwikkeling</string>
@@ -165,8 +165,8 @@
   <string name="payment_screen_other_options">Andere Opties</string>
   <string name="payment_screen_need_help_title">Help</string>
   <string name="payment_screen_need_help_subtitle">Hulp nodig? Bezoek onze website</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Betaal via Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + belasting)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Betaal (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + belasting)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Betaal via Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + belasting)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Betaal (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + belasting)</string>]]></string>
   <string name="payment_screen_more_options">Meer opties</string>
   <string name="payment_screen_payment_complete_title">Betaling Voltooid</string>
   <string name="payment_screen_aftersales_title">Bedankt</string>
@@ -260,7 +260,7 @@
   <string name="action_editor_add_next_action">Volgende toevoegen</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Toetsenbordgrootte Wijzigen</string>
-  <string name="size_settings_resize_tip">Tik op de knop "Toetsenbordgrootte Wijzigen" om de grootte aan te passen.</string>
+  <string name="size_settings_resize_tip">Tik op de knop \"Toetsenbordgrootte Wijzigen\" om de grootte aan te passen.</string>
   <string name="size_settings_keyboard_modes_tip">U kunt dit overal bereiken met de actie Toetsenbordmodi:</string>
   <string name="size_settings_reset">Reset grootte-instellingen</string>
   <string name="size_settings_reset_subtitle">Tik om alle groottes en modi voor zowel portret- als liggend formaat naar de standaardinstellingen terug te zetten</string>
@@ -302,7 +302,7 @@
   <string name="typing_settings_swipe">Veeg Typen (alpha)</string>
   <string name="typing_settings_swipe_subtitle">Sta toe dat u van toets naar toets veegt om woorden te schrijven.</string>
   <string name="typing_settings_suggest_emojis">Emoji-suggesties</string>
-  <string name="typing_settings_suggest_emojis_subtitle">"Stel emoji\'s voor terwijl u typt"</string>
+  <string name="typing_settings_suggest_emojis_subtitle">\"Stel emoji\'s voor terwijl u typt\"</string>
   <string name="typing_settings_vibration_strength">Trilling</string>
   <string name="typing_settings_vibration_strength_default">Standaard</string>
   <string name="typing_settings_enable_clipboard_history">Klembordgeschiedenis</string>
@@ -338,7 +338,7 @@
   <string name="voice_input_settings_use_bluetooth_mic">Geef voorkeur aan Bluetooth-microfoon</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Er kan extra vertraging optreden bij het starten van de opname, omdat de Bluetooth SCO-verbinding moet worden onderhandeld</string>
   <string name="voice_input_settings_audio_focus">Audiofocus</string>
-  <string name="voice_input_settings_audio_focus_subtitle">"Pauzeer video\'s/muziek wanneer steminvoer is geactiveerd"</string>
+  <string name="voice_input_settings_audio_focus_subtitle">\"Pauzeer video\'s/muziek wanneer steminvoer is geactiveerd\"</string>
   <string name="voice_input_settings_suppress_symbols">Symbolen onderdrukken</string>
   <string name="voice_input_settings_suppress_symbols_subtitle">Voorkom dat steminvoer symbolen produceert</string>
   <string name="voice_input_settings_long_form">Langdurige steminvoer</string>

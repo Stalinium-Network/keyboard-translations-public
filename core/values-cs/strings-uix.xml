@@ -23,16 +23,16 @@
   <string name="action_emoji_category_most_recently_used">Nedávné</string>
   <string name="action_emoji_category_smileys_emotion">Smajlíky a emotikony</string>
   <string name="action_emoji_category_people_body">Lidé a tělo</string>
-  <string name="action_emoji_category_animals_nature">Zvířata a příroda</string>
-  <string name="action_emoji_category_food_drink">Jídlo a pití</string>
-  <string name="action_emoji_category_travel_places">Cestování a místa</string>
+  <string name="action_emoji_category_animals_nature">Zvířata a příroda</string>
+  <string name="action_emoji_category_food_drink">Jídlo a pití</string>
+  <string name="action_emoji_category_travel_places">Cestování a místa</string>
   <string name="action_emoji_category_activities">Aktivity</string>
   <string name="action_emoji_category_objects">Předměty</string>
   <string name="action_emoji_category_symbols">Symboly</string>
   <string name="action_emoji_category_flags">Vlajky</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nenalezeny žádné výsledky</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Přejít na &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Přejít na <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Vymazat nedávná emodži?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Hlasový vstup</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Hlasový vstup (systém)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Pro jazyk &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt; není nainstalován žádný vstupní model, klepněte pro kontrolu možností.&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Pro jazyk <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g> není nainstalován žádný vstupní model, klepněte pro kontrolu možností.</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Pro použití hlasového vstupu prosím přejděte do Oprávnění a povolte oprávnění Mikrofon</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Správa schránky</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Smazat</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Historie schránky není aktivní</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Pro uložení položek ve schránce povolte její historii. Tím bude uchováno až &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; položek po dobu &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dní (netýká se připnutých). Tuto funkci lze upravit v nastavení.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Pro uložení položek ve schránce povolte její historii. Tím bude uchováno až <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> položek po dobu <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dní (netýká se připnutých). Tuto funkci lze upravit v nastavení.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Povolit historii schránky</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Aplikace nepodporuje vkládání obrázků</string>
@@ -158,11 +158,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Služba kontroly aktualizací</string>
   <string name="autoupdater_update_available_title">Je dostupná aktualizace</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Je dostupná aktualizace (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Klepněte pro stažení&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Je dostupná aktualizace (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Klepněte pro stažení</string>]]></string>
   <string name="autoupdater_dismiss_update">Zavřít</string>
   <string name="autoupdater_perform_update">Aktualizovat</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;Zakázat navrhování slova \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot;?&lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">Zakázat navrhování slova \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot;?</string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">Černá listina</string>
   <!-- Must be fairly short -->
@@ -207,7 +207,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Platba</string>
   <string name="payment_screen_title">Zaplaťte za Klávesnici FUTO</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Klávesnici FUTO používáte &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dní. Pokud je pro vás užitečná, zvažte prosím platbu pro podpoření dalšího vývoje softwaru FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Klávesnici FUTO používáte <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dní. Pokud je pro vás užitečná, zvažte prosím platbu pro podpoření dalšího vývoje softwaru FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Děkujeme za vyzkoušení Klávesnice FUTO! Pokud je pro vás aplikace užitečná, zvažte prosím platbu pro podpoření dalšího vývoje softwaru FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO se věnuje tvorbě kvalitního softwaru, který vás nezneužívá. Tato aplikace vám nikdy nebude zobrazovat reklamy ani shromažďovat vaše osobní údaje.</string>
   <string name="payment_screen_sales_point_development_title">Udržitelný vývoj</string>
@@ -233,8 +233,8 @@
   <string name="payment_screen_other_options">Další možnosti</string>
   <string name="payment_screen_need_help_title">Nápověda</string>
   <string name="payment_screen_need_help_subtitle">Potřebujete poradit? Navštivte naše webové stránky</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Zaplatit skrze Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + daň)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Zaplatit (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + daň)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Zaplatit skrze Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + daň)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Zaplatit (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + daň)</string>]]></string>
   <string name="payment_screen_more_options">Další možnosti</string>
   <string name="payment_screen_payment_complete_title">Platba dokončena</string>
   <string name="payment_screen_aftersales_title">Děkujeme</string>

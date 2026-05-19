@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Flaggen</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Keine Ergebnisse gefunden</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Springen zu &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Springen zu <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Zuletzt verwendete Emojis löschen?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Sprachsteuerung</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Sprachsteuerung (System)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Kein Sprachmodell für &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt; installiert. Tippen, um Optionen zu überprüfen?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Kein Sprachmodell für <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g> installiert. Tippen, um Optionen zu überprüfen?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Bitte gehen Sie zu den App-Einstellungen und aktivieren Sie die Berechtigung Mikrofon, um die Spracheingabe zu verwenden.</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Zwischenablage-Manager</string>
@@ -77,13 +77,13 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Löschen</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Zwischenablageverlauf inaktiv</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Um die Zwischenablage zu speichern, aktivieren Sie den Zwischenablagenverlauf&lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; Elemente für &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; Tage (gilt nicht für gepinnte Elemente).&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Um die Zwischenablage zu speichern, aktivieren Sie den Zwischenablagenverlauf<xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> Elemente für <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> Tage (gilt nicht für gepinnte Elemente).</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Zwischenablageverlauf aktivieren</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">App unterstützt keine Bildinsertion</string>
   <string name="action_clipboard_manager_settings_title">Zwischenablagen-Einstellungen</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Stunden für die Elemente gepinnt bleiben</string>
-  <string name="action_clipboard_manager_settings_maximum_clips">Anzahl gespeicherter nicht gepinnter Elemente </string>
+  <string name="action_clipboard_manager_settings_maximum_clips">Anzahl gespeicherter nicht gepinnter Elemente</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Sensible Elemente speichern</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Wenn aktiviert, werden Elemente aus Passwort-Managern, privaten Fenstern, etc. gespeichert</string>
   <string name="action_clipboard_manager_settings_list_layout">Benutze Listen-Layout anstatt Block-Layout</string>
@@ -158,7 +158,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Update-Prüfservice</string>
   <string name="autoupdater_update_available_title">Update verfügbar</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Ein Update ist verfügbar (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Tippen, um herunterzuladen&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Ein Update ist verfügbar (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Tippen, um herunterzuladen</string>]]></string>
   <string name="autoupdater_dismiss_update">Ignorieren</string>
   <string name="autoupdater_perform_update">Aktualisieren</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -207,7 +207,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Zahlung</string>
   <string name="payment_screen_title">Für FUTO Tastatur bezahlen</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Sie nutzen die FUTO Tastatur seit &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; Tagen. Wenn Sie diese App nützlich finden, ziehen Sie bitte in Betracht, zu zahlen, um die zukünftige Entwicklung der FUTO-Software zu unterstützen.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Sie nutzen die FUTO Tastatur seit <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> Tagen. Wenn Sie diese App nützlich finden, ziehen Sie bitte in Betracht, zu zahlen, um die zukünftige Entwicklung der FUTO-Software zu unterstützen.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Vielen Dank, dass Sie die FUTO Tastatur ausprobiert haben! Wenn Sie diese App nützlich finden, ziehen Sie bitte in Betracht, zu zahlen, um die zukünftige Entwicklung der FUTO-Software zu unterstützen.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO hat sich der Entwicklung guter Software verschrieben, die Sie nicht ausnutzt. Diese App wird Ihnen niemals Werbung anzeigen oder Ihre persönlichen Daten sammeln.</string>
   <string name="payment_screen_sales_point_development_title">Nachhaltige Entwicklung</string>
@@ -233,8 +233,8 @@
   <string name="payment_screen_other_options">Weitere Optionen</string>
   <string name="payment_screen_need_help_title">Hilfe</string>
   <string name="payment_screen_need_help_subtitle">Brauchen Sie Hilfe? Besuchen Sie unsere Website</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Über Google Play bezahlen (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + MwSt.)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Bezahlen (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + MwSt.)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Über Google Play bezahlen (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + MwSt.)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Bezahlen (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + MwSt.)</string>]]></string>
   <string name="payment_screen_more_options">Weitere Optionen</string>
   <string name="payment_screen_payment_complete_title">Zahlung abgeschlossen</string>
   <string name="payment_screen_aftersales_title">Vielen Dank</string>
@@ -367,7 +367,7 @@
   <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Zeige eine Taste links neben der Leertaste für den Schnellzugriff auf eine Aktion. Es wird ein Emoji-Taste platziert, welche in “Aktionen anpassen“ angepasst werden kann</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Zeige eine Taste links neben der Leertaste, um schnell auf eine Aktion zuzugreifen. Bei Deaktivierung wird die zugewiesene Aktion %s verschoben.</string>
   <string name="action_settings_quick_option_language_switch_key">Sprachumschalttaste</string>
-  <string name="action_settings_quick_option_language_switch_key_subtitle">Ersetze die Emoji-Taste durch eine Taste zum Wechseln der Sprache. Geh zu "Aktionen bearbeiten", um etwas anderes einzustellen.</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Ersetze die Emoji-Taste durch eine Taste zum Wechseln der Sprache. Geh zu \"Aktionen bearbeiten\", um etwas anderes einzustellen.</string>
   <string name="action_settings_action_settings">Aktionseinstellungen</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Tastaturgröße ändern</string>
@@ -556,16 +556,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Verwende immer halbbreite Leerzeichen</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Erweiterte Parameter</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Die folgenden Optionen sind experimentell und können in Zukunft entfernt oder geändert werden, wenn sich die interne Funktionsweise der App ändert. Das Ändern dieser Werte kann sich negativ auf Ihre Benutzererfahrung auswirken.
-Info: Beeinflussen nur Englisch</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Die folgenden Optionen sind experimentell und können in Zukunft entfernt oder geändert werden, wenn sich die interne Funktionsweise der App ändert. Das Ändern dieser Werte kann sich negativ auf Ihre Benutzererfahrung auswirken. Info: Beeinflussen nur Englisch</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Transformer LM Stärke</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Ein niedriger Wert bewirkt ein Autokorrekturverhalten ähnlich dem der standard AOSP Tastatur, während höhere Werte mehr vom neuralen Netzwerk beeinflusst werden
-Standardwert ist %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Ein niedriger Wert bewirkt ein Autokorrekturverhalten ähnlich dem der standard AOSP Tastatur, während höhere Werte mehr vom neuralen Netzwerk beeinflusst werden Standardwert ist %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">immer Transformer LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">immer BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Autokorrektur-Schwellenwert</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Ein niedrigerer Schwellenwert korrigiert häufiger (und ist Fehleranfälliger), während ein höherer Schwellenwert weniger oft korrigiert (und weniger Fehleranfällig ist).
-Standardwert ist %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Ein niedrigerer Schwellenwert korrigiert häufiger (und ist Fehleranfälliger), während ein höherer Schwellenwert weniger oft korrigiert (und weniger Fehleranfällig ist). Standardwert ist %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Fehler: Kürzel darf nicht mit Symbol anfangen</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Dateien</string>

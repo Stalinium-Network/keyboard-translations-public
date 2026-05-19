@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Vėliavos</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nerasta rezultatų</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Peršokti į &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Peršokti į <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Išvalyti neseniai naudotus emodžius?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Balso įvestis</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Balso įvestis (Sistema)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Nėra įdiegtas balso įvesties modelis kalbai &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, paliesti, kad patikrintumėte galimybes?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Nėra įdiegtas balso įvesties modelis kalbai <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, paliesti, kad patikrintumėte galimybes?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Eikite į leidimus ir įjunkite mikrofono leidimą, kad naudoti balso įvestį</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Iškirpimo valdymas</string>
@@ -78,7 +78,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Ištrinti</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Iškirpimo istorija neaktyvi</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">Norėdami išsaugoti iškarpinės elementus, įjunkite iškarpinės istoriją. Tai saugos &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; iškarpinės elementus iki &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dienų, išskyrus prikabintus. Tai galite nustatyti nustatymuose.</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[Norėdami išsaugoti iškarpinės elementus, įjunkite iškarpinės istoriją. Tai saugos <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> iškarpinės elementus iki <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dienų, išskyrus prikabintus. Tai galite nustatyti nustatymuose.]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Įjungti iškarpinės istoriją</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Programėlė nepalaiko vaizdų įterpimo</string>
@@ -118,9 +118,9 @@
   <!-- Large, bold 3d white letters in a powerful cinematic perspective -->
   <string name="action_fonttyper_preset_title_dramatictext">Dramatiškas</string>
   <!-- Pink candy-like cursive text -->
-  <string name="action_fonttyper_preset_title_candy">"Saldainis"</string>
+  <string name="action_fonttyper_preset_title_candy">\"Saldainis\"</string>
   <!-- Rainbow colored text with a skewed shadow -->
-  <string name="action_fonttyper_preset_title_rainbow">"Vaivorykštė"</string>
+  <string name="action_fonttyper_preset_title_rainbow">\"Vaivorykštė\"</string>
   <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
   <string name="action_fonttyper_preset_title_horizon">Horizontas</string>
   <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
@@ -160,7 +160,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Atnaujinimo tikrinimo paslauga</string>
   <string name="autoupdater_update_available_title">Yra naujinys</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Yra prieinamas naujinys (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Paspauskite, kad atsisiųstumėte&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Yra prieinamas naujinys (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Paspauskite, kad atsisiųstumėte</string>]]></string>
   <string name="autoupdater_dismiss_update">Atmesti</string>
   <string name="autoupdater_perform_update">Atnaujinti</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -209,7 +209,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Mokėjimas</string>
   <string name="payment_screen_title">Apmokėti už FUTO klaviatūrą</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Jūs naudojate FUTO klaviatūrą jau &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dienų. Jei ši programėlė jums naudinga, prašome apsvarstyti galimybę sumokėti, kad palaikytumėte FUTO programinės įrangos ateities plėtrą.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Jūs naudojate FUTO klaviatūrą jau <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dienų. Jei ši programėlė jums naudinga, prašome apsvarstyti galimybę sumokėti, kad palaikytumėte FUTO programinės įrangos ateities plėtrą.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Ačiū, kad išbandėte FUTO klaviatūrą! Jei ši programėlė jums naudinga, prašome apsvarstyti galimybę sumokėti, kad palaikytumėte FUTO programinės įrangos ateities plėtrą.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO siekia kurti gerą programinę įrangą, kuri nesukelia jums nepatogumų. Ši programėlė niekada nerodys jums skelbimų ar nesirinks jūsų asmeninių duomenų.</string>
   <string name="payment_screen_sales_point_development_title">Tvarus vystymasis</string>
@@ -235,9 +235,9 @@
   <string name="payment_screen_other_options">Kitos galimybės</string>
   <string name="payment_screen_need_help_title">Pagalba</string>
   <string name="payment_screen_need_help_subtitle">Reikia pagalbos? Apsilankykite mūsų svetainėje</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Mokėti per Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PVM)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Mokėti (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PVM)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay2">Mokėti naudojant FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PVM)</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Mokėti per Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + PVM)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Mokėti (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + PVM)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[Mokėti naudojant FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + PVM)]]></string>
   <string name="payment_screen_more_options">Daugiau galimybių</string>
   <string name="payment_screen_payment_complete_title">Mokėjimas baigtas</string>
   <string name="payment_screen_aftersales_title">Ačiū</string>
@@ -283,7 +283,7 @@
     all voice input options are hidden if the "Use System Voice Input" toggle is on.
   -->
   <string name="settings_search_option_exists_but_disabled">Nustatymas neaktyvus, kadangi priklauso nuo kito nustatymo. Bakstelėkite kad nueiti į menių: %1$s</string>
-  <string name="settings_search_menu_title">"Paieška"</string>
+  <string name="settings_search_menu_title">\"Paieška\"</string>
   <string name="settings_search_enter_your_search">Ieškokite…</string>
   <string name="settings_search_no_options_found">Nerasta rezultatų</string>
   <string name="misc_settings_title">Kita</string>
@@ -369,7 +369,7 @@
   <string name="action_settings_quick_option_enable_action_key">Įjungti veiksmo klavišą</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Rodyti klavišą tarp kablelio ir tarpo, kad greitai pasiekti veiksmą. Tai įjungs emodžio klavišą, tačiau tai galima pakeisti.</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Rodyti klavišą tarp kablelio ir tarpo, kad greitai pasiekti veiksmą. Išjungus šį nustatymą, šis veiksmas bus pajudintas: %s</string>
-  <string name="action_settings_quick_option_language_switch_key">"Kalbos keitimo klavišas"</string>
+  <string name="action_settings_quick_option_language_switch_key">\"Kalbos keitimo klavišas\"</string>
   <string name="action_settings_quick_option_language_switch_key_subtitle">Keisti emodžio klavišą su kalbos keitimo klavišu. Jei norite kitą klavišą, eikite į veiksmų redagavimo meniu</string>
   <string name="action_settings_action_settings">Veiksmų nustatymai</string>
   <!-- Keyboard's size settings -->
@@ -474,7 +474,7 @@
   <string name="theme_settings_custom_themes">Asmeninės</string>
   <string name="theme_settings_custom_theme_delete_title">Ištrinti asmeninę temą?</string>
   <string name="theme_settings_custom_theme_delete_body">Tema: %s</string>
-  <string name="theme_settings_custom_theme_delete_confirm">"Ištrinti"</string>
+  <string name="theme_settings_custom_theme_delete_confirm">\"Ištrinti\"</string>
   <string name="theme_settings_custom_theme_delete_cancel">Atšaukti</string>
   <!-- Theme customizer -->
   <string name="theme_customizer_select_background_image_button">Pasirinkti nuotrauką</string>
@@ -581,19 +581,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Visą laiką naudoti pusės pločio tarpą</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Išplėstiniai parametrai</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Šie nustatymai yra eksperimentiniai ir jie ateityje gali būti šalinami arba keičiami. Šių nustatymų keitimas gali neigiamai paveikti jūsų patirtį.
-
-Pastaba: šiuo metu taikomi tik anglų kalbai</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Šie nustatymai yra eksperimentiniai ir jie ateityje gali būti šalinami arba keičiami. Šių nustatymų keitimas gali neigiamai paveikti jūsų patirtį. Pastaba: šiuo metu taikomi tik anglų kalbai</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Transformatoriaus modelio stiprumas</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Mažesnė vertė privers automatinį koregavimą veikti panašiau į AOSP klaviatūrą, o didesnė vertė privers jį labiau priklausyti nuo neuroninio tinklo.
-
-Numatytasis nustatymas yra %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Mažesnė vertė privers automatinį koregavimą veikti panašiau į AOSP klaviatūrą, o didesnė vertė privers jį labiau priklausyti nuo neuroninio tinklo. Numatytasis nustatymas yra %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">visada Transformatoriaus LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">visada BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Automatinio taisymo slenkstis</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Mažesnė riba automatiškai koreguos žodžius dažniau, o didesnė riba automatiškai koreguos žodžius rečiau.
-
-Numatytasis nustatymas yra %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Mažesnė riba automatiškai koreguos žodžius dažniau, o didesnė riba automatiškai koreguos žodžius rečiau. Numatytasis nustatymas yra %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Trumpinys negali prasidėti simboliu</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Failai</string>

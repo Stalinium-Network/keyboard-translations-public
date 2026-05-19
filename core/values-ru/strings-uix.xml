@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Флаги</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Результаты не найдены</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Перейти к &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Перейти к <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Очистить недавние эмодзи?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Голосовой ввод</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Голосовой ввод (Система)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Модель голосового ввода для &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt; не установлена. Нажмите, чтобы проверить варианты?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Модель голосового ввода для <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g> не установлена. Нажмите, чтобы проверить варианты?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Перейдите в меню «Разрешения» и включите разрешение «Микрофон», чтобы использовать голосовой ввод</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Менеджер буфера обмена</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Удалить</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">История буфера обмена неактивна</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Чтобы сохранять текста в буфере обмена, ты можешь включить историю буфера обмена. Это находится в &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; сохранять на&lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; дней. Ты можешь настроить это в настройках.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Чтобы сохранять текста в буфере обмена, ты можешь включить историю буфера обмена. Это находится в <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> сохранять на<xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> дней. Ты можешь настроить это в настройках.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Включить историю буфера обмена</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Приложение не поддерживает вставку изображений</string>
@@ -158,7 +158,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Служба проверки обновлений</string>
   <string name="autoupdater_update_available_title">Доступно обновление</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Доступно обновление (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Нажмите, чтобы скачать&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Доступно обновление (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Нажмите, чтобы скачать</string>]]></string>
   <string name="autoupdater_dismiss_update">Отклонить</string>
   <string name="autoupdater_perform_update">Обновить</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -173,7 +173,7 @@
   <string name="keyboard_language_settings">Настройки</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Нажмите для проверки обновлений, или отметьте в настройках</string>
   <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
-  <string name="keyboard_actionbar_no_dictionary_installed_notice">Нет установленных словарей, скачать? </string>
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Нет установленных словарей, скачать?</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -207,7 +207,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Оплата</string>
   <string name="payment_screen_title">Оплатить FUTO Keyboard</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Вы используете FUTO Keyboard уже &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; дней. Если вы находите это приложение полезным, пожалуйста, подумайте о том, чтобы поддержать дальнейшую разработку программного обеспечения FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Вы используете FUTO Keyboard уже <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> дней. Если вы находите это приложение полезным, пожалуйста, подумайте о том, чтобы поддержать дальнейшую разработку программного обеспечения FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Спасибо, что попробовали FUTO Keyboard! Если вы находите это приложение полезным, пожалуйста, подумайте о том, чтобы поддержать дальнейшую разработку программного обеспечения FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO стремится создавать хорошее программное обеспечение, которое не злоупотребляет вами. Это приложение никогда не будет показывать вам рекламу или собирать ваши личные данные.</string>
   <string name="payment_screen_sales_point_development_title">Устойчивое развитие</string>
@@ -233,9 +233,9 @@
   <string name="payment_screen_other_options">Другие варианты</string>
   <string name="payment_screen_need_help_title">Помощь</string>
   <string name="payment_screen_need_help_subtitle">Нужна помощь? Посетите наш сайт</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Оплатить через Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + налог)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Оплатить (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + налог)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay2">&lt;string name="payment_screen_pay_via_futopay2"&gt;Оплатить через FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + налог)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Оплатить через Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + налог)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Оплатить (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + налог)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Оплатить через FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + налог)</string>]]></string>
   <string name="payment_screen_more_options">Больше вариантов</string>
   <string name="payment_screen_payment_complete_title">Оплата завершена</string>
   <string name="payment_screen_aftersales_title">Спасибо</string>
@@ -557,17 +557,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Всегда использовать половинчатый пробел</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Расширенные параметры</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Опции снизу экспериментальные и могут быть удалены/изменены в будущем. Редактирование опций может повлиять на опыт в бущуем.
-
-Внимание: опции влияют только на ангийский</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Опции снизу экспериментальные и могут быть удалены/изменены в будущем. Редактирование опций может повлиять на опыт в бущуем. Внимание: опции влияют только на ангийский</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Использование LM трансформера</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Понижение значения сделать автозамену более похожую на таковую у AOSP клавиатуры. Повышение значения повышет влияние нейронной сети
-Значение по умолчанию %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Понижение значения сделать автозамену более похожую на таковую у AOSP клавиатуры. Повышение значения повышет влияние нейронной сети Значение по умолчанию %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">всегда использовать LM трансформер</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">всегда использовать BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Порог автозамены</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Низкий порог череват частым автозаменам (и частым ошибкам), когда высокий порог будет показывать редкие автозамены (и редкие ошибки).
-Порог поумолчанию: %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Низкий порог череват частым автозаменам (и частым ошибкам), когда высокий порог будет показывать редкие автозамены (и редкие ошибки). Порог поумолчанию: %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Ошибка: ярлык не может начинаться с символа</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Файлы</string>

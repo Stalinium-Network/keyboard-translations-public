@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Banderas</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">No se encontraron resultados</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Saltar a &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Saltar a <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">¿Limpiar emojis recientes?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Entrada por Voz</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Entrada por Voz (Sistema)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;No hay modelo de entrada por voz instalado para &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, ¿tocar para ver opciones?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">No hay modelo de entrada por voz instalado para <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, ¿tocar para ver opciones?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Por favor vaya a Permisos, y habilite el permiso de Micrófono para habilitar la escritura por voz</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Administrador del Portapapeles</string>
@@ -78,7 +78,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Eliminar</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Historial del Portapapeles Inactivo</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Para guardar elementos en el portapapeles, puedes habilitar el historial de portapapeles. Esto guardará hasta &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; elementos por &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; días (exceptuando elementos fijados). Puedes cambiar esto en configuración.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Para guardar elementos en el portapapeles, puedes habilitar el historial de portapapeles. Esto guardará hasta <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> elementos por <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> días (exceptuando elementos fijados). Puedes cambiar esto en configuración.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Habilitar Historial del Portapapeles</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">La aplicación no admite la inserción de imágenes</string>
@@ -159,7 +159,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Servicio de Verificación de Actualizaciones</string>
   <string name="autoupdater_update_available_title">Actualización Disponible</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Hay una actualización disponible (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Toca para descargar&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Hay una actualización disponible (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Toca para descargar</string>]]></string>
   <string name="autoupdater_dismiss_update">Descartar</string>
   <string name="autoupdater_perform_update">Actualizar</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -208,7 +208,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Pago</string>
   <string name="payment_screen_title">Pagar por FUTO Keyboard</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Has estado usando FUTO Keyboard durante &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; días. Si encuentras útil esta aplicación, considera pagar para apoyar el desarrollo futuro del software FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Has estado usando FUTO Keyboard durante <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> días. Si encuentras útil esta aplicación, considera pagar para apoyar el desarrollo futuro del software FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">¡Gracias por probar FUTO Keyboard! Si encuentras útil esta aplicación, considera pagar para apoyar el desarrollo futuro del software FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO se dedica a crear buen software que no te abuse. Esta aplicación nunca te mostrará anuncios ni recopilará tus datos personales.</string>
   <string name="payment_screen_sales_point_development_title">Desarrollo Sostenible</string>
@@ -234,9 +234,9 @@
   <string name="payment_screen_other_options">Otras Opciones</string>
   <string name="payment_screen_need_help_title">Ayuda</string>
   <string name="payment_screen_need_help_subtitle">¿Necesitas ayuda? Visita nuestro sitio web</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Pagar a través de Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + impuestos)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Pagar (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + impuestos)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay2">&lt;string name="payment_screen_pay_via_futopay2"&gt;Pagar por FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + tax)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Pagar a través de Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + impuestos)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Pagar (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + impuestos)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Pagar por FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + tax)</string>]]></string>
   <string name="payment_screen_more_options">Más opciones</string>
   <string name="payment_screen_payment_complete_title">Pago Completo</string>
   <string name="payment_screen_aftersales_title">Gracias</string>
@@ -246,8 +246,8 @@
   <string name="payment_screen_aftersales_paragraph_2_pending">Tu pago aún está pendiente, pero debería procesarse pronto.</string>
   <string name="payment_screen_aftersales_paragraph_3">Si acabas de pagar, tu pago puede estar en proceso. Deberías recibir un correo electrónico con más información.</string>
   <string name="payment_screen_payment_failed_title">Error de Pago</string>
-  <string name="payment_screen_payment_failed_body">Lamentablemente, tu pago ha fallado por alguna razón. Por favor, contáctanos si necesitas ayuda. Puedes alcanzarnos en keyboard@futo.org, con el botón de abajo, o a través de "Enviar Comentarios" en Ayuda.</string>
-  <string name="payment_screen_payment_failed_body_unconfident">Puede haber habido un problema con tu pago. Si se procesó, deberías recibir un correo electrónico con una clave de licencia. Por favor, contáctanos si necesitas ayuda. Puedes alcanzarnos en keyboard@futo.org, con el botón de abajo, o a través de "Compartir Comentarios" en la pantalla principal.</string>
+  <string name="payment_screen_payment_failed_body">Lamentablemente, tu pago ha fallado por alguna razón. Por favor, contáctanos si necesitas ayuda. Puedes alcanzarnos en keyboard@futo.org, con el botón de abajo, o a través de \"Enviar Comentarios\" en Ayuda.</string>
+  <string name="payment_screen_payment_failed_body_unconfident">Puede haber habido un problema con tu pago. Si se procesó, deberías recibir un correo electrónico con una clave de licencia. Por favor, contáctanos si necesitas ayuda. Puedes alcanzarnos en keyboard@futo.org, con el botón de abajo, o a través de \"Compartir Comentarios\" en la pantalla principal.</string>
   <string name="payment_screen_license_integrity_error">No se pudo verificar la licencia. Si crees que esto es un error, por favor contáctanos.</string>
   <string name="payment_screen_continue_button">Continuar</string>
   <string name="payment_unpaid_version_title">FUTO Keyboard No Pagado</string>
@@ -366,15 +366,15 @@
   <string name="action_settings_title">Acciones</string>
   <string name="action_settings_quick_options_title">Opciones rápidas</string>
   <string name="action_settings_quick_option_enable_action_key">Habilitar boton de acción</string>
-  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Mostrar una tecla a la izquierda de la barra espaciadora para acceder rápidamente a una acción. Habilitar esto pondrá una tecla de emoji, pero podrá ser personalizado en "Editar acciones"</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Mostrar una tecla a la izquierda de la barra espaciadora para acceder rápidamente a una acción. Habilitar esto pondrá una tecla de emoji, pero podrá ser personalizado en \"Editar acciones\"</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Mostrar una tecla a la izquierda de la barra espaciadora para acceder a una acción. Si deshabilitas esta opción se moverá la acción asignada: %s</string>
   <string name="action_settings_quick_option_language_switch_key">Tecla para cambiar de idioma</string>
-  <string name="action_settings_quick_option_language_switch_key_subtitle">Reemplazar la tecla de emoji con una tecla de cambio de idioma. La opción para cambiar esto está en "Editar acciones".</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Reemplazar la tecla de emoji con una tecla de cambio de idioma. La opción para cambiar esto está en \"Editar acciones\".</string>
   <string name="action_settings_action_settings">Configuración de acciones</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Redimensionar Teclado</string>
   <string name="size_settings_subtitle2">Cambiar tamaño de teclado, modo a una mano, flotante, dividido</string>
-  <string name="size_settings_resize_tip">Toca el botón "Redimensionar Teclado" para redimensionar.</string>
+  <string name="size_settings_resize_tip">Toca el botón \"Redimensionar Teclado\" para redimensionar.</string>
   <string name="size_settings_keyboard_modes_tip">Puedes acceder a esto en cualquier lugar con la acción de Modos de Teclado:</string>
   <string name="size_settings_keyboard_modes_portrait_landscape_tip">El tamaño y modo se guardan por separado para las orientaciones vertical y horizontal.</string>
   <string name="size_settings_reset">Restablecer configuraciones de tamaño</string>
@@ -546,7 +546,7 @@
   <string name="credits_menu_contribute_translations_button">Ayúdanos a traducir esta app</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Contribuir diseños</string>
   <string name="credits_menu_contribute_code_button">Contribuir código</string>
-  <string name="credits_menu_project_information_title">información  %s</string>
+  <string name="credits_menu_project_information_title">información %s</string>
   <string name="credits_menu_project_url_link">URL del proyecto</string>
   <!-- Settings category title -->
   <string name="language_specific_settings_title">Configuraciones específicas de idioma</string>
@@ -558,17 +558,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Usar siempre el espacio de ancho medio</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Parámetros Avanzados</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Las opciones de abajo son experimentales y posiblemente sean modificadas o eliminadas conforme el funcionamiento de la aplicación evolucione. Al cambiar estos valores se podría entorpecer tu experiencia.
-
-Nota: estas opciones solo afectarán la escritura en inglés</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Las opciones de abajo son experimentales y posiblemente sean modificadas o eliminadas conforme el funcionamiento de la aplicación evolucione. Al cambiar estos valores se podría entorpecer tu experiencia. Nota: estas opciones solo afectarán la escritura en inglés</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Intensidad del transformador ML</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Un valor menor hará que el autocorrector se comporte de forma más similar a un teclado AOSP estándar, mientras que un valor mayor lo hará más dependiente en la red neuronal.
-El valor predeterminado es %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Un valor menor hará que el autocorrector se comporte de forma más similar a un teclado AOSP estándar, mientras que un valor mayor lo hará más dependiente en la red neuronal. El valor predeterminado es %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">siempre el Transformador ML</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">siempre BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Umbral del autocorrector</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Un umbral menor hará que el autocorrector actúe por su cuenta más seguido (posiblemente, con correcciones equivocadas), mientras que un umbral mayor lo hará menos activo.
-El valor predeterminado es %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Un umbral menor hará que el autocorrector actúe por su cuenta más seguido (posiblemente, con correcciones equivocadas), mientras que un umbral mayor lo hará menos activo. El valor predeterminado es %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Error: el atajo no puede iniciar con un símbolo</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Archivos</string>

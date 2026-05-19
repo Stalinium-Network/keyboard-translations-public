@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Zastave</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nema pronađenih rezultata</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Skoči na &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Skoči na <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Izbrisati nedavne emojije?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Glasovni unos</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Glasovni unos (Sustav)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Nema instaliranog modela glasovnog unosa za &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, dodirnite za provjeru opcija?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Nema instaliranog modela glasovnog unosa za <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, dodirnite za provjeru opcija?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Molimo idite na Dozvole i omogućite dozvolu za mikrofon za korištenje glasovnog unosa</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Upravitelj međuspremnika</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Izbriši</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Povijest međuspremnika neaktivna</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Da biste spremili stavke međuspremnika, možete omogućiti povijest međuspremnika. Ovo će čuvati do &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; stavki tijekom &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dana (pričvršćene stavke su izuzete). Ovo možete konfigurirati u postavkama.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Da biste spremili stavke međuspremnika, možete omogućiti povijest međuspremnika. Ovo će čuvati do <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> stavki tijekom <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dana (pričvršćene stavke su izuzete). Ovo možete konfigurirati u postavkama.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Omogući povijest međuspremnika</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Aplikacija ne podržava umetanje slika</string>
@@ -157,11 +157,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Ažuriraj uslugu provjere</string>
   <string name="autoupdater_update_available_title">Ažuriranje dostupno</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;ažuriranje je dostupno (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Dodirnite za preuzimanje&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">ažuriranje je dostupno (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Dodirnite za preuzimanje</string>]]></string>
   <string name="autoupdater_dismiss_update">Odbaci</string>
   <string name="autoupdater_perform_update">Ažuriraj</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;Dodati riječ \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; na crnu listu za predlaganje?&lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">Dodati riječ \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot; na crnu listu za predlaganje?</string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">Crna lista</string>
   <!-- Must be fairly short -->
@@ -206,7 +206,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Plaćanje</string>
   <string name="payment_screen_title">Platite za FUTO tipkovnicu</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Koristite FUTO tipkovnicu već &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dana. Ako smatrate da je ova aplikacija korisna, razmislite o plaćanju kako biste podržali budući razvoj FUTO softvera.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Koristite FUTO tipkovnicu već <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dana. Ako smatrate da je ova aplikacija korisna, razmislite o plaćanju kako biste podržali budući razvoj FUTO softvera.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Hvala što ste isprobali FUTO tipkovnicu! Ako smatrate da je ova aplikacija korisna, razmislite o plaćanju kako biste podržali budući razvoj FUTO softvera.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO je posvećen razvoju dobrog softvera koji vas ne iskorištava. Ova aplikacija nikada neće prikazivati oglase niti prikupljati vaše osobne podatke.</string>
   <string name="payment_screen_sales_point_development_title">Održivi razvoj</string>
@@ -232,8 +232,8 @@
   <string name="payment_screen_other_options">Druge opcije</string>
   <string name="payment_screen_need_help_title">Pomoć</string>
   <string name="payment_screen_need_help_subtitle">Trebate pomoć? Posjetite našu web stranicu</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Platite putem Google Playa (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PDV)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Platite (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + PDV)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Platite putem Google Playa (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + PDV)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Platite (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + PDV)</string>]]></string>
   <string name="payment_screen_more_options">Više opcija</string>
   <string name="payment_screen_payment_complete_title">Plaćanje završeno</string>
   <string name="payment_screen_aftersales_title">Hvala Vam</string>
@@ -243,8 +243,8 @@
   <string name="payment_screen_aftersales_paragraph_2_pending">Vaša uplata je još uvijek na čekanju, ali bi trebala biti obrađena uskoro.</string>
   <string name="payment_screen_aftersales_paragraph_3">Ako ste upravo platili, vaša uplata se možda još obrađuje, trebali biste primiti e-mail s više informacija.</string>
   <string name="payment_screen_payment_failed_title">Pogreška pri plaćanju</string>
-  <string name="payment_screen_payment_failed_body">Nažalost, vaša uplata nije uspjela iz nekog razloga. Molimo kontaktirajte nas ako trebate pomoć. Možete nas kontaktirati na keyboard@futo.org, putem gumba ispod ili putem opcije "Pošaljite povratne informacije" u pomoći.</string>
-  <string name="payment_screen_payment_failed_body_unconfident">Mogao je doći do problema s vašom uplatom. Ako je uplata prošla, trebali biste primiti e-mail s licenčnim ključem. Molimo kontaktirajte nas ako trebate pomoć. Možete nas kontaktirati na keyboard@futo.org, putem gumba ispod ili putem opcije "Podijelite povratne informacije" na glavnom ekranu.</string>
+  <string name="payment_screen_payment_failed_body">Nažalost, vaša uplata nije uspjela iz nekog razloga. Molimo kontaktirajte nas ako trebate pomoć. Možete nas kontaktirati na keyboard@futo.org, putem gumba ispod ili putem opcije \"Pošaljite povratne informacije\" u pomoći.</string>
+  <string name="payment_screen_payment_failed_body_unconfident">Mogao je doći do problema s vašom uplatom. Ako je uplata prošla, trebali biste primiti e-mail s licenčnim ključem. Molimo kontaktirajte nas ako trebate pomoć. Možete nas kontaktirati na keyboard@futo.org, putem gumba ispod ili putem opcije \"Podijelite povratne informacije\" na glavnom ekranu.</string>
   <string name="payment_screen_license_integrity_error">Nije uspjelo provjeriti licencu. Ako smatrate da je ovo greška, molimo kontaktirajte nas.</string>
   <string name="payment_screen_continue_button">Nastavi</string>
   <string name="payment_unpaid_version_title">Neplaćena FUTO tipkovnica</string>
@@ -549,16 +549,11 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Uvijek koristi razmak polovične širine</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Napredni parametri</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Opcije u nastavku su eksperimentalne i mogu biti uklonjene ili promijenjene u budućnosti kako se unutarnji rad aplikacije mijenja. Promjena ovih vrijednosti može negativno utjecati na vaše iskustvo.
-
-Napomena: Ove postavke utječu samo na engleski jezik
-</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Opcije u nastavku su eksperimentalne i mogu biti uklonjene ili promijenjene u budućnosti kako se unutarnji rad aplikacije mijenja. Promjena ovih vrijednosti može negativno utjecati na vaše iskustvo. Napomena: Ove postavke utječu samo na engleski jezik\u0020</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Snaga Transformer jezičnog modela</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Niža vrijednost će učiniti da automatska ispravka radi sličnije standardnoj AOSP tipkovnici, dok će viša vrijednost povećati ovisnost o neuronskoj mreži.
-Zadano je %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Niža vrijednost će učiniti da automatska ispravka radi sličnije standardnoj AOSP tipkovnici, dok će viša vrijednost povećati ovisnost o neuronskoj mreži. Zadano je %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">uvijek koristi Transformer jezični model</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">uvijek koristi BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Prag automatske ispravke</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Niži prag će češće automatski ispravljati (ali i češće pogrešno ispravljati), dok će viši prag automatsku ispravku koristiti rjeđe (ali s manje pogrešaka).
-Zadano je %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Niži prag će češće automatski ispravljati (ali i češće pogrešno ispravljati), dok će viši prag automatsku ispravku koristiti rjeđe (ali s manje pogrešaka). Zadano je %1$s</string>
 </resources>

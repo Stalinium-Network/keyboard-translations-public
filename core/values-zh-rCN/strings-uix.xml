@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">旗帜</string>
   <string name="action_emoji_category_ascii">美国信息交换标准代码</string>
   <string name="action_emoji_search_no_results_found">未找到结果</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;跳转至&lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">跳转至<xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">清除最近使用的表情？</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">语音输入</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">语音输入 (系统)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;没有为&lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;安装语音输入模型，点击查看选项？&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">没有为<xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>安装语音输入模型，点击查看选项？</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">请打开权限菜单，并授权麦克风使用权限以使用语音输入</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">剪切板管理器</string>
@@ -78,7 +78,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">删除</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">剪切板记录已停用</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;要保存剪切板项目，你可以启用剪切板记录。此功能将保留最多&lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt;个项目，有效期为&lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt;天 (已固定项目除外)。你可以在设置里进行配置。&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">要保存剪切板项目，你可以启用剪切板记录。此功能将保留最多<xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g>个项目，有效期为<xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g>天 (已固定项目除外)。你可以在设置里进行配置。</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">启用剪切板记录</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">应用不支持插入图片</string>
@@ -158,11 +158,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">更新检查服务</string>
   <string name="autoupdater_update_available_title">有新更新可用</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;一个更新可用 (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;)。点击下载&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">一个更新可用 (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>)。点击下载</string>]]></string>
   <string name="autoupdater_dismiss_update">无视</string>
   <string name="autoupdater_perform_update">更新</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;将单词 \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; 加入黑名单，使其不会再被建议？&lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">将单词 \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot; 加入黑名单，使其不会再被建议？</string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">黑名单</string>
   <!-- Must be fairly short -->
@@ -207,7 +207,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">支付</string>
   <string name="payment_screen_title">为FUTO Keyboard支付</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;你已经使用FUTO Keyboard&lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt;天了。若你觉得这个软件十分好用，请考虑通过支付支持FUTO软件的后续开发。&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">你已经使用FUTO Keyboard<xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g>天了。若你觉得这个软件十分好用，请考虑通过支付支持FUTO软件的后续开发。</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">感谢你试用FUTO Keyboard！如果你觉得这款软件十分不错，请考虑通过支付支持FUTO软件的后续开发。</string>
   <string name="payment_screen_sales_paragraph_2">FUTO致力于打造优质软件，绝不侵犯用户权益。本应用绝不会向您展示广告或收集您的个人数据。</string>
   <string name="payment_screen_sales_point_development_title">可持续开发</string>

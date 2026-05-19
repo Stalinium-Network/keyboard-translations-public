@@ -21,7 +21,7 @@
   <string name="action_emoji_title">Emoji</string>
   <!-- Refers to the most recently used emojis -->
   <string name="action_emoji_category_most_recently_used">Recente</string>
-  <string name="action_emoji_category_smileys_emotion">Smiley &amp; Emoție </string>
+  <string name="action_emoji_category_smileys_emotion">Smiley &amp; Emoție</string>
   <string name="action_emoji_category_people_body">Persoane &amp; Corp</string>
   <string name="action_emoji_category_animals_nature">Animale &amp; natură</string>
   <string name="action_emoji_category_food_drink">Mâncare și băutură</string>
@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Steaguri</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Niciun rezultat</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Sări la &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Sări la <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Ștergi emoji recente?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Intrare vocală</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Intrare vocală (sistem)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Nu este instalat modelul de intrare vocală pentru &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, apasă pentru a verifica opțiunile?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Nu este instalat modelul de intrare vocală pentru <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, apasă pentru a verifica opțiunile?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Mergi la Permisiuni și activează permisiunea pentru Microfon ca să poți folosi intrarea vocală</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Manager clipboard</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Șterge</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Istoric clipboard inactiv</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Pentru a salva elementele din clipboard, poți activa istoricul clipboard-ului. Acesta va păstra până la &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; elemente timp de  &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; zile (elementele ancorate nu sunt incluse). Poți configura această opțiune în setări.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Pentru a salva elementele din clipboard, poți activa istoricul clipboard-ului. Acesta va păstra până la <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> elemente timp de <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> zile (elementele ancorate nu sunt incluse). Poți configura această opțiune în setări.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Activează istoric clipboard</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Aplicația nu suportă inserarea de imagini</string>

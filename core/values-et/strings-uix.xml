@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Lipud</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Tulemusi ei leitud</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Mine &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Mine <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Kas tühjendada hiljutiste emotikonide loend?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Häälsisend</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Häälsisend (süsteem)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Häälsisendi mudelit pole paigaldatud &lt;xliff:g name="language" example="español"&gt;%skeelele&lt;/xliff:g&gt;, kas puudutad valikuteks?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Häälsisendi mudelit pole paigaldatud <xliff:g name=\\\"language\\\" example=\\\"español\\\">%skeelele</xliff:g>, kas puudutad valikuteks?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Häälsisendi kasutamiseks mine menüüsse Load ja anna mikrofoni kasutamise luba</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Lõikelaua haldur</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Kustuta</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Lõikelaua ajalugu pole aktiivne</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Lõikelaua üksuste salvestamiseks luba lõikelaua ajalugu. See salvestab kuni &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; üksust &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; päevas (kinnitatud üksused on välja arvatud). Seda saab määrata seadetes.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Lõikelaua üksuste salvestamiseks luba lõikelaua ajalugu. See salvestab kuni <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> üksust <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> päevas (kinnitatud üksused on välja arvatud). Seda saab määrata seadetes.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Lülita lõikelaua ajalugu sisse</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Rakendus ei toeta piltide sisestamist</string>
@@ -138,7 +138,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Uuenduste kontrollimise teenus</string>
   <string name="autoupdater_update_available_title">Uuendus on saadaval</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Saadaval on uuendus (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Puuduta allalaadimiseks&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Saadaval on uuendus (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Puuduta allalaadimiseks</string>]]></string>
   <string name="autoupdater_dismiss_update">Eira</string>
   <string name="autoupdater_perform_update">Uuenda</string>
   <!-- Must be fairly short -->
@@ -181,7 +181,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Tasu</string>
   <string name="payment_screen_title">Tasu FUTO klaviatuuri eest</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Oled kasutanud FUTO klaviatuuri &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; päeva. Kui leiad, et see rakendus on kasulik, kaalu palun tasumist, et toetada FUTO tarkvara edasist arendamist.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Oled kasutanud FUTO klaviatuuri <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> päeva. Kui leiad, et see rakendus on kasulik, kaalu palun tasumist, et toetada FUTO tarkvara edasist arendamist.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Täname FUTO klaviatuuri proovimise eest! Kui leiad, et see rakendus on kasulik, kaalu tasumist, et toetada FUTO tarkvara edasist arendamist.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO on pühendunud hea tarkvara loomisele, mis sind ei kuritarvita. See rakendus ei kuva sulle kunagi reklaame ega kogu sinu isikuandmeid.</string>
   <string name="payment_screen_sales_point_development_title">Jätkusuutlik arendamine</string>
@@ -206,7 +206,7 @@
   <string name="payment_screen_other_options">Muud valikud</string>
   <string name="payment_screen_need_help_title">Abi</string>
   <string name="payment_screen_need_help_subtitle">Kas vajad abi? Külasta meie veebilehte</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Maksa Google Play abil (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + maksud)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Maksa Google Play abil (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + maksud)</string>]]></string>
   <string name="payment_screen_more_options">Rohkem valikuid</string>
   <string name="payment_screen_payment_complete_title">Makse on sooritatud</string>
   <string name="payment_screen_aftersales_title">Aitäh</string>

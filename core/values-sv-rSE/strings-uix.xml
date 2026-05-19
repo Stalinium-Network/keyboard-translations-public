@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Flaggor</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Inga resultat hittades</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Hoppa till &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Hoppa till <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Rensa senaste emojis?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Röstinmatning</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Röstinmatning (System)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Ingen röstinmatningsmodell installerad för &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, tap to check options?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Ingen röstinmatningsmodell installerad för <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, tap to check options?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Gå till Behörigheter och aktivera Mikrofonbehörighet för att använda röstinmatning</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Urklippshanterare</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Ta bort</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Urklippshistorik Inaktiverat</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;För att spara urklipp kan du aktivera urklippshistorik. Det kommer hålla upp till &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; urklipp i &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dagar (fästa räknas inte in i detta). Du kan ställa in detta i inställningarna.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">För att spara urklipp kan du aktivera urklippshistorik. Det kommer hålla upp till <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> urklipp i <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dagar (fästa räknas inte in i detta). Du kan ställa in detta i inställningarna.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Aktivera Urklippshistorik</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Appen stödjer inte bildinsättning</string>
@@ -155,11 +155,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Uppdateringstjänst</string>
   <string name="autoupdater_update_available_title">Uppdatering Tillgänglig</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;En uppdatering är tillgänglig (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Klicka för att ladda ner&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">En uppdatering är tillgänglig (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Klicka för att ladda ner</string>]]></string>
   <string name="autoupdater_dismiss_update">Avvisa</string>
   <string name="autoupdater_perform_update">Uppdatera</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;Svartlista ordet \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; från att föreslås?&lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">Svartlista ordet \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot; från att föreslås?</string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">Svartlista</string>
   <!-- Must be fairly short -->
@@ -200,7 +200,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Betalningar</string>
   <string name="payment_screen_title">Betala för FUTO Tangentbord</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Du har använt FUTO Tangentbord i &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dagar. Om du tycker att appen är användbar får du gärna stödja fortsatt utveckling av FUTO:s mjukvara.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Du har använt FUTO Tangentbord i <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dagar. Om du tycker att appen är användbar får du gärna stödja fortsatt utveckling av FUTO:s mjukvara.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Tack för att du provar FUTO Tangentbord! Om du tycker att appen är användbar får du gärna stödja fortsatt utveckling av FUTO:s mjukvara.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO bygger tillförlitlig mjukvara som inte utnyttjar dig. Den här appen kommer aldrig att visa annonser eller samla in din personliga data.</string>
   <string name="payment_screen_sales_point_development_title">Hållbar Utveckling</string>
@@ -226,8 +226,8 @@
   <string name="payment_screen_other_options">Andra Möjligheter</string>
   <string name="payment_screen_need_help_title">Hjälp</string>
   <string name="payment_screen_need_help_subtitle">Behöver du hjälp? Besök vår webbplats</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Betala via Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + skatt)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Betala (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + skatt)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Betala via Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + skatt)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Betala (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + skatt)</string>]]></string>
   <string name="payment_screen_more_options">Fler möjligheter</string>
   <string name="payment_screen_payment_complete_title">Betalning Sutförd</string>
   <string name="payment_screen_aftersales_title">Tack så mycket</string>

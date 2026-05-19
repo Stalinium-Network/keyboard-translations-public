@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Bandeiras</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nenhum resultado encontrado</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Ir para &lt;xliff:g name="category" example="Bandeiras"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Ir para <xliff:g name=\\\"category\\\" example=\\\"Bandeiras\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Limpar emojis recentes?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Entrada por Voz</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Entrada por Voz (Sistema)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Não há modelo de entrada por voz instalado para &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, toque para verificar opções?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Não há modelo de entrada por voz instalado para <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, toque para verificar opções?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Vá para Permissões e ative a permissão do microfone para utilizar a entrada de voz</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Gestor de Área de Transferência</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Eliminar</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Histórico da Área de Transferência Inativo</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">Para guardar itens da área de transferência, pode ativar o histórico da área de transferência. Deste modo, até &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; itens serão cancelados por &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dias (exceto itens fixados). Pode definir isto nas definições.</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[Para guardar itens da área de transferência, pode ativar o histórico da área de transferência. Deste modo, até <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> itens serão cancelados por <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dias (exceto itens fixados). Pode definir isto nas definições.]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Ativar Histórico da Área de Transferência</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">A aplicação não suporta a inserção de imagens</string>
@@ -85,7 +85,7 @@
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Horas para manter itens desafixados</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Número de itens desafixados para manter</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Salvar itens sensíveis</string>
-  <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Caso ativado, irá guardar itens de gestores de passwords, janelas anónimas, etc </string>
+  <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Caso ativado, irá guardar itens de gestores de passwords, janelas anónimas, etc</string>
   <string name="action_clipboard_manager_settings_list_layout">Usar layout de lista vertical em vez de uma grade</string>
   <string name="action_clipboard_manager_settings_show_pinned_above_others">Manter itens fixados no topo</string>
   <string name="action_clipboard_manager_settings_show_quick_clips">Mostrar textos copiados recentemente na barra de sugestões</string>
@@ -157,7 +157,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Serviço de Verificação de Atualizações</string>
   <string name="autoupdater_update_available_title">Atualização Disponível</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Uma atualização está disponível (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Toque para descarregar&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Uma atualização está disponível (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Toque para descarregar</string>]]></string>
   <string name="autoupdater_dismiss_update">Ignorar</string>
   <string name="autoupdater_perform_update">Atualizar</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -206,7 +206,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Pagamento</string>
   <string name="payment_screen_title">Pagar pelo Teclado FUTO</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Tem utilizado o Teclado FUTO durante &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dias. Se achar esta aplicação útil, considere pagar para apoiar o desenvolvimento futuro do software FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Tem utilizado o Teclado FUTO durante <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dias. Se achar esta aplicação útil, considere pagar para apoiar o desenvolvimento futuro do software FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Obrigado por experimentar o Teclado FUTO! Se achar esta aplicação útil, considere pagar para apoiar o desenvolvimento futuro do software FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">A FUTO está dedicada a criar bom software que não o prejudique. Esta aplicação nunca lhe mostrará anúncios nem recolherá os seus dados pessoais.</string>
   <string name="payment_screen_sales_point_development_title">Desenvolvimento Sustentável</string>
@@ -232,8 +232,8 @@
   <string name="payment_screen_other_options">Outras Opções</string>
   <string name="payment_screen_need_help_title">Ajuda</string>
   <string name="payment_screen_need_help_subtitle">Precisa de ajuda? Visite o nosso site</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Pagar via Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + IVA)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Pagar (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + IVA)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Pagar via Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + IVA)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Pagar (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + IVA)</string>]]></string>
   <string name="payment_screen_more_options">Mais opções</string>
   <string name="payment_screen_payment_complete_title">Pagamento Completo</string>
   <string name="payment_screen_aftersales_title">Obrigado</string>
@@ -363,15 +363,15 @@
   <string name="action_settings_title">Ações</string>
   <string name="action_settings_quick_options_title">Opções rápidas</string>
   <string name="action_settings_quick_option_enable_action_key">Ativar tecla de ação</string>
-  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Mostrar uma tecla à esquerda da barra de espaço para aceder rapidamente a uma ação. Ativar isto colocará a tecla de emoji, mas pode ser personalizada em "Editar Ações".</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Mostrar uma tecla à esquerda da barra de espaço para aceder rapidamente a uma ação. Ativar isto colocará a tecla de emoji, mas pode ser personalizada em \"Editar Ações\".</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Mostrar uma tecla ao lado esquerdo da barra de espaço para acessar uma ação de forma rápida. Desativar isto moverá a ação atualmente atribuída: %s</string>
   <string name="action_settings_quick_option_language_switch_key">Tecla de seleção de idioma</string>
-  <string name="action_settings_quick_option_language_switch_key_subtitle">Substitua a tecla de emoji por uma tecla de troca de idioma. Vá a "Editar Ações" para inserir outra coisa.</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Substitua a tecla de emoji por uma tecla de troca de idioma. Vá a \"Editar Ações\" para inserir outra coisa.</string>
   <string name="action_settings_action_settings">Definições de ação</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Redimensionar Teclado</string>
   <string name="size_settings_subtitle2">Altere o tamanho do teclado, use em uma mão só, faça-o flutuante, ou dividido</string>
-  <string name="size_settings_resize_tip">Toque no botão "Redimensionar Teclado" para redimensionar.</string>
+  <string name="size_settings_resize_tip">Toque no botão \"Redimensionar Teclado\" para redimensionar.</string>
   <string name="size_settings_keyboard_modes_tip">Pode aceder a isto em qualquer lugar com a ação Modos de Teclado:</string>
   <string name="size_settings_keyboard_modes_portrait_landscape_tip">O tamanho e o modo são armazenados separadamente para o modo retrato e o modo paisagem.</string>
   <string name="size_settings_reset">Repor definições de tamanho</string>
@@ -549,15 +549,11 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Usar sempre espaço de meia largura</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Parâmetros Avançados</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">As opções abaixo são experimentais e podem ser removidas ou alteradas no futuro, à medida que o funcionamento interno da app for alterado. Alterar estes valores pode ter um impacto negativo na sua experiência.
-
-Nota: afetam apenas o inglês.</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">As opções abaixo são experimentais e podem ser removidas ou alteradas no futuro, à medida que o funcionamento interno da app for alterado. Alterar estes valores pode ter um impacto negativo na sua experiência. Nota: afetam apenas o inglês.</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Intensidade do Transformador LM</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Um valor menor fará com que o corretor automático se comporte mais como o do teclado AOSP padrão, enquanto um valor maior o tornará mais dependente da rede neural.
-O predefinido é %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Um valor menor fará com que o corretor automático se comporte mais como o do teclado AOSP padrão, enquanto um valor maior o tornará mais dependente da rede neural. O predefinido é %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">sempre o Transformador LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">sempre o BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Valor limite do corretor automático</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Um valor menor fará o corretor automático ser mais frequente (com mais chances de correções erradas), já um valor maior fará o corretor automático ser menos frequente (com menos chances de correções erradas).
-O padrão é %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Um valor menor fará o corretor automático ser mais frequente (com mais chances de correções erradas), já um valor maior fará o corretor automático ser menos frequente (com menos chances de correções erradas). O padrão é %1$s</string>
 </resources>

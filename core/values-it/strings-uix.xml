@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Bandiere</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nessun risultato trovato</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Vai a &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Vai a <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Cancella emoji recenti?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Input Vocale</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Input Vocale (Sistema)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Nessun modello di input vocale installato per &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, tocca per controllare le opzioni?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Nessun modello di input vocale installato per <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, tocca per controllare le opzioni?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Vai in Permessi e abilita il permesso Microfono per usare l’input vocale</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Gestore Appunti</string>
@@ -75,7 +75,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Elimina</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Cronologia degli Appunti non attiva</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Per salvare gli elementi negli appunti, puoi abilitare la cronologia appunti. Verranno conservati fino a &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; elementi per &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; giorni (gli elementi fissati sono esclusi). Puoi configurarlo nelle impostazioni.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Per salvare gli elementi negli appunti, puoi abilitare la cronologia appunti. Verranno conservati fino a <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> elementi per <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> giorni (gli elementi fissati sono esclusi). Puoi configurarlo nelle impostazioni.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Abilita Cronologia Appunti</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">L’app non supporta l’inserimento di immagini</string>
@@ -150,10 +150,10 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Servizio Controllo Aggiornamenti</string>
   <string name="autoupdater_update_available_title">Aggiornamento Disponibile</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Un aggiornamento è disponibile (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Clicca per installarlo&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Un aggiornamento è disponibile (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Clicca per installarlo</string>]]></string>
   <string name="autoupdater_perform_update">Aggiorna</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;Rimuovi la parola \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; dall\'essere suggerita? &lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">Rimuovi la parola \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot; dall\'essere suggerita? </string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">Blacklist</string>
   <!-- Must be fairly short -->
@@ -198,7 +198,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Pagamento</string>
   <string name="payment_screen_title">Paga per Tastiera FUTO</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Stai utilizzando la Tastiera FUTO da &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; giorni. Se trovate questa applicazione utile, considerate l\'idea di pagare per sostenere lo sviluppo di futuri software FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Stai utilizzando la Tastiera FUTO da <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> giorni. Se trovate questa applicazione utile, considerate l\'idea di pagare per sostenere lo sviluppo di futuri software FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Grazie per aver provato la Tastiera FUTO! Se trovate questa applicazione utile, considerate l\'idea di pagare per sostenere lo sviluppo di futuri software FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO si dedica alla creazione di un buon software che non abusa di voi. Questa applicazione non vi servirà mai annunci pubblicitari né raccoglierà i vostri dati personali.</string>
   <string name="payment_screen_sales_point_development_title">Sviluppo Sostenibile</string>
@@ -224,8 +224,8 @@
   <string name="payment_screen_other_options">Altre Opzioni</string>
   <string name="payment_screen_need_help_title">Aiuto</string>
   <string name="payment_screen_need_help_subtitle">Avete bisogno di aiuto? Visitate il nostro sito web</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Paga attraverso Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + tasse)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Paga (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + tasse)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Paga attraverso Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + tasse)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Paga (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + tasse)</string>]]></string>
   <string name="payment_screen_more_options">Più opzioni</string>
   <string name="payment_screen_payment_complete_title">Pagamento completato</string>
   <string name="payment_screen_aftersales_title">Grazie</string>
@@ -523,15 +523,11 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Usa sempre lo spazio a metà larghezza</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Parametri avanzati</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Le opzioni seguenti sono sperimentali e potrebbero essere rimosse o modificate in futuro in base a cambiamenti nel funzionamento interno dell\'app. La modifica di questi valori potrebbe avere un impatto negativo sulla tua esperienza.
-
-Nota: queste riguardano solo la lingua inglese</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Un valore più basso renderà il comportamento della correzione automatica più simile a quello della tastiera AOSP standard, mentre un valore più alto la renderà più dipendente dalla rete neurale
-Il valore predefinito è %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Le opzioni seguenti sono sperimentali e potrebbero essere rimosse o modificate in futuro in base a cambiamenti nel funzionamento interno dell\'app. La modifica di questi valori potrebbe avere un impatto negativo sulla tua esperienza. Nota: queste riguardano solo la lingua inglese</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Un valore più basso renderà il comportamento della correzione automatica più simile a quello della tastiera AOSP standard, mentre un valore più alto la renderà più dipendente dalla rete neurale Il valore predefinito è %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">sempre BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Soglia di correzione automatica</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Una soglia più bassa eseguirà la correzione automatica più spesso (e correggerà più spesso in modo errato), mentre una soglia più alta eseguirà la correzione automatica meno spesso (e correggerà meno spesso in modo errato).
-Il valore predefinito è %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Una soglia più bassa eseguirà la correzione automatica più spesso (e correggerà più spesso in modo errato), mentre una soglia più alta eseguirà la correzione automatica meno spesso (e correggerà meno spesso in modo errato). Il valore predefinito è %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Errore: la scorciatoia non può iniziare con un simbolo</string>
   <string name="personal_dictionary_imported_additional_files_list_header">File</string>

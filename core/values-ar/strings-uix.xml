@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">أعلام</string>
   <string name="action_emoji_category_ascii">رموز ASCII</string>
   <string name="action_emoji_search_no_results_found">لا نتائج</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;انتقل إلى &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">انتقل إلى <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">مسح الرموز التعبيرية الأخيرة؟</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">الإدخال الصوتي</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">الإدخال الصوتي (النظام)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;لا يوجد نموذج إدخال صوتي مثبت للغة &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;، اضغط للتحقق من الخيارات؟&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">لا يوجد نموذج إدخال صوتي مثبت للغة <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>، اضغط للتحقق من الخيارات؟</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">يرجى الانتقال إلى الأذونات وتفعيل إذن الميكروفون لاستخدام الصوتي</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">مدير الحافظة</string>

@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Flagi</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">Nie znaleziono wyników</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Przejdź do &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Przejdź do <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Wyczyścić ostatnie emotikony?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Wprowadzanie głosowe</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Wprowadzanie głosowe (Systemowe)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Nie zainstalowano modelu wprowadzania głosowego dla &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, dotknij, aby sprawdzić opcje?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Nie zainstalowano modelu wprowadzania głosowego dla <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, dotknij, aby sprawdzić opcje?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Przyznaj uprawnienia do mikrofonu dla klawiatury FUTO, aby korzystać z opcji wprowadzania głosowego</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Menedżer schowka</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Usuń</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Historia schowka nieaktywna</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Możesz włączyć historię schowka zapisywać elementy w schowku. Historia przechowuje maks &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; elementów przez &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; dni (nie dotyczy przypiętych elementów). Można to zmienić w ustawieniach.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Możesz włączyć historię schowka zapisywać elementy w schowku. Historia przechowuje maks <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> elementów przez <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> dni (nie dotyczy przypiętych elementów). Można to zmienić w ustawieniach.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Włącz historię schowka</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Aplikacja nie obsługuje wstawiania obrazów</string>
@@ -157,7 +157,7 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Usługa sprawdzania aktualizacji</string>
   <string name="autoupdater_update_available_title">Dostępna aktualizacja</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Dostępna jest aktualizacja (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Dotknij, aby pobrać&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Dostępna jest aktualizacja (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Dotknij, aby pobrać</string>]]></string>
   <string name="autoupdater_dismiss_update">Odrzuć</string>
   <string name="autoupdater_perform_update">Aktualizuj</string>
   <!-- These strings can appear in the keyboard itself -->
@@ -206,7 +206,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Płatność</string>
   <string name="payment_screen_title">Zapłać za klawiaturę FUTO</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Używasz klawiatury FUTO od &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; dni. Jeśli uważasz, że ta aplikacja jest przydatna, rozważ wsparcie rozwoju oprogramowania FUTO.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Używasz klawiatury FUTO od <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> dni. Jeśli uważasz, że ta aplikacja jest przydatna, rozważ wsparcie rozwoju oprogramowania FUTO.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Dziękujemy za wypróbowanie klawiatury FUTO! Jeśli uważasz, że ta aplikacja jest przydatna, rozważ wsparcie rozwoju oprogramowania FUTO.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO dąży do tworzenia oprogramowania, które nie gromadzi danych użytkowników. Ta aplikacja nigdy nie wyświetli Ci reklam, ani nie zbierze Twoich danych osobowych.</string>
   <string name="payment_screen_sales_point_development_title">Zrównoważony rozwój</string>
@@ -232,8 +232,8 @@
   <string name="payment_screen_other_options">Inne opcje</string>
   <string name="payment_screen_need_help_title">Pomoc</string>
   <string name="payment_screen_need_help_subtitle">Potrzebujesz pomocy? Odwiedź naszą stronę internetową</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Zapłać przez Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + podatek)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Zapłać (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + podatek)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Zapłać przez Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + podatek)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Zapłać (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + podatek)</string>]]></string>
   <string name="payment_screen_more_options">Więcej opcji</string>
   <string name="payment_screen_payment_complete_title">Płatność zakończona</string>
   <string name="payment_screen_aftersales_title">Dziękujemy</string>
@@ -333,7 +333,7 @@
   <string name="resource_importer_import_title">Zaimportuj - %1$s</string>
   <string name="resource_importer_error_wordlist_1">Błąd: Ten plik wydaje się być listą źródłową słów (_wordlist.combined) zamiast skompilowanym plikiem słownika (.dict).</string>
   <string name="resource_importer_error_wordlist_2">Proszę pobrać skompilowany plik słownika, a nie listę słów. Jeśli samodzielnie stworzyłeś tę listę, skompiluj ją za pomocą zewnętrznego narzędzia dicttool.</string>
-  <string name="resource_importer_error_invalid_fiile">Błąd: Plik nie został rozpoznany. Plik może być niewłaściwy lub uszkodzony. Pobierz plik ponownie lub spróbuj użyć innego pliku.</string>
+  <string name="resource_importer_error_invalid_fiile">Błąd: Plik nie został rozpoznany. Plik może być niewłaściwy lub uszkodzony. Pobierz plik ponownie lub spróbuj użyć innego pliku.</string>
   <string name="resource_importer_cancel_button">Anuluj</string>
   <string name="resource_importer_import_button">Importuj</string>
   <string name="resource_importer_file_info">Informacje o pliku: %1$s</string>
@@ -363,10 +363,10 @@
   <string name="action_settings_title">Akcje</string>
   <string name="action_settings_quick_options_title">Szybkie ustawienia</string>
   <string name="action_settings_quick_option_enable_action_key">Włącz przycisk akcji</string>
-  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Pokaż przycisk na lewo od spacji, który uruchamia szybką akcję. Włączenie tej opcji wstawi przycisk emoji, ale można go zmienić w menu "Edytuj Akcje"</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Pokaż przycisk na lewo od spacji, który uruchamia szybką akcję. Włączenie tej opcji wstawi przycisk emoji, ale można go zmienić w menu \"Edytuj Akcje\"</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Pokaż przycisk na lewo od spacji, który uruchamia szybką akcję. Wyłączenie tej opcji przesunie aktualnie przypisaną akcję: %s</string>
   <string name="action_settings_quick_option_language_switch_key">Przycisk zmiany języka</string>
-  <string name="action_settings_quick_option_language_switch_key_subtitle">Przycisk zmiany języka zamiast emoji. Wejdź w "Edytuj Akcje" aby wybrać co innego.</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Przycisk zmiany języka zamiast emoji. Wejdź w \"Edytuj Akcje\" aby wybrać co innego.</string>
   <string name="action_settings_action_settings">Ustawienia akcji</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Zmień rozmiar klawiatury</string>
@@ -430,7 +430,7 @@
   <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Dźwięku nie będzie słychać jeśli dzwonek jest wyciszony albo w trybie wibracji.</string>
   <string name="typing_settings_enable_clipboard_history">Historia schowka</string>
   <string name="typing_settings_enable_clipboard_history_tags">kopiuj, wklej</string>
-  <string name="typing_settings_delete_pasted_text_on_backspace">Backspace usuwa wklejony/wstawiony tekst </string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Backspace usuwa wklejony/wstawiony tekst</string>
   <string name="typing_settings_revert_correction_on_backspace">Backspace cofa autokorektę</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Tryb automatycznego wstawiania spacji</string>
@@ -549,17 +549,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Zawsze używaj wąskiej spacji</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Zaawansowane parametry</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Poniższe opcje są eksperymentalne i w przyszłości mogą być usunięte lub zmienione, jeśli zmienią się wewnętrzne algorytmy aplikacji. Zmiana tych ustawień może negatywnie wpływać na wygodę użytkowania.
-
-Uwaga: Te ustawienia dotyczą tylko języka angielskiego</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Poniższe opcje są eksperymentalne i w przyszłości mogą być usunięte lub zmienione, jeśli zmienią się wewnętrzne algorytmy aplikacji. Zmiana tych ustawień może negatywnie wpływać na wygodę użytkowania. Uwaga: Te ustawienia dotyczą tylko języka angielskiego</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Siła modelu językowego transformera</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Niższe wartości sprawią, że autokorekta będzie bardziej zbliżona do standardowej klawiatury AOSP. Przy wyższych wartościach będzie ona bardziej polegała na sieci neuronowej
-Wartość domyślna: %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Niższe wartości sprawią, że autokorekta będzie bardziej zbliżona do standardowej klawiatury AOSP. Przy wyższych wartościach będzie ona bardziej polegała na sieci neuronowej Wartość domyślna: %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">zawsze Transformer LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">zawsze BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Próg Autokorekty</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Niższy próg sprawi, że autokorekta będzie częściej poprawiała słowo (i częściej poprawia źle). Przy wyższym progu autokorekta poprawia rzadziej (i rzadziej poprawia źle).
-Wartość domyślna: %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Niższy próg sprawi, że autokorekta będzie częściej poprawiała słowo (i częściej poprawia źle). Przy wyższym progu autokorekta poprawia rzadziej (i rzadziej poprawia źle). Wartość domyślna: %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Błąd: Skrót nie może zaczynać się od symbolu</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Pliki</string>

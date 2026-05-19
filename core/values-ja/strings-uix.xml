@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">旗</string>
   <string name="action_emoji_category_ascii">ASCII</string>
   <string name="action_emoji_search_no_results_found">該当なし</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;: &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt; へジャンプ</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">: <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string> へジャンプ]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">最近の絵文字をクリアしますか？</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">音声入力</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">音声入力（システム）</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;: &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;音声入力モデルがインストールされていません。タップでオプションを確認しますか？&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">: <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>音声入力モデルがインストールされていません。タップでオプションを確認しますか？</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">音声入力を行うには、設定のアプリの権限からマイクを有効にしてください</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">クリップボードマネージャー</string>
@@ -77,7 +77,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">削除</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">クリップボード履歴を無効にする</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;クリップボードの項目を保存するには、クリップボード履歴を有効にしてください。これにより、最大&lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt;件の項目を&lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt;日間保存できます（ピン留めされた項目は対象外です）。この機能は設定から変更することができます。&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">クリップボードの項目を保存するには、クリップボード履歴を有効にしてください。これにより、最大<xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g>件の項目を<xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g>日間保存できます（ピン留めされた項目は対象外です）。この機能は設定から変更することができます。</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">クリップボード履歴を有効にする</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">このアプリは画像挿入をサポートしていません。</string>
@@ -158,11 +158,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">アップデート確認サービス</string>
   <string name="autoupdater_update_available_title">アップデートが可能</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;アップデートが可能です (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). ダウンロードするにはタップしてください&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">アップデートが可能です (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). ダウンロードするにはタップしてください</string>]]></string>
   <string name="autoupdater_dismiss_update">無視</string>
   <string name="autoupdater_perform_update">アップデート</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;「&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;」を入力候補から除外しますか？&lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">「<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>」を入力候補から除外しますか？</string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">ブラックリスト</string>
   <!-- Must be fairly short -->
@@ -207,7 +207,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">決済</string>
   <string name="payment_screen_title">FUTO キーボードの購入</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;FUTO キーボードを&lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt;日間使用しています。このアプリが役に立つと思われる場合は、FUTO ソフトウェアの今後の開発を支援するため、ぜひお支払いをご検討ください。&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">FUTO キーボードを<xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g>日間使用しています。このアプリが役に立つと思われる場合は、FUTO ソフトウェアの今後の開発を支援するため、ぜひお支払いをご検討ください。</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">FUTO キーボードをご利用いただきありがとうございます！ もしこのアプリが便利だと感じたら、今後の FUTO ソフトウェア開発を支援するために購入をご検討ください。</string>
   <string name="payment_screen_sales_paragraph_2">FUTO は権利を濫用しない、良いソフトウェアの提供に専念しています。このアプリは広告を表示したり、個人情報を収集したりすることは決してありません。</string>
   <string name="payment_screen_sales_point_development_title">持続可能な開発</string>
@@ -233,8 +233,8 @@
   <string name="payment_screen_other_options">その他オプション</string>
   <string name="payment_screen_need_help_title">ヘルプ</string>
   <string name="payment_screen_need_help_subtitle">お困りですか？ウェブサイトをご覧ください。</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Google Play で支払う（&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt;＋税）&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;支払う（&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt;＋税）&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Google Play で支払う（<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g>＋税）</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">支払う（<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g>＋税）</string>]]></string>
   <string name="payment_screen_more_options">その他オプション</string>
   <string name="payment_screen_payment_complete_title">支払い完了</string>
   <string name="payment_screen_aftersales_title">ありがとうございました</string>
@@ -556,17 +556,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">常に半角スペースを使用します</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">高度なパラメタ</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">以下のオプションは実験的なものであり、アプリの内部仕様の変更に伴い将来的に削除または変更される可能性があります。これらの値を変更すると、使用感に悪影響を及ぼすことがあります。
-
-注意：これらは英語入力にのみ影響します。</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">以下のオプションは実験的なものであり、アプリの内部仕様の変更に伴い将来的に削除または変更される可能性があります。これらの値を変更すると、使用感に悪影響を及ぼすことがあります。 注意：これらは英語入力にのみ影響します。</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">変換器 LM 強度</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">値を低くすると、自動修正の動作が標準の AOSP キーボードにより近くなり、値を高くするとニューラルネットワークへの依存度が高くなります。
-デフォルトは %1$s です。</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">値を低くすると、自動修正の動作が標準の AOSP キーボードにより近くなり、値を高くするとニューラルネットワークへの依存度が高くなります。 デフォルトは %1$s です。</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">必ず変換器 LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">必ずバイナリー辞書</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">自動修正しきい値</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">しきい値を低くすると自動修正がより頻繁に行われますが、その分、誤修正も増えます。逆にしきい値を高くすると自動修正が少なくなりますが、その分、誤修正も減ります。
-デフォルトは %1$s です。</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">しきい値を低くすると自動修正がより頻繁に行われますが、その分、誤修正も増えます。逆にしきい値を高くすると自動修正が少なくなりますが、その分、誤修正も減ります。 デフォルトは %1$s です。</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">エラー：ショートカットを記号で始めることはできません</string>
   <string name="personal_dictionary_imported_additional_files_list_header">ファイル</string>

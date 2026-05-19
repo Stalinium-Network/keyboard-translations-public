@@ -32,7 +32,7 @@
   <string name="action_emoji_category_flags">Lá cờ</string>
   <string name="action_emoji_category_ascii">Biểu tượng ASCII</string>
   <string name="action_emoji_search_no_results_found">Không tìm thấy kết quả</string>
-  <string name="action_emoji_jump_to_category">&lt;string name="action_emoji_jump_to_category"&gt;Chuyển đến &lt;xliff:g name="category" example="Flags"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="action_emoji_jump_to_category"><![CDATA[<string name=\\\"action_emoji_jump_to_category\\\">Chuyển đến <xliff:g name=\\\"category\\\" example=\\\"Flags\\\">%s</xliff:g></string>]]></string>
   <!-- Refers to clearing the most recently used emoji list -->
   <string name="action_emoji_clear_recent_emojis_question">Xóa emoji gần đây?</string>
   <!-- Must be fairly short -->
@@ -46,7 +46,7 @@
   <string name="action_voice_input_title">Nhập bằng giọng nói</string>
   <!-- Same as the one above but it uses the device's default system voice input instead of the built-in -->
   <string name="action_system_voice_input_title">Nhập bằng giọng nói (Hệ thống)</string>
-  <string name="action_voice_input_no_model_for_language_x_installed">&lt;string name="action_voice_input_no_model_for_language_x_installed"&gt;Không có mô hình nhập bằng giọng nói nào được cài đặt cho &lt;xliff:g name="language" example="español"&gt;%s&lt;/xliff:g&gt;, bấm để kiểm tra tùy chọn?&lt;/string&gt;</string>
+  <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Không có mô hình nhập bằng giọng nói nào được cài đặt cho <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g>, bấm để kiểm tra tùy chọn?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Vui lòng vào cài đặt Quyền và bật quyền sử dụng micrô để nhập bằng giọng nói</string>
   <!-- For clipboard manager action -->
   <string name="action_clipboard_manager_title">Trình quản lý Bảng nhớ tạm</string>
@@ -78,7 +78,7 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_delete_corrupted_clipboard_button">Xóa</string>
   <string name="action_clipboard_manager_error_clipboard_history_disabled_title">Lịch sử Bảng nhớ tạm Không hoạt động</string>
-  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2">&lt;string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"&gt;Để lưu các mục trong bảng nhớ tạm, bạn có thể bật lịch sử bảng nhớ tạm. Tính năng này sẽ lưu giữ tối đa &lt;xliff:g id="numItems" example="25"&gt;%1$s&lt;/xliff:g&gt; mục trong &lt;xliff:g id="numDays" example="3"&gt;%2$s&lt;/xliff:g&gt; ngày (các mục được ghim sẽ không bị giới hạn). Bạn có thể điều chỉnh trong cài đặt.&lt;/string&gt;</string>
+  <string name="action_clipboard_manager_error_clipboard_history_disabled_text_v2"><![CDATA[<string name=\\\"action_clipboard_manager_error_clipboard_history_disabled_text_v2\\\">Để lưu các mục trong bảng nhớ tạm, bạn có thể bật lịch sử bảng nhớ tạm. Tính năng này sẽ lưu giữ tối đa <xliff:g id=\\\"numItems\\\" example=\\\"25\\\">%1$s</xliff:g> mục trong <xliff:g id=\\\"numDays\\\" example=\\\"3\\\">%2$s</xliff:g> ngày (các mục được ghim sẽ không bị giới hạn). Bạn có thể điều chỉnh trong cài đặt.</string>]]></string>
   <string name="action_clipboard_manager_enable_clipboard_history_button">Bật Lịch sử Bảng nhớ tạm</string>
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Ứng dụng không hỗ trợ chèn hình ảnh</string>
@@ -160,11 +160,11 @@
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Dịch vụ kiểm tra cập nhật</string>
   <string name="autoupdater_update_available_title">Bản cập nhật có sẵn</string>
-  <string name="autoupdater_update_available_body">&lt;string name="autoupdater_update_available_body"&gt;Một bản cập nhật đang có sẵn (&lt;xliff:g name="versionDiff" example="v1 -&amp;gt; v2"&gt;%s&lt;/xliff:g&gt;). Bấm để tải xuống&lt;/string&gt;</string>
+  <string name="autoupdater_update_available_body"><![CDATA[<string name=\\\"autoupdater_update_available_body\\\">Một bản cập nhật đang có sẵn (<xliff:g name=\\\"versionDiff\\\" example=\\\"v1 -&gt; v2\\\">%s</xliff:g>). Bấm để tải xuống</string>]]></string>
   <string name="autoupdater_dismiss_update">Bỏ qua</string>
   <string name="autoupdater_perform_update">Cập nhật</string>
   <!-- These strings can appear in the keyboard itself -->
-  <string name="keyboard_suggest_blacklist_body">&lt;string name="keyboard_suggest_blacklist_body"&gt;Đưa từ \&amp;quot;&lt;xliff:g name="wordToBlacklist" example="crane"&gt;%s&lt;/xliff:g&gt;\&amp;quot; vào danh sách đen để không gợi ý nữa?&lt;/string&gt;</string>
+  <string name="keyboard_suggest_blacklist_body"><![CDATA[<string name=\\\"keyboard_suggest_blacklist_body\\\">Đưa từ \\&quot;<xliff:g name=\\\"wordToBlacklist\\\" example=\\\"crane\\\">%s</xliff:g>\\&quot; vào danh sách đen để không gợi ý nữa?</string>]]></string>
   <!-- Must be fairly short -->
   <string name="keyboard_suggest_add_word_to_blacklist">Danh sách đen</string>
   <!-- Must be fairly short -->
@@ -209,7 +209,7 @@
   <!-- Payment screen -->
   <string name="payment_screen_short_title">Thanh toán</string>
   <string name="payment_screen_title">Thanh toán cho Bàn phím FUTO</string>
-  <string name="payment_screen_sales_paragraph_1">&lt;string name="payment_screen_sales_paragraph_1"&gt;Bạn đã thanh toán cho Bàn phím FUTO trong &lt;xliff:g name="days" example="30"&gt;%d&lt;/xliff:g&gt; ngày. Nếu bạn thấy ứng dụng này hữu ích, vui lòng cân nhắc trả phí để hỗ trợ phát triển phần mềm FUTO trong tương lai.&lt;/string&gt;</string>
+  <string name="payment_screen_sales_paragraph_1"><![CDATA[<string name=\\\"payment_screen_sales_paragraph_1\\\">Bạn đã thanh toán cho Bàn phím FUTO trong <xliff:g name=\\\"days\\\" example=\\\"30\\\">%d</xliff:g> ngày. Nếu bạn thấy ứng dụng này hữu ích, vui lòng cân nhắc trả phí để hỗ trợ phát triển phần mềm FUTO trong tương lai.</string>]]></string>
   <string name="payment_screen_sales_paragraph_1_alt">Cảm ơn bạn đã thử Bàn phím FUTO! Nếu bạn thấy ứng dụng này hữu ích, hãy cân nhắc trả phí để hỗ trợ phát triển phần mềm FUTO trong tương lai.</string>
   <string name="payment_screen_sales_paragraph_2">FUTO cam kết tạo ra phần mềm tốt, không gây hại cho bạn. Ứng dụng này sẽ không bao giờ hiển thị quảng cáo hoặc thu thập dữ liệu cá nhân của bạn.</string>
   <string name="payment_screen_sales_point_development_title">Phát triển bền vững</string>
@@ -235,25 +235,25 @@
   <string name="payment_screen_other_options">Tùy chọn khác</string>
   <string name="payment_screen_need_help_title">Hỗ trợ</string>
   <string name="payment_screen_need_help_subtitle">Cần hỗ trợ? Truy cập trang web của chúng tôi</string>
-  <string name="payment_screen_pay_via_google">&lt;string name="payment_screen_pay_via_google"&gt;Thanh toán qua Google Play (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + thuế)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay">&lt;string name="payment_screen_pay_via_futopay"&gt;Thanh toán (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + thuế)&lt;/string&gt;</string>
-  <string name="payment_screen_pay_via_futopay2">&lt;string name="payment_screen_pay_via_futopay2"&gt;Thanh toán qua FUTO Pay (&lt;xliff:g name="price" example="~$2.99"&gt;%s&lt;/xliff:g&gt; + thuế)&lt;/string&gt;</string>
+  <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Thanh toán qua Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + thuế)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Thanh toán (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + thuế)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Thanh toán qua FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + thuế)</string>]]></string>
   <string name="payment_screen_more_options">Thêm tùy chọn</string>
   <string name="payment_screen_payment_complete_title">Thanh toán hoàn tất</string>
   <string name="payment_screen_aftersales_title">Cảm ơn bạn</string>
   <string name="payment_screen_aftersales_title_pending">Thanh toán đang chờ xử lý</string>
-  <string name="payment_screen_aftersales_paragraph_1">Cảm ơn bạn đã mua Bàn phím FUTO! </string>
+  <string name="payment_screen_aftersales_paragraph_1">Cảm ơn bạn đã mua Bàn phím FUTO!</string>
   <string name="payment_screen_aftersales_paragraph_2">Việc mua hàng của bạn sẽ giúp bàn phím FUTO và các dự án FUTO khác tiếp tục phát triển.</string>
   <string name="payment_screen_aftersales_paragraph_2_pending">Thanh toán của bạn vẫn đang xử lý, nhưng sẽ sớm xong thôi.</string>
   <string name="payment_screen_aftersales_paragraph_3">Nếu bạn vừa thanh toán, khoản thanh toán của bạn có thể vẫn đang được xử lý, bạn sẽ nhận được email cung cấp thêm thông tin.</string>
   <string name="payment_screen_payment_failed_title">Lỗi thanh toán</string>
-  <string name="payment_screen_payment_failed_body">Rất tiếc, vì lý do nào đó, thanh toán của bạn không thành công. Vui lòng liên hệ với chúng tôi nếu bạn cần hỗ trợ. Bạn có thể liên hệ với chúng tôi qua email keyboard@futo.org, bằng nút bên dưới hoặc bằng cách sử dụng Gửi Phản Hồi trong mục Trợ Giúp. </string>
+  <string name="payment_screen_payment_failed_body">Rất tiếc, vì lý do nào đó, thanh toán của bạn không thành công. Vui lòng liên hệ với chúng tôi nếu bạn cần hỗ trợ. Bạn có thể liên hệ với chúng tôi qua email keyboard@futo.org, bằng nút bên dưới hoặc bằng cách sử dụng Gửi Phản Hồi trong mục Trợ Giúp.</string>
   <string name="payment_screen_payment_failed_body_unconfident">Có thể đã xảy ra sự cố với khoản thanh toán của bạn. Nếu giao dịch thành công, bạn sẽ nhận được email chứa mã bản quyền. Vui lòng liên hệ với chúng tôi nếu bạn cần hỗ trợ. Bạn có thể liên hệ với chúng tôi qua email keyboard@futo.org, bằng nút bên dưới hoặc bằng cách sử dụng tính năng Chia sẻ Phản hồi trên màn hình chính.</string>
   <string name="payment_screen_license_integrity_error">Không xác minh được giấy phép. Nếu bạn cho rằng đây là lỗi, vui lòng liên hệ với chúng tôi.</string>
   <string name="payment_screen_continue_button">Tiếp tục</string>
   <string name="payment_unpaid_version_title">Chưa thanh toán Bàn phím FUTO</string>
   <string name="payment_unpaid_version_indicator">Chưa thanh toán</string>
-  <string name="payment_paid_version_indicator">Cảm ơn bạn đã sử dụng phiên bản trả phí của Bàn phím FUTO! </string>
+  <string name="payment_paid_version_indicator">Cảm ơn bạn đã sử dụng phiên bản trả phí của Bàn phím FUTO!</string>
   <!-- Lack of automatic updates notice -->
   <string name="manual_update_notice_title">Thông báo cập nhật</string>
   <string name="manual_update_notice_paragraph_1">Ứng dụng này không kết nối mạng và không thể kiểm tra cập nhật tự động. Tuy nhiên, bạn có thể kiểm tra cập nhật thủ công.</string>
@@ -305,13 +305,13 @@
   <string name="language_settings_resource_unsupported_indicator">(Không hỗ trợ)</string>
   <string name="language_settings_resource_builtin_dictionary_name">Từ điển tích hợp sẵn</string>
   <string name="language_settings_resource_voice_input_selected">Bạn có muốn khôi phục mô hình nhập bằng giọng nói về mặc định hay thay thế bằng tệp khác không?</string>
-  <string name="language_settings_resource_voice_input_selected_no_default_warning">Không có mô hình nhập bằng giọng nói tích hợp nào dành cho ngôn ngữ này, vì vậy nếu bạn xóa, tính năng nhập bằng giọng nói sẽ ngừng hoạt động đối với ngôn ngữ này cho đến khi bạn nhập một mô hình khác! </string>
+  <string name="language_settings_resource_voice_input_selected_no_default_warning">Không có mô hình nhập bằng giọng nói tích hợp nào dành cho ngôn ngữ này, vì vậy nếu bạn xóa, tính năng nhập bằng giọng nói sẽ ngừng hoạt động đối với ngôn ngữ này cho đến khi bạn nhập một mô hình khác!</string>
   <string name="language_settings_resource_voice_input_selected_unset">Bạn chưa thiết lập mô hình nhập bằng giọng nói tùy chỉnh nào cho ngôn ngữ này. Bạn có thể khám phá các mục tải xuống trực tuyến hoặc nhập từ tệp.</string>
   <string name="language_settings_resource_transformer_selected">Bạn có muốn khôi phục mô hình transformer về mặc định hoặc thay thế bằng tệp khác không?</string>
-  <string name="language_settings_resource_transformer_selected_no_default_warning">Không có mô hình transformer tích hợp nào dành cho ngôn ngữ này, vì vậy nếu bạn xóa nó, dự đoán từ dựa trên transformer sẽ ngừng hoạt động đối với ngôn ngữ này cho đến khi bạn nhập một mô hình khác! </string>
+  <string name="language_settings_resource_transformer_selected_no_default_warning">Không có mô hình transformer tích hợp nào dành cho ngôn ngữ này, vì vậy nếu bạn xóa nó, dự đoán từ dựa trên transformer sẽ ngừng hoạt động đối với ngôn ngữ này cho đến khi bạn nhập một mô hình khác!</string>
   <string name="language_settings_resource_transformer_selected_unset">Bạn chưa thiết lập mô hình transformer tùy chỉnh cho ngôn ngữ này. Bạn có thể khám phá các bản tải xuống trực tuyến hoặc nhập từ tệp.</string>
   <string name="language_settings_resource_dictionary_selected">Bạn có muốn khôi phục từ điển về mặc định hay thay thế bằng tệp khác không?</string>
-  <string name="language_settings_resource_dictionary_selected_no_default_warning">Không có từ điển tích hợp sẵn nào dành cho ngôn ngữ này, vì vậy nếu bạn xóa từ điển này, tính năng tự động sửa và dự đoán từ sẽ ngừng hoạt động đối với ngôn ngữ này cho đến khi bạn nhập một từ điển khác! </string>
+  <string name="language_settings_resource_dictionary_selected_no_default_warning">Không có từ điển tích hợp sẵn nào dành cho ngôn ngữ này, vì vậy nếu bạn xóa từ điển này, tính năng tự động sửa và dự đoán từ sẽ ngừng hoạt động đối với ngôn ngữ này cho đến khi bạn nhập một từ điển khác!</string>
   <string name="language_settings_resource_dictionary_selected_unset">Bạn chưa thiết lập từ điển tùy chỉnh cho ngôn ngữ này. Bạn có thể khám phá các bản tải xuống trực tuyến hoặc nhập từ tệp.</string>
   <string name="language_settings_resource_replace_button">Thay thế</string>
   <string name="language_settings_resource_import_file_button">Nhập</string>
@@ -343,7 +343,7 @@
   <string name="resource_importer_file_info">Thông tin tệp: %1$s</string>
   <string name="resource_importer_importing">Nhập cho ngôn ngữ: %1$s</string>
   <string name="resource_importer_importing_cfg">Nhập thiết lập… Vui lòng không đóng cửa sổ này cho đến khi quá trình nhập hoàn tất (5 đến 10 giây)</string>
-  <string name="resource_importer_select_language">Chọn ngôn ngữ để nhập: </string>
+  <string name="resource_importer_select_language">Chọn ngôn ngữ để nhập:</string>
   <string name="resource_importer_warning_language_missing">Tệp này có vẻ như dành cho ngôn ngữ (%1$s) không được bật trong cài đặt</string>
   <string name="resource_importer_warning_cfg_backup_is_destructive2">Bạn có chắc chắn muốn nhập bản sao lưu cấu hình này không? Tác vụ này sẽ thay thế tất cả cài đặt của bạn, từ điển cá nhân (toàn hệ thống), từ vựng đã học, bất kỳ tài nguyên đã nhập nào, và nhiều hơn nữa. Nếu bạn không chắc chắn, hãy sao lưu dữ liệu thêm một lần nữa trước khi thực hiện việc này.</string>
   <string name="resource_importer_warning_cfg_backup_newer_version">Bản sao lưu thiết lập này được tạo bằng phiên bản Bàn phím FUTO mới hơn, và có thể không được nhập đúng cách. Hãy thử cập nhật Bàn phím FUTO trước.</string>
@@ -367,7 +367,7 @@
   <string name="action_settings_title">Hành động</string>
   <string name="action_settings_quick_options_title">Tùy chọn nhanh</string>
   <string name="action_settings_quick_option_enable_action_key">Bật phím hành động</string>
-  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Hiển thị một phím ở bên trái phím cách để truy cập nhanh vào một tác vụ. Kích hoạt tính năng này sẽ hiển thị một phím biểu tượng cảm xúc, nhưng bạn có thể tùy chỉnh nó trong mục "Chỉnh sửa tác vụ"</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Hiển thị một phím ở bên trái phím cách để truy cập nhanh vào một tác vụ. Kích hoạt tính năng này sẽ hiển thị một phím biểu tượng cảm xúc, nhưng bạn có thể tùy chỉnh nó trong mục \"Chỉnh sửa tác vụ\"</string>
   <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Hiển thị một phím ở bên trái phím cách để truy cập nhanh vào một tác vụ. Vô hiệu hóa chức năng này sẽ di chuyển tác vụ hiện đang được gán: %s</string>
   <string name="action_settings_quick_option_language_switch_key">Phím chuyển ngôn ngữ</string>
   <string name="action_settings_quick_option_language_switch_key_subtitle">Thay thế phím biểu tượng cảm xúc bằng phím chuyển đổi ngôn ngữ. Vào mục “Chỉnh sửa tác vụ” để thêm chức năng khác.</string>
@@ -376,9 +376,9 @@
   <string name="size_settings_title">Đổi kích cỡ bàn phím</string>
   <string name="size_settings_subtitle2">Thay đổi kích cỡ bàn phím, và bật chế độ một tay, nổi, chia đôi</string>
   <string name="size_settings_resize_tip">Chạm nút \"Đổi kích cỡ bàn phím\" để đổi kích cỡ.</string>
-  <string name="size_settings_keyboard_modes_tip">Bạn có thể truy cập vào đây ở bất cứ đâu bằng hành động Chế độ bàn phím: </string>
+  <string name="size_settings_keyboard_modes_tip">Bạn có thể truy cập vào đây ở bất cứ đâu bằng hành động Chế độ bàn phím:</string>
   <string name="size_settings_keyboard_modes_portrait_landscape_tip">Kích cỡ và chế độ được lưu riêng biệt cho bàn phím dọc và ngang.</string>
-  <string name="size_settings_reset">Đặt lại cài đặt kích cỡ </string>
+  <string name="size_settings_reset">Đặt lại cài đặt kích cỡ</string>
   <string name="size_settings_reset_subtitle">Nhấn để đặt lại tất cả kích thước và chế độ cho cả dạng dọc và ngang về mặc định</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
   <string name="morekey_settings_title">Nhấn giữ phím &amp; Phím cách</string>
@@ -491,7 +491,7 @@
   <string name="dev_settings_title">Cài đặt nhà phát triển</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Nhập bằng giọng nói</string>
-  <string name="voice_input_settings_builtin_disabled_notice">Đã tắt nhập bằng giọng nói tích hợp sẵn! </string>
+  <string name="voice_input_settings_builtin_disabled_notice">Đã tắt nhập bằng giọng nói tích hợp sẵn!</string>
   <string name="voice_input_settings_disable_builtin_voice_input">Tắt nhập bằng giọng nói</string>
   <string name="voice_input_settings_disable_builtin_voice_input_subtitle">Sử dụng nhập bằng giọng nói được cung cấp bởi ứng dụng bên ngoài</string>
   <string name="voice_input_settings_indication_sounds">Âm thanh chỉ dẫn</string>
@@ -579,16 +579,13 @@
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Luôn sử dụng khoảng cách nửa chiều rộng</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Tham số nâng cao</string>
-  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Các tùy chọn bên dưới mang tính thử nghiệm và có thể bị loại bỏ hoặc thay đổi trong tương lai khi các hoạt động nội bộ của ứng dụng thay đổi. Việc thay đổi các giá trị này có thể ảnh hưởng xấu đến trải nghiệm của bạn.
-Lưu ý: Các tùy chọn này chỉ ảnh hưởng đến ngôn ngữ Tiếng Anh</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Các tùy chọn bên dưới mang tính thử nghiệm và có thể bị loại bỏ hoặc thay đổi trong tương lai khi các hoạt động nội bộ của ứng dụng thay đổi. Việc thay đổi các giá trị này có thể ảnh hưởng xấu đến trải nghiệm của bạn. Lưu ý: Các tùy chọn này chỉ ảnh hưởng đến ngôn ngữ Tiếng Anh</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Cường độ LM của máy biến áp</string>
-  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Giá trị thấp hơn sẽ làm cho tính năng tự động sửa lỗi hoạt động giống với bàn phím AOSP tiêu chuẩn hơn, trong khi giá trị cao hơn sẽ làm cho tính năng này phụ thuộc nhiều hơn vào mạng nơ-ron
-Mặc định là %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Giá trị thấp hơn sẽ làm cho tính năng tự động sửa lỗi hoạt động giống với bàn phím AOSP tiêu chuẩn hơn, trong khi giá trị cao hơn sẽ làm cho tính năng này phụ thuộc nhiều hơn vào mạng nơ-ron Mặc định là %1$s</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">luôn luôn là máy biến áp LM</string>
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">luôn luôn là BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Ngưỡng tự động sửa lỗi</string>
-  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Ngưỡng thấp hơn sẽ tự động sửa lỗi thường xuyên hơn (và sửa lỗi sai thường xuyên hơn), trong khi ngưỡng cao hơn sẽ tự động sửa lỗi ít thường xuyên hơn (và sửa lỗi sai ít thường xuyên hơn).
-Mặc định là %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Ngưỡng thấp hơn sẽ tự động sửa lỗi thường xuyên hơn (và sửa lỗi sai thường xuyên hơn), trong khi ngưỡng cao hơn sẽ tự động sửa lỗi ít thường xuyên hơn (và sửa lỗi sai ít thường xuyên hơn). Mặc định là %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Lỗi: Phím tắt không được bắt đầu bằng ký hiệu</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Tệp</string>
