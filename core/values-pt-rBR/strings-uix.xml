@@ -67,6 +67,9 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_clear_unpinned_items_button">Limpar</string>
   <string name="action_clipboard_manager_clear_clipboard">Limpar área de transferência</string>
+  <string name="action_clipboard_manager_search">Buscar na área de transferência…</string>
+  <string name="action_clipboard_manager_enter_your_search">Digite um termo de pesquisa…</string>
+  <string name="action_clipboard_manager_no_clips_found">Nenhum resultado encontrado</string>
   <string name="action_clipboard_manager_error_device_locked_title">Dispositivo bloqueado</string>
   <string name="action_clipboard_manager_error_device_locked_text">Desbloqueie o dispositivo para acessar o histórico da área de transferência</string>
   <string name="action_clipboard_manager_error_general_title">Erro da área de transferência</string>
@@ -519,6 +522,8 @@
   <string name="voice_input_settings_long_form_subtitle">Se desativado, a entrada por voz será interrompida após 30 segundos.</string>
   <string name="voice_input_settings_autostop_vad">Parar automaticamente no silêncio</string>
   <string name="voice_input_settings_autostop_vad_subtitle">Parar automaticamente ao detectar silêncio. Você pode ter que parar manualmente de qualquer jeito se há muito barulho de fundo.</string>
+  <string name="voice_input_settings_animate_bubble">Animações</string>
+  <string name="voice_input_settings_animate_bubble_subtitle">Exibir uma bolha que reage à fala</string>
   <string name="voice_input_settings_change_models">Modelos</string>
   <string name="voice_input_settings_change_models_subtitle">Para alterar os modelos, visite o menu de Idiomas e modelos</string>
   <!-- Prediction menu -->
@@ -607,6 +612,10 @@
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Um valor menor fará que a correção automática seja mais frequente (com mais chances de correções erradas), já um valor maior fará que a correção automática seja menos frequente (com menos chances de correções erradas). O padrão é %1$s</string>
   <!-- Personal dictionary -->
   <string name="personal_dictionary_shortcut_error_symbols">Erro: O atalho não pode iniciar com um símbolo</string>
+  <plurals name="personal_dictionary_language_word_count">
+    <item quantity="one">%1$s palavra</item>
+    <item quantity="other">%1$s palavras</item>
+  </plurals>
   <string name="personal_dictionary_imported_additional_files_list_header">Arquivos</string>
   <string name="personal_dictionary_import_additional_file">Importar</string>
   <string name="personal_dictionary_words_list_header">Palavras</string>
