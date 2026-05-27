@@ -381,9 +381,6 @@
   <string name="morekey_settings_kind_misc_common_example">t.ex. [ß] på [s] på alla latinska skriftspråk</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Skrivinställningar</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Svepskrivning (alfa)</string>
-  <string name="typing_settings_swipe_subtitle">Svep mellan tangenter för att skriva ord.</string>
   <string name="typing_settings_suggest_emojis">Emoji-förslag</string>
   <string name="typing_settings_suggest_emojis_subtitle">Föreslå emojis när du skriver</string>
   <string name="typing_settings_vibration_strength">Vibration</string>

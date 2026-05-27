@@ -417,9 +417,6 @@
   <string name="morekey_settings_kind_misc_common_example">npr. [ß] na [s] u svim jezicima koji koriste latinično pismo</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Preferencije tipkanja</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Tipkanje povlačenjem (alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Omogućite povlačenje s tipke na tipku za pisanje riječi.</string>
   <string name="typing_settings_suggest_emojis">Prijedlozi emojija</string>
   <string name="typing_settings_suggest_emojis_subtitle">Predlažite emojije dok tipkate</string>
   <string name="typing_settings_vibration_strength">Vibracija</string>

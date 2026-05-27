@@ -365,9 +365,6 @@
   <string name="morekey_settings_kind_misc_common_example">例如：在拉丁书写体系中[s]上方的[ß]</string>
   <!-- typing settings -->
   <string name="typing_settings_title">输入偏好</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">划动输入（Alpha）</string>
-  <string name="typing_settings_swipe_subtitle">允许通过在按键与按键中划动来输入。</string>
   <string name="typing_settings_suggest_emojis">表情建议</string>
   <string name="typing_settings_suggest_emojis_subtitle">在输入时提供帮情建议</string>
   <string name="typing_settings_vibration_strength">振动</string>

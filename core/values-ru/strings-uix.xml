@@ -419,9 +419,6 @@
   <string name="morekey_settings_kind_misc_common_example">например, [ß] на [s] во всех языках с латинским алфавитом</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Предпочтения ввода</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Ввод жестами (альфа)</string>
-  <string name="typing_settings_swipe_subtitle">Позволяет проводить от клавиши к клавише для ввода слов.</string>
   <string name="typing_settings_suggest_emojis">Предложения эмодзи</string>
   <string name="typing_settings_suggest_emojis_subtitle">Предлагать эмодзи во время ввода</string>
   <string name="typing_settings_vibration_strength">Вибрация</string>

@@ -298,9 +298,6 @@
   <string name="morekey_settings_kind_misc_common_example">bijv. [ß] op [s] in alle Latijnse schrift-talen</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Typvoorkeuren</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Veeg Typen (alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Sta toe dat u van toets naar toets veegt om woorden te schrijven.</string>
   <string name="typing_settings_suggest_emojis">Emoji-suggesties</string>
   <string name="typing_settings_suggest_emojis_subtitle">\"Stel emoji\'s voor terwijl u typt\"</string>
   <string name="typing_settings_vibration_strength">Trilling</string>

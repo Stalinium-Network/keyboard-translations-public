@@ -431,9 +431,6 @@
   <string name="morekey_settings_kind_misc_common_example">exemplo: [ß] no [s] em idiomas de script Latim</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Preferências de digitação</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Digitação por gestos (em alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Permitir deslizar de tecla em tecla para escrever palavras.</string>
   <string name="typing_settings_suggest_emojis">Sugestões de emoji</string>
   <string name="typing_settings_suggest_emojis_subtitle">Sugerir emojis enquanto você digita</string>
   <string name="typing_settings_vibration_strength">Vibração</string>

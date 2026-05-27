@@ -417,9 +417,6 @@
   <string name="morekey_settings_kind_misc_common_example">np. [ß] na [s] we wszystkich językach pisma łacińskiego</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Preferencje pisania</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Pisanie gestami (wersja alfa)</string>
-  <string name="typing_settings_swipe_subtitle">Zezwól na przesuwanie palcem po klawiszach, aby pisać słowa.</string>
   <string name="typing_settings_suggest_emojis">Sugestie emotikonów</string>
   <string name="typing_settings_suggest_emojis_subtitle">Sugeruj emotikony podczas pisania</string>
   <string name="typing_settings_vibration_strength">Wibracja</string>

@@ -421,9 +421,6 @@
   <string name="morekey_settings_kind_misc_common_example">ví dụ: [ß] trên [s] trong tất cả các ngôn ngữ viết bằng chữ Latinh</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Tùy chọn gõ</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Gõ bằng cách vuốt (Phiên bản alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Cho phép vuốt từ phím này sang phím khác để viết chữ.</string>
   <string name="typing_settings_suggest_emojis">Gợi ý biểu tượng cảm xúc</string>
   <string name="typing_settings_suggest_emojis_subtitle">Gợi ý emoji khi đang gõ chữ</string>
   <string name="typing_settings_vibration_strength">Rung</string>

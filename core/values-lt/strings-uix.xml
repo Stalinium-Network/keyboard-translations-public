@@ -421,9 +421,6 @@
   <string name="morekey_settings_kind_misc_common_example">pvz. [ß] ant [s] visose lotyniško rašto kalbose</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Rašymo nuostatos</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Braukimo rašymas (alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Leisti braukti nuo klavišo iki klavišo rašant žodžius.</string>
   <string name="typing_settings_suggest_emojis">Emodžių pasiūlymai</string>
   <string name="typing_settings_suggest_emojis_subtitle">Pasiūlyti emodžius rašant</string>
   <string name="typing_settings_vibration_strength">Vibracija</string>

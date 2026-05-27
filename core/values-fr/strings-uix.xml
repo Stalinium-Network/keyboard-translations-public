@@ -417,9 +417,6 @@
   <string name="morekey_settings_kind_misc_common_example">\"p. ex. [ß] sur [s] dans toutes les langues utilisant l\'alphabet latin\"</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Préférences de saisie</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Saisie par glissement (alpha)</string>
-  <string name="typing_settings_swipe_subtitle">\"Permettre de glisser d\'une touche à l\'autre pour écrire des mots.\"</string>
   <string name="typing_settings_suggest_emojis">\"Suggestions d\'émojis\"</string>
   <string name="typing_settings_suggest_emojis_subtitle">Suggérer des émojis pendant que vous tapez</string>
   <string name="typing_settings_vibration_strength">Vibration</string>

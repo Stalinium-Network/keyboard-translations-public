@@ -420,9 +420,6 @@
   <string name="morekey_settings_kind_misc_common_example">p. ej. [ß] en [s] en todos los idiomas de escritura latina</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Preferencias de Escritura</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Escritura por Deslizamiento (alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Permitir deslizar de tecla a tecla para escribir palabras.</string>
   <string name="typing_settings_suggest_emojis">Sugerencias de Emojis</string>
   <string name="typing_settings_suggest_emojis_subtitle">Sugerir emojis mientras escribes</string>
   <string name="typing_settings_vibration_strength">Vibración</string>

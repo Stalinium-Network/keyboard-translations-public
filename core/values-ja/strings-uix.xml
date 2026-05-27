@@ -418,9 +418,6 @@
   <string name="morekey_settings_kind_misc_common_example">例： ラテン文字を使用する言語の場合、[ß] を [s] に割り当てる</string>
   <!-- typing settings -->
   <string name="typing_settings_title">入力設定</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">スワイプ入力（アルファ版）</string>
-  <string name="typing_settings_swipe_subtitle">キーからキーへと指をスライド（スワイプ）して単語を入力できます。</string>
   <string name="typing_settings_suggest_emojis">絵文字候補</string>
   <string name="typing_settings_suggest_emojis_subtitle">入力中に絵文字を候補に表示する</string>
   <string name="typing_settings_vibration_strength">振動</string>

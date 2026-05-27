@@ -410,9 +410,6 @@
   <string name="morekey_settings_kind_misc_common_example">наприклад, [ß] на [s] у всіх мовах латинського письма</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Налаштування вводу</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Введення жестами (альфа)</string>
-  <string name="typing_settings_swipe_subtitle">Дозволити проведення від клавіші до клавіші для написання слів.</string>
   <string name="typing_settings_suggest_emojis">Пропозиції емоджі</string>
   <string name="typing_settings_suggest_emojis_subtitle">Пропонувати емоджі під час введення тексту</string>
   <string name="typing_settings_vibration_strength">Вібрація</string>

@@ -380,9 +380,6 @@
   <string name="morekey_settings_kind_misc_common_example">örn. [ß] [s] tuşunda tüm Latin alfabesi dillerinde</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Yazma Tercihleri</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Kaydırarak Yazma (alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Kelimeleri yazmak için tuşlar arasında kaydırmaya izin verin.</string>
   <string name="typing_settings_suggest_emojis">Emoji Önerileri</string>
   <string name="typing_settings_suggest_emojis_subtitle">Yazarken emojileri önerin</string>
   <string name="typing_settings_vibration_strength">Titreşim</string>

@@ -418,9 +418,6 @@
   <string name="morekey_settings_kind_misc_common_example">z.B. [ß] auf [s] in allen lateinischen Schriftsprachen</string>
   <!-- typing settings -->
   <string name="typing_settings_title">Tipppräferenzen</string>
-  <!-- When translating, rename it to gesture typing if it makes more sense for that language -->
-  <string name="typing_settings_swipe">Wisch-Tippen (Alpha)</string>
-  <string name="typing_settings_swipe_subtitle">Erlauben Sie das Wischen von Taste zu Taste, um Wörter zu schreiben.</string>
   <string name="typing_settings_suggest_emojis">Emoji-Vorschläge</string>
   <string name="typing_settings_suggest_emojis_subtitle">Vorschläge für Emojis während des Tippens anzeigen</string>
   <string name="typing_settings_vibration_strength">Vibration</string>
