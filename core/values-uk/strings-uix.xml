@@ -389,13 +389,6 @@
   <string name="morekey_settings_show_hints_tags">додаткові символи, альтернативні клавіші, символи, спливні клавіші</string>
   <string name="morekey_settings_duration">Тривалість довгого натискання</string>
   <string name="morekey_settings_duration_subtitle">Як довго клавішу потрібно натискати, щоб вважати це довгим натисканням</string>
-  <string name="morekey_settings_backspace_behavior">Поведінка клавіші видалення при утримуванні або проведенні</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Видалити символи</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Видалити цілі слова</string>
-  <string name="morekey_settings_space_behavior">Поведінка клавіші пробілу</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Проведення переміщує курсор, довге натискання перемикає мову</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Проведення змінює мову, довге натискання переміщує курсор</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Проведення та довге натискання лише переміщують курсор</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Цифри</string>
   <string name="morekey_settings_kind_numbers_example">наприклад, [1] на [q]</string>

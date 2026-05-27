@@ -397,13 +397,6 @@
   <string name="morekey_settings_show_hints_tags">追加文字、Altキー、記号、ポップアップキー</string>
   <string name="morekey_settings_duration">長押しの時間</string>
   <string name="morekey_settings_duration_subtitle">長押しと見なされるまでのキーのプレス時間</string>
-  <string name="morekey_settings_backspace_behavior">長押しやスワイプ時のバックスペース動作</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">文字を削除</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">単語を削除</string>
-  <string name="morekey_settings_space_behavior">スペースバーの動作</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">スワイプでカーソル移動、長押しで言語切り替え</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">スワイプで言語切り替え、長押しでカーソル移動</string>
-  <string name="morekey_settings_space_behavior_only_cursor">スワイプと長押しでカーソルのみ移動</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">数字</string>
   <string name="morekey_settings_kind_numbers_example">例：[1] は [q]</string>

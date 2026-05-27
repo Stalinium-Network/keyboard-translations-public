@@ -397,13 +397,6 @@
   <string name="morekey_settings_show_hints_tags">zusätzliche Zeichen, Alternativtasten, Symbole, Pop-Up-Tasten</string>
   <string name="morekey_settings_duration">Langdruckdauer</string>
   <string name="morekey_settings_duration_subtitle">Wie lange eine Taste gedrückt werden muss, um als Langdruck betrachtet zu werden</string>
-  <string name="morekey_settings_backspace_behavior">Verhalten der Rücktaste beim Halten oder Wischen</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Zeichen löschen</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Ganze Wörter löschen</string>
-  <string name="morekey_settings_space_behavior">Verhalten der Leertaste</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Wischen bewegt den Cursor, Langdrücken wechselt die Sprache</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Wischen ändert die Sprache, Langdrücken bewegt den Cursor</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Wischen und Langdrücken bewegen nur den Cursor</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Zahlen</string>
   <string name="morekey_settings_kind_numbers_example">z.B. [1] auf [q]</string>

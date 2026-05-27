@@ -400,13 +400,6 @@
   <string name="morekey_settings_show_hints_tags">ký tự bổ sung, phím alt, biểu tượng, phím bật lên</string>
   <string name="morekey_settings_duration">Thời gian nhấn giữ</string>
   <string name="morekey_settings_duration_subtitle">Cần phải nhấn giữ phím trong bao lâu để được coi là nhấn lâu</string>
-  <string name="morekey_settings_backspace_behavior">Hành vi của phím xóa khi bấm giữ hoặc vuốt</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Xóa ký tự</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Xóa toàn bộ từ</string>
-  <string name="morekey_settings_space_behavior">Hành vi của phím cách</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Vuốt để di chuyển con trỏ, nhấn giữ để chuyển đổi ngôn ngữ</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Vuốt để chuyển ngôn ngữ, nhấn giữ để di chuyển con trỏ</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Vuốt và nhấn giữ chỉ di chuyển con trỏ</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Số</string>
   <string name="morekey_settings_kind_numbers_example">v.d. [1] trên [q]</string>

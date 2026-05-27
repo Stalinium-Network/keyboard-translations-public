@@ -367,10 +367,6 @@
   <string name="morekey_settings_show_hints">Zobrazovat nápovědy</string>
   <string name="morekey_settings_duration">Délka dlouhého stisku</string>
   <string name="morekey_settings_duration_subtitle">Jak dlouho musí být klávesa stisknuta, aby to bylo považováno za dlouhý stisk</string>
-  <string name="morekey_settings_backspace_behavior">Chování klávesy backspace při držení nebo přejíždění</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Mazat znaky</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Mazat celá slova</string>
-  <string name="morekey_settings_space_behavior">Chování mezerníku</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Čísla</string>
   <string name="morekey_settings_kind_numbers_example">např. [1] na [q]</string>

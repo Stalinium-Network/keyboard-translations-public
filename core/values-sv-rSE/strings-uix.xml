@@ -360,13 +360,6 @@
   <string name="morekey_settings_show_hints_subtitle">Visa en liten indikator på varje tangent som visar vad som händer när man trycker länge på en tangenten</string>
   <string name="morekey_settings_duration">Fördröjning för långt tryck</string>
   <string name="morekey_settings_duration_subtitle">Hur länge en tangent måste vara nedtryckt för att anses vara ett långt tryck</string>
-  <string name="morekey_settings_backspace_behavior">Beteende för backstegstangenten vid nedhållning och svep</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Ta bort tecken</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Ta bort hela ord</string>
-  <string name="morekey_settings_space_behavior">Beteende för mellanslagstangenten</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Svep flyttar pekaren, att trycka länge byter språk</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Svep byter språk, att trycka länge flyttar pekaren</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Svepa eller att trycka ner länge flyttar bara pekaren</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Siffror</string>
   <string name="morekey_settings_kind_numbers_example">t.ex. [1] på [q]</string>

@@ -359,13 +359,6 @@
   <string name="morekey_settings_show_hints_subtitle">Her tuşta, birincil uzun basma tuşunu gösteren küçük bir ipucu görüntüleyin</string>
   <string name="morekey_settings_duration">Uzun Basma Süresi</string>
   <string name="morekey_settings_duration_subtitle">Bir tuşun uzun basma olarak kabul edilmesi için ne kadar süre basılı tutulması gerektiği</string>
-  <string name="morekey_settings_backspace_behavior">Silme Tuşunun Davranışı (basılı tutma veya kaydırma sırasında)</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Karakterleri Sil</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Tüm Kelimeleri Sil</string>
-  <string name="morekey_settings_space_behavior">Boşluk Tuşunun Davranışı</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Kaydırma imleci hareket ettirir, uzun basma dil değiştirir</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Kaydırma dili değiştirir, uzun basma imleci hareket ettirir</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Kaydırma ve uzun basma yalnızca imleci hareket ettirir</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Sayılar</string>
   <string name="morekey_settings_kind_numbers_example">örn. [1] [q] tuşunda</string>

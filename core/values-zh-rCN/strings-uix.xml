@@ -347,10 +347,6 @@
   <string name="morekey_settings_show_hints_subtitle">在每个键上显示长按键的提示</string>
   <string name="morekey_settings_duration">长按时间</string>
   <string name="morekey_settings_duration_subtitle">需要按下多长时间才应该被视为长按</string>
-  <string name="morekey_settings_backspace_behavior">长按或划动退格键的行为</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">逐字符删除</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">逐词删除</string>
-  <string name="morekey_settings_space_behavior_only_cursor">划动和长按仅移动光标</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">数字</string>
   <string name="morekey_settings_kind_numbers_example">例如：[q]上方的[1]</string>

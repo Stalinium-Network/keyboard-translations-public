@@ -277,13 +277,6 @@
   <string name="morekey_settings_show_hints_subtitle">각 키에 기본 롱프레스 키를 보여주는 작은 힌트를 표시합니다</string>
   <string name="morekey_settings_duration">롱프레스 지속 시간</string>
   <string name="morekey_settings_duration_subtitle">롱프레스로 간주되기 위해 키를 얼마나 눌러야 하는지</string>
-  <string name="morekey_settings_backspace_behavior">지우기 또는 스와이프 시 백스페이스 동작</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">문자 삭제</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">전체 단어 삭제</string>
-  <string name="morekey_settings_space_behavior">스페이스바 동작</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">스와이프는 커서를 이동하고, 롱프레스는 언어를 전환합니다</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">스와이프는 언어를 변경하고, 롱프레스는 커서를 이동합니다</string>
-  <string name="morekey_settings_space_behavior_only_cursor">스와이프와 롱프레스는 커서만 이동합니다</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">숫자</string>
   <string name="morekey_settings_kind_numbers_example">예: [1]은 [q]에서</string>

@@ -384,13 +384,6 @@
   <string name="morekey_settings_show_hints_tags">caratteri aggiuntivi, tasti alt, simboli, tasti popup</string>
   <string name="morekey_settings_duration">Durata della pressione prolungata</string>
   <string name="morekey_settings_duration_subtitle">Per quanto tempo un tasto deve essere premuto per essere considerato una pressione prolungata</string>
-  <string name="morekey_settings_backspace_behavior">Comportamento del tasto Backspace quando si tiene premuto o si scorre</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Elimina caratteri</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Elimina parole intere</string>
-  <string name="morekey_settings_space_behavior">Comportamento della barra spaziatrice</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Lo scorrimento sposta il cursore, la pressione prolungata cambia la lingua</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Lo scorrimento cambia la lingua, la pressione prolungata sposta il cursore</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Lo scorrimento e la pressione prolungata spostano solo il cursore</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Numeri</string>
   <string name="morekey_settings_kind_numbers_example">ad es. [1] su [q]</string>

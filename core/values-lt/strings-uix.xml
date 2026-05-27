@@ -400,13 +400,6 @@
   <string name="morekey_settings_show_hints_tags">papildomos raidės, simboliai, iškylantys klavišai</string>
   <string name="morekey_settings_duration">Ilgo paspaudimo trukmė</string>
   <string name="morekey_settings_duration_subtitle">Kiek laiko klavišas turi būti paspaustas, kad būtų laikomas ilgo paspaudimo</string>
-  <string name="morekey_settings_backspace_behavior">Atgalinio klavišo elgesys laikant arba braukiant</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Ištrinti simbolius</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Ištrinti visus žodžius</string>
-  <string name="morekey_settings_space_behavior">Tarpinio klavišo elgesys</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Braukimas juda žymeklį, ilgas paspaudimas keičia kalbą</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Braukimas keičia kalbą, ilgas paspaudimas juda žymeklį</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Braukimas ir ilgas paspaudimas juda tik žymeklį</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Skaičiai</string>
   <string name="morekey_settings_kind_numbers_example">pvz. [1] ant [q]</string>

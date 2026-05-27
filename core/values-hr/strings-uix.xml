@@ -396,13 +396,6 @@
   <string name="morekey_settings_show_hints_tags">dodatni znakovi, alt tipke, simboli, iskačuće tipke</string>
   <string name="morekey_settings_duration">Trajanje dugog pritiskanja</string>
   <string name="morekey_settings_duration_subtitle">Koliko dugo tipku treba držati da bi se smatrala dugim pritiskom</string>
-  <string name="morekey_settings_backspace_behavior">Ponašanje tipke za brisanje kada se drži ili povlači</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Briši znakove</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Briši cijele riječi</string>
-  <string name="morekey_settings_space_behavior">Ponašanje razmaknice</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Povlačenje pomiče kursor, dugo pritiskanje mijenja jezik</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Povlačenje mijenja jezik, dugo pritiskanje pomiče kursor</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Povlačenje i dugo pritiskanje samo pomiče kursor</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Brojevi</string>
   <string name="morekey_settings_kind_numbers_example">npr. [1] na [q]</string>

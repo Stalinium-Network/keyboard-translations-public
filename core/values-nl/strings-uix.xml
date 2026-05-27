@@ -277,13 +277,6 @@
   <string name="morekey_settings_show_hints_subtitle">Toon een kleine hint op elke toets, die de primaire langdruktoets laat zien</string>
   <string name="morekey_settings_duration">Langdrukduur</string>
   <string name="morekey_settings_duration_subtitle">Hoe lang een toets ingedrukt moet worden om als langdruk te worden beschouwd</string>
-  <string name="morekey_settings_backspace_behavior">Gedrag van de backspace-toets bij vasthouden of vegen</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Teken verwijderen</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Hele woorden verwijderen</string>
-  <string name="morekey_settings_space_behavior">Gedrag van de spatiebalk</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Vegen verplaatst de cursor, langdrukken wisselt van taal</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Vegen verandert de taal, langdrukken verplaatst de cursor</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Vegen en langdrukken verplaatst alleen de cursor</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Cijfers</string>
   <string name="morekey_settings_kind_numbers_example">bijv. [1] op [q]</string>

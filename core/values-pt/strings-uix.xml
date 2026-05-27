@@ -396,13 +396,6 @@
   <string name="morekey_settings_show_hints_tags">caráteres adicionais, teclas alternativas, símbolos, teclas pop-up</string>
   <string name="morekey_settings_duration">Duração da Pressão Longa</string>
   <string name="morekey_settings_duration_subtitle">Quanto tempo uma tecla precisa ser pressionada para ser considerada uma pressão longa</string>
-  <string name="morekey_settings_backspace_behavior">Comportamento da tecla de apagar ao segurar ou deslizar</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Eliminar caracteres</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Eliminar palavras inteiras</string>
-  <string name="morekey_settings_space_behavior">Comportamento da Barra de Espaço</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Deslizar move o cursor, pressionar longa muda de idioma</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Deslizar muda de idioma, pressionar longa move o cursor</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Deslizar e pressionar longa apenas move o cursor</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Números</string>
   <string name="morekey_settings_kind_numbers_example">p. ex. [1] em [q]</string>

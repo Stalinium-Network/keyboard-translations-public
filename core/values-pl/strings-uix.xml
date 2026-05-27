@@ -396,13 +396,6 @@
   <string name="morekey_settings_show_hints_tags">dodatkowe znaki, alternatywne klawisze, symbole, klawisze wyskakujące</string>
   <string name="morekey_settings_duration">Czas przytrzymania</string>
   <string name="morekey_settings_duration_subtitle">Jak długo klawisz musi być naciśnięty, aby został uznany za przytrzymanie</string>
-  <string name="morekey_settings_backspace_behavior">Zachowanie klawisza usuwania przy przytrzymywaniu lub przesuwaniu</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Usuń znaki</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Usuń całe słowa</string>
-  <string name="morekey_settings_space_behavior">Zachowanie klawisza spacji</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Przesuwanie przesuwa kursor, przytrzymanie zmienia język</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Przesuwanie zmienia język, przytrzymanie przesuwa kursor</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Przesuwanie i przytrzymanie przesuwa kursor</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Cyfry</string>
   <string name="morekey_settings_kind_numbers_example">np. [1] na [q]</string>

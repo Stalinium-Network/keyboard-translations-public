@@ -398,13 +398,6 @@
   <string name="morekey_settings_show_hints_tags">дополнительные символы, клавиши alt, symbols, всплывающие клавиши</string>
   <string name="morekey_settings_duration">Длительность длительного нажатия</string>
   <string name="morekey_settings_duration_subtitle">Как долго клавиша должна быть нажата, чтобы считаться длительным нажатием</string>
-  <string name="morekey_settings_backspace_behavior">Поведение клавиши Backspace при удерживании или проведении</string>
-  <string name="morekey_settings_backspace_behavior_delete_chars">Удалить символы</string>
-  <string name="morekey_settings_backspace_behavior_delete_words">Удалить целые слова</string>
-  <string name="morekey_settings_space_behavior">Поведение пробела</string>
-  <string name="morekey_settings_space_behavior_swipe_cursor">Проведение перемещает курсор, длительное нажатие переключает язык</string>
-  <string name="morekey_settings_space_behavior_swipe_lang">Проведение меняет язык, длительное нажатие перемещает курсор</string>
-  <string name="morekey_settings_space_behavior_only_cursor">Проведение и длительное нажатие только перемещают курсор</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Цифры</string>
   <string name="morekey_settings_kind_numbers_example">например, [1] на [q]</string>
