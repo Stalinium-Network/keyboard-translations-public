@@ -410,6 +410,20 @@
   <string name="morekey_settings_show_hints_tags">caráteres adicionais, teclas alternativas, símbolos, teclas pop-up</string>
   <string name="morekey_settings_duration">Duração do pressionamento</string>
   <string name="morekey_settings_duration_subtitle">Por quanto tempo uma tecla tem que ficar pressionada para ser considerado um pressionamento</string>
+  <string name="morekey_settings_backspace_title">Backspace</string>
+  <string name="morekey_settings_backspace_hold_delete_words">Segurar para apagar palavras</string>
+  <string name="morekey_settings_backspace_swipe_to_delete">Deslizar para apagar</string>
+  <string name="morekey_settings_backspace_swipe_to_delete_off">Desativado</string>
+  <string name="morekey_settings_backspace_swipe_to_delete_characters">Caracteres</string>
+  <string name="morekey_settings_backspace_swipe_to_delete_words">Palavras</string>
+  <string name="morekey_settings_spacebar_title">Barra de espaço</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut">Deslizar</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut_off">Desativado</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut_cursor">Mover cursor</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut_language">Alterar idioma</string>
+  <string name="morekey_settings_spacebar_hold_shortcut">Segurar</string>
+  <string name="morekey_settings_spacebar_hold_shortcut_cursor">Mover cursor</string>
+  <string name="morekey_settings_spacebar_hold_shortcut_language">Alterar idioma</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Números</string>
   <string name="morekey_settings_kind_numbers_example">exemplo: [1] no [q]</string>
@@ -491,6 +505,29 @@
   <string name="theme_customizer_import_custom_theme_name_text">Nome do tema: %s</string>
   <string name="theme_customizer_import_custom_theme_author_text">Autor: %s</string>
   <string name="dev_settings_title">Configurações de desenvolvedor</string>
+  <!--
+    Swipe typing settings menu
+
+    When translating, rename it to something like "gesture typing" if it makes more sense for that language
+  -->
+  <string name="swipe_settings_title">Digitação por gestos</string>
+  <string name="swipe_settings_enable_swipe_typing">Ativar digitação por gestos</string>
+  <string name="swipe_settings_enable_swipe_typing_subtitle">Permitir deslizar de tecla em tecla para escrever palavras.</string>
+  <string name="swipe_settings_suggest_mode">Modo da barra de sugestão</string>
+  <string name="swipe_settings_suggest_mode_tags">mostrar 3 sugestões, palavra usada, palavra aceita, palavra principal, exibir 3 alternativas, digitação por gestos, digitação por deslizar, deslizar, centro meio centro outras palavras</string>
+  <string name="swipe_settings_suggest_mode_top4_title">3 alternativas</string>
+  <string name="swipe_settings_suggest_mode_top3_title">2 alternativas</string>
+  <string name="swipe_settings_suggest_mode_used_word">Principal</string>
+  <string name="swipe_settings_suggest_mode_alternative_word_1">Alt1</string>
+  <string name="swipe_settings_suggest_mode_alternative_word_2">Alt2</string>
+  <string name="swipe_settings_suggest_mode_alternative_word_3">Alt3</string>
+  <string name="swipe_settings_miscellaneous_title">Outros</string>
+  <string name="swipe_settings_configure_shortcuts">Atalhos</string>
+  <string name="swipe_settings_configure_shortcuts_subtitle">Configure gestos da barra de espaço e de apagar nas configurações de segurar</string>
+  <string name="swipe_settings_show_unsupported">Mostrar configurações não suportadas...</string>
+  <string name="swipe_settings_use_old_swipe">Usar algoritmo legado de deslizar</string>
+  <string name="swipe_settings_use_old_swipe_subtitle_short">O algoritmo legado é bastante impreciso e não é recomendado.</string>
+  <string name="swipe_settings_use_old_swipe_subtitle">O algoritmo legado é bastante impreciso e não é recomendado. Se precisar usá-lo, nos diga o porquê em keyboard@futo.org. A opção será removida no futuro.</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Entrada por voz</string>
   <string name="voice_input_settings_builtin_disabled_notice">A entrada por voz integrada está desativada!</string>
