@@ -21,9 +21,9 @@
 
 <resources>
   <!-- Option to block potentially offensive words to be shown [CHAR_LIMIT=30] -->
-  <string name="prefs_block_potentially_offensive_title">"ଅପମାନଜନକ ଶବ୍ଦଗୁଡ଼ିକୁ ବ୍ଲକ୍ କରନ୍ତୁ"</string>
+  <string name="prefs_block_potentially_offensive_title">\"ଅପମାନଜନକ ଶବ୍ଦଗୁଡ଼ିକୁ ବ୍ଲକ୍ କରନ୍ତୁ\"</string>
   <!-- Summary for option to block potentially offensive words to be shown [CHAR_LIMIT=80 (two lines) or 40 (fits on one line, preferable)] -->
-  <string name="prefs_block_potentially_offensive_summary">"ସମ୍ଭାବ୍ୟ ଅପମାନଜନକ ଶବ୍ଦଗୁଡ଼ିକର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ ନାହିଁ"</string>
+  <string name="prefs_block_potentially_offensive_summary">\"ସମ୍ଭାବ୍ୟ ଅପମାନଜନକ ଶବ୍ଦଗୁଡ଼ିକର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ ନାହିଁ\"</string>
   <!-- Description for "next word suggestion" option. This displays suggestions even when there is no input, based on the previous word. -->
-  <string name="bigram_prediction_summary">"ପ୍ରସ୍ତାବ ପ୍ରସ୍ତୁତ କରିବାରେ ପୂର୍ବବର୍ତ୍ତୀ ଶବ୍ଦ ବ୍ୟବହାର କରନ୍ତୁ"</string>
+  <string name="bigram_prediction_summary">\"ପ୍ରସ୍ତାବ ପ୍ରସ୍ତୁତ କରିବାରେ ପୂର୍ବବର୍ତ୍ତୀ ଶବ୍ଦ ବ୍ୟବହାର କରନ୍ତୁ\"</string>
 </resources>

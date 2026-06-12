@@ -31,7 +31,7 @@
   <!-- Option to show language switch key [CHAR LIMIT=30] -->
   <string name="show_language_switch_key">Tecla de cambio de idioma</string>
   <!-- Units abbreviation for the duration (milliseconds) [CHAR LIMIT=10] -->
-  <string name="abbreviation_unit_milliseconds">&lt;string name="abbreviation_unit_milliseconds"&gt;&lt;xliff:g id="MILLISECONDS"&gt;%s&lt;/xliff:g&gt;ms&lt;/string&gt;</string>
+  <string name="abbreviation_unit_milliseconds"><![CDATA[<string name=\\\"abbreviation_unit_milliseconds\\\"><xliff:g id=\\\"MILLISECONDS\\\">%s</xliff:g>ms</string>]]></string>
   <!-- Option name for enabling the use by the keyboards of sent/received messages, e-mail and typing history to improve suggestion accuracy [CHAR LIMIT=25] -->
   <string name="use_personalized_dicts">Sugerencias personalizadas</string>
   <!-- Option name for enabling or disabling the double-space period feature that lets double tap on spacebar insert a period followed by a space [CHAR LIMIT=30] -->
@@ -79,7 +79,7 @@
     (US) should be an abbreviation of United Statesn to fit in the CHAR LIMIT.
     This should be identical to subtype_es_US aside from the trailing (%s).
   -->
-  <string name="subtype_with_layout_es_US">&lt;string name="subtype_with_layout_es_US"&gt;Español (EEUU) (&lt;xliff:g id="KEYBOARD_LAYOUT" example="QWERTY"&gt;%s&lt;/xliff:g&gt;)&lt;/string&gt;</string>
+  <string name="subtype_with_layout_es_US"><![CDATA[<string name=\\\"subtype_with_layout_es_US\\\">Español (EEUU) (<xliff:g id=\\\"KEYBOARD_LAYOUT\\\" example=\\\"QWERTY\\\">%s</xliff:g>)</string>]]></string>
   <!--
     This string is displayed in a language list that allows to choose a language for
     suggestions in a software keyboard. This setting won't give suggestions in any particular
@@ -296,5 +296,5 @@
 
     This resource is corresponding to msgid="5433275485499039199"
   -->
-  <string name="user_dict_fast_scroll_alphabet">\u0020ABCDEFGHIJKLMNÑOPQRSTUVWXYZ</string>
+  <string name="user_dict_fast_scroll_alphabet">\\u0020ABCDEFGHIJKLMNÑOPQRSTUVWXYZ</string>
 </resources>
