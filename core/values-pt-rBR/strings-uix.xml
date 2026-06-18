@@ -513,6 +513,8 @@
   <string name="swipe_settings_title">Digitação por gestos</string>
   <string name="swipe_settings_enable_swipe_typing">Ativar digitação por gestos</string>
   <string name="swipe_settings_enable_swipe_typing_subtitle">Permitir deslizar de tecla em tecla para escrever palavras.</string>
+  <string name="swipe_settings_sensitive_swipe">Aumentar sensibilidade</string>
+  <string name="swipe_settings_sensitive_swipe_subtitle">Fazer que o deslizamento seja ativado mais frequentemente</string>
   <string name="swipe_settings_suggest_mode">Modo da barra de sugestão</string>
   <string name="swipe_settings_suggest_mode_tags">mostrar 3 sugestões, palavra usada, palavra aceita, palavra principal, exibir 3 alternativas, digitação por gestos, digitação por deslizar, deslizar, centro meio centro outras palavras</string>
   <string name="swipe_settings_suggest_mode_top4_title">3 alternativas</string>
