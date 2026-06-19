@@ -62,6 +62,8 @@
   <string name="auto_correction">\"Otomatik düzelt\"</string>
   <!-- Description for auto correction [CHAR LIMIT=65 (two lines) or 30 (fits on one line, preferable)] -->
   <string name="auto_correction_summary">\"Boşluk tuşu ve noktalama işaretleri yanlış yazılan kelimeleri otomatikman düzeltir\"</string>
+  <!-- Search tags for the setting -->
+  <string name="auto_correction_tags">otomatik düzeltme</string>
   <!-- Option to enable using next word suggestions. After the user types a space, with this option on, the keyboard will try to predict the next word. -->
   <string name="bigram_prediction">\"Sonraki kelime önerileri\"</string>
   <!-- Description for "next word suggestion" option. This displays suggestions even when there is no input, based on the previous word. -->

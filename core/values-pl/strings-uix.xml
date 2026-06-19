@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Odepnij element</string>
   <string name="action_clipboard_manager_pin_item">Przypnij element</string>
   <string name="action_clipboard_manager_remove_item">Usuń element</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Potwierdź usunięcie:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Anuluj</string>
   <string name="action_clipboard_manager_disable_text">Nie ma elementów do wyczyszczenia. Wyłączyć historię schowka?</string>
@@ -135,6 +136,7 @@
   <string name="theme_default_dark">Tryb ciemny</string>
   <string name="theme_default_light">Tryb jasny</string>
   <string name="theme_amoled_dark">AMOLED Ciemny purpurowy</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">Ciemny AOSP Material</string>
   <string name="theme_classic_light">Jasny AOSP Material</string>
   <string name="theme_vi">Motyw FUTO VI</string>
@@ -154,6 +156,7 @@
   <string name="theme_dynamic_system">Dynamiczny Auto</string>
   <string name="theme_dynamic_dark">Dynamiczny Ciemny</string>
   <string name="theme_dynamic_light">Dynamiczny Jasny</string>
+  <string name="theme_custom_named">Własny: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Usługa sprawdzania aktualizacji</string>
   <string name="autoupdater_update_available_title">Dostępna aktualizacja</string>
@@ -234,6 +237,7 @@
   <string name="payment_screen_need_help_subtitle">Potrzebujesz pomocy? Odwiedź naszą stronę internetową</string>
   <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Zapłać przez Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + podatek)</string>]]></string>
   <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Zapłać (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + podatek)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Zapłać przez FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + podatek)</string>]]></string>
   <string name="payment_screen_more_options">Więcej opcji</string>
   <string name="payment_screen_payment_complete_title">Płatność zakończona</string>
   <string name="payment_screen_aftersales_title">Dziękujemy</string>
@@ -424,6 +428,10 @@
   <string name="typing_settings_revert_correction_on_backspace">Backspace cofa autokorektę</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Tryb automatycznego wstawiania spacji</string>
+  <string name="typing_settings_auto_space_mode_auto2">Szybka spacja po sugestiach i znakach interpunkcyjnych</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Szybka spacja po sugestiach</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Opóźniona spacja po sugestiach (tryb zgodności)</string>
+  <string name="typing_settings_auto_space_mode_none2">Wyłączony (niepolecane)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Klawiatura</string>
   <string name="keyboard_settings_show_number_row">Pokaż rząd cyfr</string>
@@ -437,6 +445,7 @@
   <string name="keyboard_settings_inline_autofill">Autouzupełnianie w linii</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Wyświetl autouzupełnianie menedżera haseł w pasku sugestii</string>
   <string name="keyboard_settings_period_key">Szybka kropka</string>
+  <string name="keyboard_settings_period_key_subtitle2">Zastępuje układ długo naciskanego klawisza kropki układem z szybkim wyborem: ! , . ?</string>
   <string name="keyboard_settings_number_row_title">Wiersz numeryczny</string>
   <string name="keyboard_settings_number_row_style">Styl wiersza numerycznego</string>
   <!-- Slightly more compact than a full key, has no background -->
@@ -450,6 +459,26 @@
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Motyw</string>
   <string name="theme_settings_key_borders">Krawędzie klawiszy</string>
+  <string name="theme_settings_default_themes">Wbudowane</string>
+  <string name="theme_settings_seasonal_themes">Sezonowe</string>
+  <string name="theme_settings_custom_themes">Twoje motywy</string>
+  <string name="theme_settings_custom_theme_delete_title">Usunąć własny motyw?</string>
+  <string name="theme_settings_custom_theme_delete_body">Motyw: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">Usuń</string>
+  <string name="theme_settings_custom_theme_delete_cancel">Anuluj</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Wybierz obraz</string>
+  <string name="theme_customizer_adjust_background_image_hint">Przesuń lub uszczypnij aby dostosować</string>
+  <string name="theme_customizer_transparency_slider_name">Przezroczystość</string>
+  <string name="theme_customizer_blur_slider_name">Rozmycie</string>
+  <string name="theme_customizer_color_sliders_name">Kolor</string>
+  <string name="theme_customizer_dark_mode_toggle">Tryb ciemny</string>
+  <string name="theme_customizer_light_mode_toggle">Tryb jasny</string>
+  <string name="theme_customizer_finish_theme_adjustment">Zakończ</string>
+  <string name="theme_customizer_load_custom_theme_file">Wczytaj z ZIP</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Importuj własny motyw</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Nazwa motywu: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Autor: %s</string>
   <string name="dev_settings_title">Ustawienia programisty</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Wprowadzanie głosowe</string>
@@ -460,6 +489,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Odtwarzaj krótki dźwięk przy rozpoczęciu i anulowaniu</string>
   <string name="voice_input_settings_verbose_progress">Szczegółowy postęp</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Wyświetlaj dodatkowe informacje, na przykład mikrofon jest używany</string>
+  <string name="voice_input_settings_use_personal_dict">Osobisty słownik dla głosu</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Używać czy nie używać osobistego słownika dla wprowadzania głosowego</string>
   <string name="voice_input_settings_use_bluetooth_mic">Preferuj mikrofon Bluetooth</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Może wystąpić dodatkowe opóźnienie w rozpoczęciu nagrywania, ponieważ musi być nawiązane połączenie Bluetooth SCO</string>
   <string name="voice_input_settings_audio_focus">Kontrola dźwięku</string>
@@ -523,6 +554,7 @@
   <string name="credits_menu_team_translators_title">Tłumacze</string>
   <string name="credits_menu_team_keyboard_layouts_title">Współtwórcy układu</string>
   <string name="credits_menu_team_code_title">Współtwórcy kodu</string>
+  <string name="credits_menu_team_third_party_libraries_title2">Kod i zasoby stron trzecich</string>
   <string name="credits_menu_nonaffiliation_notice">Autorzy na powyższej liście nie są z nami powiązani i nie muszą nas popierać, ani promować. Niniejsza lista nie sugeruje przynależności ani poparcia.</string>
   <string name="credits_menu_contribute_translations_button">Pomóż przetłumaczyć aplikację</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Pomóż ulepszyć układy</string>

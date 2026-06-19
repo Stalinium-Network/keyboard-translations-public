@@ -54,6 +54,7 @@
   <string name="action_clipboard_manager_pin_item">Mục ghim</string>
   <string name="action_clipboard_manager_remove_item">Xóa mục</string>
   <string name="action_clipboard_manager_remove_item_confirm_dialog">Xác nhận xóa:\n\"%s\"</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog_image">Xác nhận xóa hình ảnh</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Hủy</string>
   <string name="action_clipboard_manager_disable_text">Không có mục nào để xóa. Tắt lịch sử bảng nhớ tạm?</string>
@@ -66,6 +67,9 @@
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_clear_unpinned_items_button">Xóa</string>
   <string name="action_clipboard_manager_clear_clipboard">Xóa bảng nhớ tạm</string>
+  <string name="action_clipboard_manager_search">Tìm kiếm trong bộ nhớ tạm…</string>
+  <string name="action_clipboard_manager_enter_your_search">Nhập từ khóa tìm kiếm…</string>
+  <string name="action_clipboard_manager_no_clips_found">Không tìm thấy kết quả</string>
   <string name="action_clipboard_manager_error_device_locked_title">Thiết bị Đã khóa</string>
   <string name="action_clipboard_manager_error_device_locked_text">Vui lòng mở khóa điện thoại bạn để truy cập lịch sử bảng nhớ tạm</string>
   <string name="action_clipboard_manager_error_general_title">Lỗi Bảng nhớ tạm</string>
@@ -83,12 +87,16 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Ứng dụng không hỗ trợ chèn hình ảnh</string>
   <string name="action_clipboard_manager_settings_title">Cài đặt Trình quản lý Bảng nhớ tạm</string>
+  <string name="action_clipboard_manager_settings_save_images">Lưu các hình ảnh đã sao chép</string>
+  <string name="action_clipboard_manager_settings_save_screenshots">Lưu ảnh chụp màn hình gần đây</string>
+  <string name="action_clipboard_manager_settings_save_screenshots_subtitle">Bạn cần cấp quyền truy cập vào ảnh chụp màn hình của mình</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Số giờ lưu giữ các mục không ghim</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Số lượng các mục chưa ghim cần giữ</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Lưu các mục nhạy cảm</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Nếu bật, nó sẽ lưu các mục từ trình quản lý mật khẩu, cửa sổ ẩn danh, v.v</string>
   <string name="action_clipboard_manager_settings_list_layout">Dùng danh sách dạng dọc thay vì dạng lưới</string>
   <string name="action_clipboard_manager_settings_show_pinned_above_others">Giữ các mục đã ghim trên cùng</string>
+  <string name="action_clipboard_manager_settings_skip_delete_confirmation">Bỏ qua bước xác nhận khi xóa các clip chưa được ghim</string>
   <string name="action_clipboard_manager_settings_show_quick_clips">Hiện văn bản đã sao chép gần đây trên thanh gợi ý</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Chế độ Bàn phím</string>
@@ -287,6 +295,8 @@
   <string name="settings_search_enter_your_search">Nhập một thuật ngữ tìm kiếm…</string>
   <string name="settings_search_no_options_found">Không tìm thấy kết quả</string>
   <string name="misc_settings_title">Các mục khác</string>
+  <string name="setting_section_collapsed">Đã thu gọn</string>
+  <string name="setting_section_expanded">Mở rộng</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Ngôn ngữ &amp; Mô hình</string>
   <string name="language_settings_add_language_button">Thêm ngôn ngữ</string>
@@ -400,6 +410,20 @@
   <string name="morekey_settings_show_hints_tags">ký tự bổ sung, phím alt, biểu tượng, phím bật lên</string>
   <string name="morekey_settings_duration">Thời gian nhấn giữ</string>
   <string name="morekey_settings_duration_subtitle">Cần phải nhấn giữ phím trong bao lâu để được coi là nhấn lâu</string>
+  <string name="morekey_settings_backspace_title">Xóa</string>
+  <string name="morekey_settings_backspace_hold_delete_words">Nhấn giữ để xóa từ</string>
+  <string name="morekey_settings_backspace_swipe_to_delete">Vuốt để xóa</string>
+  <string name="morekey_settings_backspace_swipe_to_delete_off">Tắt</string>
+  <string name="morekey_settings_backspace_swipe_to_delete_characters">Ký tự</string>
+  <string name="morekey_settings_backspace_swipe_to_delete_words">Từ</string>
+  <string name="morekey_settings_spacebar_title">Phím cách</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut">Vuốt</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut_off">Tắt</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut_cursor">Di chuyển con trỏ</string>
+  <string name="morekey_settings_spacebar_swipe_shortcut_language">Chuyển ngôn ngữ</string>
+  <string name="morekey_settings_spacebar_hold_shortcut">Nhấn giữ</string>
+  <string name="morekey_settings_spacebar_hold_shortcut_cursor">Di chuyển con trỏ</string>
+  <string name="morekey_settings_spacebar_hold_shortcut_language">Chuyển ngôn ngữ</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
   <string name="morekey_settings_kind_numbers">Số</string>
   <string name="morekey_settings_kind_numbers_example">v.d. [1] trên [q]</string>
@@ -445,6 +469,7 @@
   <string name="keyboard_settings_inline_autofill">Tự động điền trong dòng</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Hiện các đề xuất tự động điền của trình quản lý mật khẩu và tự động trả lời (do ứng dụng cung cấp) trên thanh gợi ý</string>
   <string name="keyboard_settings_period_key">Khóa thời gian nhanh</string>
+  <string name="keyboard_settings_period_key_subtitle2">Thay thế bố cục phím dấu chấm khi nhấn giữ lâu bằng bố cục vuốt: ! , . ?</string>
   <string name="keyboard_settings_number_row_title">Hàng số</string>
   <string name="keyboard_settings_number_row_style">Kiểu hàng số</string>
   <!-- Slightly more compact than a full key, has no background -->
@@ -453,6 +478,7 @@
   <string name="keyboard_settings_number_row_style_classic">Chìa khóa</string>
   <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
   <string name="keyboard_settings_number_row_dont_use_script_digits">Luôn sử dụng chữ số phương Tây</string>
+  <string name="keyboard_settings_hide_when_hardware_keyboard_is_connected">Ẩn khi phát hiện bàn phím USB</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Bàn phím &amp; Nhập chữ</string>
   <!-- Theme, as in visual style -->
@@ -479,6 +505,29 @@
   <string name="theme_customizer_import_custom_theme_name_text">Tên chủ đề: %s</string>
   <string name="theme_customizer_import_custom_theme_author_text">Chủ: %s</string>
   <string name="dev_settings_title">Cài đặt nhà phát triển</string>
+  <!--
+    Swipe typing settings menu
+
+    When translating, rename it to something like "gesture typing" if it makes more sense for that language
+  -->
+  <string name="swipe_settings_title">Gõ bằng cách vuốt</string>
+  <string name="swipe_settings_enable_swipe_typing">Cho phép nhập liệu bằng cách vuốt</string>
+  <string name="swipe_settings_enable_swipe_typing_subtitle">Cho phép vuốt từ phím này sang phím khác để viết chữ.</string>
+  <string name="swipe_settings_suggest_mode">Chế độ thanh gợi ý</string>
+  <string name="swipe_settings_suggest_mode_tags">hiển thị 3 gợi ý, từ đã sử dụng, từ được chấp nhận, từ chính, hiển thị 3 từ thay thế, gõ bằng cách vuốt, nhập liệu bằng cách vuốt, căn giữa, căn giữa các từ khác</string>
+  <string name="swipe_settings_suggest_mode_top4_title">3 phương án thay thế</string>
+  <string name="swipe_settings_suggest_mode_top3_title">2 phương án thay thế</string>
+  <string name="swipe_settings_suggest_mode_used_word">Chính</string>
+  <string name="swipe_settings_suggest_mode_alternative_word_1">Phương án 1</string>
+  <string name="swipe_settings_suggest_mode_alternative_word_2">Phương án 2</string>
+  <string name="swipe_settings_suggest_mode_alternative_word_3">Phương án 3</string>
+  <string name="swipe_settings_miscellaneous_title">Khác</string>
+  <string name="swipe_settings_configure_shortcuts">Lối tắt</string>
+  <string name="swipe_settings_configure_shortcuts_subtitle">Cấu hình cử chỉ phím cách và phím xóa trong cài đặt nhấn giữ</string>
+  <string name="swipe_settings_show_unsupported">Hiển thị các cài đặt không được hỗ trợ…</string>
+  <string name="swipe_settings_use_old_swipe">Sử dụng thuật toán vuốt cũ</string>
+  <string name="swipe_settings_use_old_swipe_subtitle_short">Thuật toán cũ rất thiếu chính xác và không được khuyến khích sử dụng.</string>
+  <string name="swipe_settings_use_old_swipe_subtitle">Thuật toán cũ rất thiếu chính xác và không được khuyến khích sử dụng. Nếu bạn bắt buộc phải sử dụng, vui lòng cho chúng tôi biết lý do tại keyboard@futo.org. Tùy chọn này sẽ bị loại bỏ trong tương lai.</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Nhập bằng giọng nói</string>
   <string name="voice_input_settings_builtin_disabled_notice">Đã tắt nhập bằng giọng nói tích hợp sẵn!</string>
@@ -500,6 +549,8 @@
   <string name="voice_input_settings_long_form_subtitle">Nếu bị vô hiệu hóa, tính năng nhập liệu bằng giọng nói sẽ tự động dừng sau 30 giây.</string>
   <string name="voice_input_settings_autostop_vad">Tự động tắt khi im lặng</string>
   <string name="voice_input_settings_autostop_vad_subtitle">Tự động dừng khi phát hiện im lặng. Bạn có thể cần phải dừng thủ công ngay cả khi có quá nhiều tiếng ồn xung quanh.</string>
+  <string name="voice_input_settings_animate_bubble">Hoạt hình</string>
+  <string name="voice_input_settings_animate_bubble_subtitle">Hiển thị bong bóng phản hồi khi nói</string>
   <string name="voice_input_settings_change_models">Các mô hình</string>
   <string name="voice_input_settings_change_models_subtitle">Để thay đổi mô hình, truy cập mục Ngôn ngữ &amp; Mô hình</string>
   <!-- Prediction menu -->
@@ -553,6 +604,7 @@
   <string name="credits_menu_team_translators_title">Người dịch</string>
   <string name="credits_menu_team_keyboard_layouts_title">Người đóng góp bố cục</string>
   <string name="credits_menu_team_code_title">Người đóng góp mã</string>
+  <string name="credits_menu_team_third_party_libraries_title2">Mã và tài nguyên của bên thứ ba</string>
   <string name="credits_menu_nonaffiliation_notice">Các tác giả được liệt kê ở trên không có liên hệ gì với chúng tôi và không nhất thiết phải ủng hộ hoặc quảng bá cho chúng tôi. Việc liệt kê không ngụ ý liên hệ hay ủng hộ.</string>
   <string name="credits_menu_contribute_translations_button">Giúp dịch ứng dụng</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Đóng góp bố cục</string>
@@ -561,6 +613,15 @@
   <string name="credits_menu_project_url_link">URL dự án</string>
   <!-- Settings category title -->
   <string name="language_specific_settings_title">Cài đặt dành riêng cho từng ngôn ngữ</string>
+  <!-- Specific to Chinese input method -->
+  <string name="chinese_settings_title">Cài đặt nhập liệu tiếng Trung</string>
+  <string name="chinese_setting_search_tags">tiếng Trung, vần điệu</string>
+  <string name="chinese_setting_simplification">Đơn giản hóa</string>
+  <string name="chinese_setting_simplification_simplify_by_language_country">Mặc định (theo quốc gia)</string>
+  <string name="chinese_setting_simplification_force_simplified">Đơn giản hóa</string>
+  <string name="chinese_setting_simplification_force_traditional">Truyền thống</string>
+  <string name="chinese_setting_pinyin_scheme">Bảng phiên âm Pinyin</string>
+  <string name="chinese_setting_fuzzy_pinyin">Phiên âm Pinyin mờ</string>
   <!-- Specific to Japanese input method -->
   <string name="japanese_settings_title">Cài đặt nhập liệu tiếng Nhật</string>
   <string name="japanese_settings_toggle_flick_only">Chỉ nhấp nháy</string>

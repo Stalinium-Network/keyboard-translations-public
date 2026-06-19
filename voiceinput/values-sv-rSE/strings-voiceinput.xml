@@ -35,4 +35,14 @@
   <string name="base_name">Flerspråkig-74 (standard)</string>
   <!-- Model name for the small model -->
   <string name="small_name">Flerspråkig-244 (långsam)</string>
+  <!-- Indicates that a bluetooth mic is being used -->
+  <string name="using_bluetooth_mic">Använder Bluetooth mikrofon (%1$s)</string>
+  <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
+  <string name="using_built_in_mic">Använder Inbyggd mikrofon (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">Det gick inte att ladda modellen. Den kan vara skadad eller ofullständig. Försök att återställa den till standardläget eller ladda ner den igen.</string>
 </resources>

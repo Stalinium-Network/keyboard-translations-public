@@ -53,6 +53,8 @@
   <string name="action_clipboard_manager_unpin_item">Відкріпити елемент</string>
   <string name="action_clipboard_manager_pin_item">Закріпити елемент</string>
   <string name="action_clipboard_manager_remove_item">Видалити елемент</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Підтвердити видалення:\n«%s»</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog_image">Підтвердити видалення зображення</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Скасувати</string>
   <string name="action_clipboard_manager_disable_text">Немає елементів для очищення. Вимкнути історію буфера обміну?</string>
@@ -82,12 +84,17 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Застосунок не підтримує вставку зображень</string>
   <string name="action_clipboard_manager_settings_title">Налаштування менеджера буфера обміну</string>
+  <string name="action_clipboard_manager_settings_save_images">Зберегти скопійовані зображення</string>
+  <string name="action_clipboard_manager_settings_save_screenshots">Зберегти останні знімки екрана</string>
+  <string name="action_clipboard_manager_settings_save_screenshots_subtitle">Вам потрібно надати дозвіл на доступ до ваших знімків екрана</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Годин для збереження відкріплених елементів</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Кількість незакріплених елементів, які треба зберегти</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Зберегти конфіденційні елементи</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Якщо цей параметр ввімкнено, він збереже елементи з менеджерів паролів, приватних вікон тощо.</string>
   <string name="action_clipboard_manager_settings_list_layout">Використовуваии вертикальне розташування списку замість сітки</string>
   <string name="action_clipboard_manager_settings_show_pinned_above_others">Закріпити обрані кліпи зверху</string>
+  <string name="action_clipboard_manager_settings_skip_delete_confirmation">Пропустити підтвердження під час видалення відкріплених закріплень</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">Показувати нещодавно скопійований текст у панелі підказок</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Режими клавіатури</string>
   <string name="action_keyboard_modes_go_back">Назад</string>
@@ -109,6 +116,8 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_fonttyper_app_unsupported_warning">Застосунок може не підтримувати вставку зображень, ця функція може не працювати.</string>
   <string name="action_fonttyper_select_a_preset">Вибрати передустановку</string>
+  <!-- Abstract, fragmented orange characters on a black background, resembling an alien script -->
+  <string name="action_fonttyper_preset_title_scratch">Подряпини</string>
   <!-- Comic book style text: bold, italicized yellow-orange letters with a thick shadow, looking 3d -->
   <string name="action_fonttyper_preset_title_superhero">Супергерой</string>
   <!-- Large, bold 3d white letters in a powerful cinematic perspective -->
@@ -119,6 +128,8 @@
   <string name="action_fonttyper_preset_title_rainbow">Веселка</string>
   <!-- Sky and ground colored serif text with a dark grey shadow, the text color looks like a horizon -->
   <string name="action_fonttyper_preset_title_horizon">Горизонт</string>
+  <!-- Orange text on a black background, tilted in a 3d style effect, like a TV show opening crawl -->
+  <string name="action_fonttyper_preset_title_opening_crawl">Вступні титри</string>
   <string name="action_fonttyper_finish">Завершити</string>
   <!-- Keyboard action kinds -->
   <string name="action_kind_action_key">Кнопка дії</string>
@@ -130,6 +141,7 @@
   <string name="theme_default_dark">Темний режим</string>
   <string name="theme_default_light">Світлий режим</string>
   <string name="theme_amoled_dark">Темний пурпурний AMOLED</string>
+  <string name="theme_catppuccin_mocha">Кетпучино Мокко</string>
   <string name="theme_classic_dark">Темна класична AOSP Material</string>
   <string name="theme_classic_light">Світла класична AOSP Material</string>
   <string name="theme_vi">Тема FUTO VI</string>
@@ -149,6 +161,7 @@
   <string name="theme_dynamic_system">Динамічна авто</string>
   <string name="theme_dynamic_dark">Динамічний темний</string>
   <string name="theme_dynamic_light">Динамічний світлий</string>
+  <string name="theme_custom_named">Власна: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Служба перевірки оновлень</string>
   <string name="autoupdater_update_available_title">Доступне оновлення</string>
@@ -166,6 +179,8 @@
   <string name="keyboard_switch_keyboard">Перемкнути клавіатуру</string>
   <string name="keyboard_language_settings">Налаштування</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Натисніть, щоби перевірити наявність оновлень, або перевірте в налаштуваннях.</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Словник не встановлено. Натисніть, аби завантажити</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -227,6 +242,7 @@
   <string name="payment_screen_need_help_subtitle">Потрібна допомога? Відвідайте наш вебсайт</string>
   <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Оплатити через Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + податок)</string>]]></string>
   <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Оплатити (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + податок)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Оплатити через FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + податок)</string>]]></string>
   <string name="payment_screen_more_options">Більше варіантів</string>
   <string name="payment_screen_payment_complete_title">Оплата завершена</string>
   <string name="payment_screen_aftersales_title">Дякуємо</string>
@@ -276,6 +292,8 @@
   <string name="settings_search_enter_your_search">Введітт пошуковий термін…</string>
   <string name="settings_search_no_options_found">Результатів не знайдено</string>
   <string name="misc_settings_title">Різне</string>
+  <string name="setting_section_collapsed">Згорнуто</string>
+  <string name="setting_section_expanded">Розгорнуто</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Мови та моделі</string>
   <string name="language_settings_add_language_button">Додати мову</string>
@@ -407,11 +425,20 @@
   <string name="typing_settings_suggest_emojis_subtitle">Пропонувати емоджі під час введення тексту</string>
   <string name="typing_settings_vibration_strength">Вібрація</string>
   <string name="typing_settings_vibration_strength_default">Типово</string>
+  <string name="typing_settings_keypress_sound_volume">Гучність звуку</string>
   <string name="typing_settings_keypress_sound_volume_default">Типово</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">У деяких версіях Android налаштування гучності може не діяти.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Звук не відтворюватиметься, якщо режим дзвінка встановлено на «Без звуку» або «Вібрація».</string>
   <string name="typing_settings_enable_clipboard_history">Історія буфера обміну</string>
   <string name="typing_settings_enable_clipboard_history_tags">копіювати, вставити</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Видалити вставлений / введений текст за допомогою клавіші Backspace</string>
+  <string name="typing_settings_revert_correction_on_backspace">Скасувати автокорекцію при натисканні Backspace</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Режим автоматичних пробілів</string>
+  <string name="typing_settings_auto_space_mode_auto2">Пробіл одразу після пропозицій та розділових знаків</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Пробіл одразу після пропозицій</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Пробіл після пропозицій (старий режим)</string>
+  <string name="typing_settings_auto_space_mode_none2">Вимкнено (не рекомендується)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Клавіатура</string>
   <string name="keyboard_settings_show_number_row">Показати рядок цифр</string>
@@ -424,11 +451,42 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Показати панель з пропозиціями. Рекомендується залишати увімкненою</string>
   <string name="keyboard_settings_inline_autofill">Вбудоване автозаповнення</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Відображати автозаповнення менеджера паролів у панелі пропозицій</string>
+  <string name="keyboard_settings_period_key">Швидка клавіша крапки</string>
+  <string name="keyboard_settings_period_key_subtitle2">Замінює комбінації клавіш, що активуються при тривалому натисканні, на комбінації, що активуються швидким рухом пальця: ! , . ?</string>
+  <string name="keyboard_settings_number_row_title">Рядок чисел</string>
+  <string name="keyboard_settings_number_row_style">Стиль рядка чисел</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Компактний</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Повний</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Завжди використовувати арабські цифри</string>
+  <string name="keyboard_settings_hide_when_hardware_keyboard_is_connected">Приховати при виявленні USB-клавіатури</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Клавіатура та введення</string>
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Тема</string>
   <string name="theme_settings_key_borders">Межі клавіш</string>
+  <string name="theme_settings_default_themes">Вбудована</string>
+  <string name="theme_settings_seasonal_themes">Сезонна</string>
+  <string name="theme_settings_custom_themes">Ваші теми</string>
+  <string name="theme_settings_custom_theme_delete_title">Видалити власну тему?</string>
+  <string name="theme_settings_custom_theme_delete_body">Тема: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">Видалити</string>
+  <string name="theme_settings_custom_theme_delete_cancel">Скасувати</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Вибрати зображення</string>
+  <string name="theme_customizer_adjust_background_image_hint">Перетягніть або розведіть пальці, щоб змінити розмір зображення</string>
+  <string name="theme_customizer_transparency_slider_name">Прозорість</string>
+  <string name="theme_customizer_blur_slider_name">Розмиття</string>
+  <string name="theme_customizer_color_sliders_name">Колір</string>
+  <string name="theme_customizer_dark_mode_toggle">Темний режим</string>
+  <string name="theme_customizer_light_mode_toggle">Світлий режим</string>
+  <string name="theme_customizer_finish_theme_adjustment">Завершити</string>
+  <string name="theme_customizer_load_custom_theme_file">Завантажити із ZIP-файлу</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Імпортувати власну тему</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Назва теми: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Автор: %s</string>
   <string name="dev_settings_title">Налаштування розробника</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Голосовий ввід</string>
@@ -439,6 +497,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Відтворювати короткий звук при старті та скасуванні</string>
   <string name="voice_input_settings_verbose_progress">Детальний прогрес</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Відображати додаткову інформацію, таку як використання мікрофона</string>
+  <string name="voice_input_settings_use_personal_dict">Особистий словник для голосу</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Використовувати особистий словник для голосового введення</string>
   <string name="voice_input_settings_use_bluetooth_mic">Використовувати Bluetooth мікрофон</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">\"Може бути додаткова затримка перед початком запису, оскільки потрібно узгодити з\'єднання Bluetooth SCO\"</string>
   <string name="voice_input_settings_audio_focus">Аудіо фокус</string>
@@ -458,11 +518,16 @@
   <string name="prediction_settings_transformer_finetuning_subtitle">Може розряджати вашу батарею, якщо увімкнено! Ця функція потребує додаткової роботи</string>
   <string name="prediction_settings_transformer_models">Моделі трансформера</string>
   <string name="prediction_settings_transformer_alpha_notice">Примітка: Трансформер LM знаходиться в альфа-версії</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Ці налаштування є експериментальними та стосуються лише англійської. На інші мови вони не впливають.</string>
   <string name="prediction_settings_smart_keyhit_detection">Розумне виявлення натискань клавіш</string>
   <string name="prediction_settings_smart_keyhit_detection_subtitle">Використовує словник для визначення відповідних наступних клавіш і збільшує їхню зону натискання. Збільшення уникається після натискання клавіші видалення</string>
   <string name="prediction_settings_word_blacklist">Чорний список слів</string>
   <string name="prediction_settings_word_blacklist_add">Додати до чорного списку</string>
   <string name="prediction_settings_word_blacklist_none">Чорного списку слів немає.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Переглянути та редагувати слова з чорного списку</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Натисніть тут, щоб переглянути список пропозицій, що потрапили до чорного списку, а також додати або видалити записи</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Видалити слово</string>
   <!-- Help & feedback menu -->
   <string name="help_menu_title">Допомога та відгуки</string>
   <string name="help_menu_version_name">Назва версії: %1$s</string>
@@ -481,6 +546,7 @@
   <string name="help_menu_github_subtitle">Конкретна помилка або запит на функцію? Напишіть тут</string>
   <string name="help_menu_email">Поштова адреса: keyboard@futo.org</string>
   <string name="help_menu_email_subtitle">Приватний відгук, допомога або не користуєтеся GitHub? Напишіть нам</string>
+  <string name="help_menu_email_tags">пошта, підтримка, контакт, допомога, несправність, помилка, проблема, скарга, заявка, оплата, технічна підтримка, збій, несправність, виправлення, служба підтримки клієнтів, збій у роботі, запитання, запит, допомога</string>
   <!-- Setup configuration -->
   <string name="setup_step_1">Налаштування - Крок 1</string>
   <string name="setup_step_2">Налаштування - Крок 2</string>
@@ -492,8 +558,50 @@
   <string name="setup_switch_input_methods">Переключити методи введення</string>
   <!-- Credits menu -->
   <string name="credits_menu_title">Автори</string>
+  <string name="credits_menu_header_text">Дякуємо цим людям за те, що допомогли зробити FUTO Клавіатуру чудовим застосунком!</string>
   <string name="credits_menu_team_translators_title">Перекладачі</string>
+  <string name="credits_menu_team_keyboard_layouts_title">Співавтори макетів</string>
+  <string name="credits_menu_team_code_title">Співавтори коду</string>
+  <string name="credits_menu_team_third_party_libraries_title2">Сторонній код та ресурси</string>
+  <string name="credits_menu_nonaffiliation_notice">Зазначені вище автори не пов’язані з нами і не обов’язково підтримують або рекламують нас. Включення до списку не означає приналежності до нас чи підтримки з нашого боку.</string>
   <string name="credits_menu_contribute_translations_button">Допомогти перекласти застосунок</string>
+  <string name="credits_menu_contribute_keyboard_layouts_button">Запропонувати макети</string>
+  <string name="credits_menu_contribute_code_button">Запропонувати код</string>
+  <string name="credits_menu_project_information_title">Інофрмація про «%s»</string>
+  <string name="credits_menu_project_url_link">URL-адреса проєкту</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Налаштування для конкретної мови</string>
+  <!-- Specific to Chinese input method -->
+  <string name="chinese_settings_title">Налаштування введення китайської</string>
+  <string name="chinese_setting_search_tags">китайська, рима</string>
+  <string name="chinese_setting_simplification">Спрощена</string>
+  <string name="chinese_setting_simplification_simplify_by_language_country">Типово (за країною)</string>
+  <string name="chinese_setting_simplification_force_simplified">Спрощено</string>
+  <string name="chinese_setting_simplification_force_traditional">Традиційна</string>
+  <string name="chinese_setting_pinyin_scheme">Система піньїнь</string>
+  <string name="chinese_setting_fuzzy_pinyin">Нечіткий піньїнь</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Налаштування введення японської</string>
+  <string name="japanese_settings_toggle_flick_only">Тільки доторк</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Вимкнує перемикання між голосними при повторному натисканні клавіш (введення Кейтай)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Використовувати пробіл половинної ширини</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Завжди використовувати пробіл половинної ширини</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Розширені параметри</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Наведені нижче параметри є експериментальними і можуть бути видалені або змінені в майбутньому у зв’язку зі змінами у внутрішній структурі застосунку. Зміна цих значень може негативно вплинути на його роботу. Примітка: це стосується лише англійської</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Сила трансформерних мовних моделей</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Менше значення зробить роботу автокорекції більш схожою на стандартну клавіатуру AOSP, тоді як більше значення зробить її більш залежною від нейронної мережі Типове значення: %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">завжди трансформер мовної моделі</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">завжди бінарний словник</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Поріг автокорекції</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Нижчий поріг призведе до частішої автокорекції (і частіших помилок), тоді як вищий поріг спричинить рідшу автокорекцію (і рідші помилки). Типове значення: %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Помилка: скорочення не може починатися із символу</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Файли</string>
+  <string name="personal_dictionary_import_additional_file">Імпортувати</string>
+  <string name="personal_dictionary_words_list_header">Слова</string>
+  <string name="personal_dictionary_cancel_action">Скасувати</string>
+  <string name="personal_dictionary_delete_additional_file">Видалити зайвий файл словника?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s буде видалено</string>
 </resources>

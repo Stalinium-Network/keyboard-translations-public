@@ -53,16 +53,23 @@
   <string name="action_clipboard_manager_unpin_item">Togli fissaggio</string>
   <string name="action_clipboard_manager_pin_item">Fissa elemento</string>
   <string name="action_clipboard_manager_remove_item">Rimuovi elemento</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Conferma la rimozione:\n\"%s\"</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog_image">Conferma rimozione immagine</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Annulla</string>
   <string name="action_clipboard_manager_disable_text">Non ci sono elementi da cancellare. Disabilitare la cronologia degli appunti?</string>
   <!-- Must be fairly short, refers to disabling clipboard history -->
   <string name="action_clipboard_manager_disable_button">Disabilita</string>
   <string name="action_clipboard_manager_unpin_all_items_text">Non ci sono elementi non fissati da cancellare. Rimuovere il fissaggio da tutti gli elementi?</string>
+  <!-- Must be fairly short -->
+  <string name="action_clipboard_manager_unpin_all_items_button">Sgancia</string>
   <string name="action_clipboard_manager_clear_unpinned_items_text">Cancella tutti gli elementi non fissati?</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_clear_unpinned_items_button">Cancella</string>
   <string name="action_clipboard_manager_clear_clipboard">Svuota appunti</string>
+  <string name="action_clipboard_manager_search">Cerca negli appunti…</string>
+  <string name="action_clipboard_manager_enter_your_search">Inserire un termine di ricerca…</string>
+  <string name="action_clipboard_manager_no_clips_found">Nessun risultato trovato</string>
   <string name="action_clipboard_manager_error_device_locked_title">Dispositivo Bloccato</string>
   <string name="action_clipboard_manager_error_device_locked_text">Sblocca il dispositivo per accedere alla cronologia degli appunti</string>
   <string name="action_clipboard_manager_error_general_title">Errore Appunti</string>
@@ -80,6 +87,9 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">L’app non supporta l’inserimento di immagini</string>
   <string name="action_clipboard_manager_settings_title">Impostazioni Gestore Appunti</string>
+  <string name="action_clipboard_manager_settings_save_images">Salva immagini copiate</string>
+  <string name="action_clipboard_manager_settings_save_screenshots">Salva screenchot recenti</string>
+  <string name="action_clipboard_manager_settings_save_screenshots_subtitle">Dovrai concedere l\'autorizzazione per accedere ai tuoi screenshot</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Ore di conservazione clip non fissate</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Numero di clip non fissate da conservare</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Salva clip sensibili</string>
@@ -131,6 +141,7 @@
   <string name="theme_default_dark">Modalità Scura</string>
   <string name="theme_default_light">Modalità Chiara</string>
   <string name="theme_amoled_dark">Viola Scuro AMOLED</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_vi">Tema FUTO VI</string>
   <string name="theme_deepsea_light">Luce Abissale</string>
   <string name="theme_emerald">Smeraldo</string>

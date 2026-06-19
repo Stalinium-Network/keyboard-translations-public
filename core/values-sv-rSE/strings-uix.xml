@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Lossa</string>
   <string name="action_clipboard_manager_pin_item">Fäst</string>
   <string name="action_clipboard_manager_remove_item">Ta bort</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Bekräfta borttagning:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Avbryt</string>
   <string name="action_clipboard_manager_disable_text">Det finns inget att ta bort. Avaktivera urklippshistorik?</string>
@@ -87,6 +88,8 @@
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Spara känsliga urklipp</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Om aktiverat, kommer att spara urklipp från lösenordshanterare, inkognitofönster med mera</string>
   <string name="action_clipboard_manager_settings_list_layout">Använd vertikal lista istället för rutnät</string>
+  <string name="action_clipboard_manager_settings_show_pinned_above_others">Visa fästa urklipp överst</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">Visa nyligen kopierad text i förslagsraden</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Tangentbordslägen</string>
   <string name="action_keyboard_modes_go_back">Gå tillbaka</string>
@@ -133,6 +136,7 @@
   <string name="theme_default_dark">Mörkt Läge</string>
   <string name="theme_default_light">Ljust Läge</string>
   <string name="theme_amoled_dark">AMOLED Mörklila</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">AOSP Material Mörk</string>
   <string name="theme_classic_light">AOSP Material Ljust</string>
   <string name="theme_vi">FUTO VI-tema</string>
@@ -152,6 +156,7 @@
   <string name="theme_dynamic_system">Dynamisk Auto</string>
   <string name="theme_dynamic_dark">Dynamisk Mörk</string>
   <string name="theme_dynamic_light">Dynamisk Ljus</string>
+  <string name="theme_custom_named">Anpassat: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Uppdateringstjänst</string>
   <string name="autoupdater_update_available_title">Uppdatering Tillgänglig</string>
@@ -169,12 +174,16 @@
   <string name="keyboard_switch_keyboard">Byt Tangentbord</string>
   <string name="keyboard_language_settings">Inställningar</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Klicka för att söka efter uppdateringar, eller kolla i inställningarna</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Ordlista saknas, tryck för att ladda ner?</string>
   <!--
     Talkback descriptions (screen readers)
 
     Expands the action bar above the keyboard
   -->
   <string name="keyboard_actionbar_expand_actions_talkback">Öppna Åtgärder</string>
+  <!-- Collapses the action bar (same element as above, but when action bar is open) -->
+  <string name="keyboard_actionbar_collapse_actions_talkback">Stäng Åtgärder</string>
   <!-- Dismisses/closes an important notice (usually the update check notice) -->
   <string name="keyboard_actionbar_dismiss_important_notice_talkback">Stäng</string>
   <!--
@@ -228,6 +237,7 @@
   <string name="payment_screen_need_help_subtitle">Behöver du hjälp? Besök vår webbplats</string>
   <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Betala via Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + skatt)</string>]]></string>
   <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Betala (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + skatt)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Betala med FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + moms)</string>]]></string>
   <string name="payment_screen_more_options">Fler möjligheter</string>
   <string name="payment_screen_payment_complete_title">Betalning Sutförd</string>
   <string name="payment_screen_aftersales_title">Tack så mycket</string>
@@ -260,6 +270,23 @@
   <string name="settings_external_model_name">Externt importerade modeller</string>
   <string name="settings_check_for_updates_manually">Sök efter uppdateringar manuellt</string>
   <string name="settings_update_available">Uppdatering Tillgänglig</string>
+  <!--
+    May be translated as "Start", "All", etc. This is the starting menu where all settings live.
+    Usually the string `english_ime_settings` is used instead, but this title is used in search
+    results.
+  -->
+  <string name="settings_home_title">Hem</string>
+  <!--
+    When a setting exists but is hidden due to another option being disabled (or enabled), the search
+    will display the option title with this subtitle. Tapping will visit the menu where the setting
+    lives, and usually the user can figure out what option to toggle to show the option. For example,
+    all voice input options are hidden if the "Use System Voice Input" toggle is on.
+  -->
+  <string name="settings_search_option_exists_but_disabled">Alternativet är inaktiverat eftersom det beror på ett annat alternativ, tryck för att gå till menyn: %1$s</string>
+  <string name="settings_search_menu_title">Sök</string>
+  <string name="settings_search_enter_your_search">Skriv in ett sökord…</string>
+  <string name="settings_search_no_options_found">Inga resultat hittades</string>
+  <string name="misc_settings_title">Övrigt</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Språk &amp; Modeller</string>
   <string name="language_settings_add_language_button">Lägg till språk</string>
@@ -272,6 +299,8 @@
   <string name="language_settings_add_layout_for_this_language">Lägg till Tangentbordslayout</string>
   <string name="language_settings_enable_multilingual_typing_for_this_language">Skriv på flera språk</string>
   <string name="language_settings_remove_this_language">Ta bort Språk</string>
+  <string name="language_settings_manage_languages_title">Hantera språk och layouter</string>
+  <string name="language_settings_manage_languages_subtitle">Se språk du har aktiverat, ta bort språk, ändra eller lägg till ytterligare layouter, eller slå på/av flerspråkig inmatning</string>
   <string name="language_settings_resource_imported_indicator">(Importerad)</string>
   <string name="language_settings_resource_unsupported_indicator">(Stöds inte)</string>
   <string name="language_settings_resource_builtin_dictionary_name">Inbyggd Ordlista</string>
@@ -316,6 +345,7 @@
   <string name="resource_importer_importing_cfg">Importerar inställningar… Stäng inte den här menyn innan processen är färdig (5 till 10 sekunder)</string>
   <string name="resource_importer_select_language">Välj språk att importera för:</string>
   <string name="resource_importer_warning_language_missing">Den här filen verkar vara gjord för ett språk (%1$s) som inte är aktiverat i inställningarna</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Är du säker på att du vill importera den här säkerhetskopian med inställningar? Detta kommer att ersätta alla dina inställningar, din personliga ordlista (systemomfattande), inlärda ord, alla importerade resurser med mera. Om du är osäker bör du göra en ny säkerhetskopia innan du fortsätter.</string>
   <string name="resource_importer_warning_cfg_backup_newer_version">Den här säkerhetskopian av inställningar skapades med en nyare version av FUTO Tangentbord och kanske inte kommer att importeras korrekt. Försök att uppdatera FUTO Tangentbord först.</string>
   <string name="settings_export_configuration_title">Säkerhetskopia av Inställningar</string>
   <string name="settings_export_configuration">Exportera inställningarna</string>
@@ -324,6 +354,7 @@
   <string name="settings_export_configuration_exporting_text">Stäng inte den här menyn tills processen är färdig (5 till 10 sekunder)</string>
   <string name="settings_import_configuration">Importera inställningar</string>
   <string name="settings_import_configuration_subtitle">Om du tidigare har exporterat dina inställningar kan du importera dem här.</string>
+  <string name="settings_import_export_tags">säkerhetskopia, backup, återställ, spara, ladda, exportera, importera, byt enhet</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Redigera Åtgärder</string>
   <string name="action_editor_subtitle">Redigera favoritåtgärder, fästa åtgärder och åtgärdsknappen jämte mellanslagstangenten</string>
@@ -343,8 +374,10 @@
   <string name="action_settings_action_settings">Åtgärdsinställningar</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Ändra Storlek på Tangentbordet</string>
+  <string name="size_settings_subtitle2">Ändra tangentbordets storlek, gör det enhandsanpassat, flytande eller delat</string>
   <string name="size_settings_resize_tip">Klicka på knappen \"Ändra Storlek på Tangentbordet\" för att ändra storlek.</string>
   <string name="size_settings_keyboard_modes_tip">Du kan komma åt det här överallt med åtgärden Tangentbordslägen:</string>
+  <string name="size_settings_keyboard_modes_portrait_landscape_tip">Storlek och läge sparas separat för stående och liggande orientering.</string>
   <string name="size_settings_reset">Återställ storleksinställningar</string>
   <string name="size_settings_reset_subtitle">Klicka för att återställa alla storlekar och lägen för både porträtt- och landskapsläge till standardinställningar</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
@@ -352,12 +385,19 @@
   <string name="morekey_settings_subtitle">Ställ in fördröjning för långt tryck, hur bokstäver/symboler ska ordnas och beteende för mellanslags- och delete-tangenten.</string>
   <string name="morekey_settings_layout">Layout för långtrycksknappar</string>
   <string name="morekey_settings_reset">Återställ till standardinställningar</string>
+  <string name="morekey_settings_move_kind_up">Flytta upp</string>
+  <string name="morekey_settings_move_kind_down">Flytta ner</string>
+  <string name="morekey_settings_move_kind_up_to_top">Flytta till toppen</string>
+  <string name="morekey_settings_move_kind_down_to_bottom">Flytta till botten</string>
+  <string name="morekey_settings_kind_position">Plats %1$s av %2$s</string>
   <string name="morekey_settings_active">Aktiv</string>
   <string name="morekey_settings_inactive">Inaktiv</string>
+  <string name="morekey_settings_reactivate">Återaktivera</string>
   <string name="morekey_settings_disable">Avaktivera</string>
   <string name="morekey_settings_keys">Långtrycksknappar</string>
   <string name="morekey_settings_show_hints">Visa indikator</string>
   <string name="morekey_settings_show_hints_subtitle">Visa en liten indikator på varje tangent som visar vad som händer när man trycker länge på en tangenten</string>
+  <string name="morekey_settings_show_hints_tags">ytterligare tecken, alternativa tangenter, symboler, popuptangenter</string>
   <string name="morekey_settings_duration">Fördröjning för långt tryck</string>
   <string name="morekey_settings_duration_subtitle">Hur länge en tangent måste vara nedtryckt för att anses vara ett långt tryck</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
@@ -378,9 +418,20 @@
   <string name="typing_settings_suggest_emojis_subtitle">Föreslå emojis när du skriver</string>
   <string name="typing_settings_vibration_strength">Vibration</string>
   <string name="typing_settings_vibration_strength_default">Standard</string>
+  <string name="typing_settings_keypress_sound_volume">Ljudvolym</string>
+  <string name="typing_settings_keypress_sound_volume_default">Standard</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">Volyminställningen kan ha ingen effekt på vissa versioner av Android.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Ljudet spelas inte upp om telefonen är satt till ljudlöst- eller vibrationsläge.</string>
   <string name="typing_settings_enable_clipboard_history">Urklippshistorik</string>
+  <string name="typing_settings_enable_clipboard_history_tags">kopiera, klistra in</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Radera inklistrad/infogad text på baksteg</string>
+  <string name="typing_settings_revert_correction_on_backspace">Ångra autokorrigering vid backsteg</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Läge för automatiskt mellanslag</string>
+  <string name="typing_settings_auto_space_mode_auto2">Omdelbart mellanslag efter förslag &amp; skiljetecken</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Omedelbart mellanslag efter förslag</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Fördröjt mellanslag efter förslag (kompatibilitetsläge)</string>
+  <string name="typing_settings_auto_space_mode_none2">Avstängt (inte rekommenderat)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Tangentbord</string>
   <string name="keyboard_settings_show_number_row">Visa Sifferrad</string>
@@ -393,11 +444,41 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Visa raden som innehåller förslag. Rekommenderas att behålla aktiverad</string>
   <string name="keyboard_settings_inline_autofill">Autofyll i förslagsraden</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Visa lösenordhanterares autofyll i förslagsraden</string>
+  <string name="keyboard_settings_period_key">Snabbpunktstangent</string>
+  <string name="keyboard_settings_period_key_subtitle2">Ersätter layouten för punktknappen vid långtryck med en svepbar layout: ! , . ?</string>
+  <string name="keyboard_settings_number_row_title">Sifferrad</string>
+  <string name="keyboard_settings_number_row_style">Sifferradsstil</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Kompakt</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Tangent</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Använd alltid västerländska siffror</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Tangentbord &amp; Skrift</string>
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Tema</string>
   <string name="theme_settings_key_borders">Tangentramar</string>
+  <string name="theme_settings_default_themes">Inbyggda</string>
+  <string name="theme_settings_seasonal_themes">Säsongsenliga</string>
+  <string name="theme_settings_custom_themes">Dina teman</string>
+  <string name="theme_settings_custom_theme_delete_title">Ta bort anpassat tema?</string>
+  <string name="theme_settings_custom_theme_delete_body">Tema: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">Ta bort</string>
+  <string name="theme_settings_custom_theme_delete_cancel">Avbryt</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Välj bild</string>
+  <string name="theme_customizer_adjust_background_image_hint">Dra eller nyp för att justera bilden</string>
+  <string name="theme_customizer_transparency_slider_name">Transparens</string>
+  <string name="theme_customizer_blur_slider_name">Oskärpa</string>
+  <string name="theme_customizer_color_sliders_name">Färg</string>
+  <string name="theme_customizer_dark_mode_toggle">Mörkt läge</string>
+  <string name="theme_customizer_light_mode_toggle">Ljust läge</string>
+  <string name="theme_customizer_finish_theme_adjustment">Slutför</string>
+  <string name="theme_customizer_load_custom_theme_file">Ladda från ZIP</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Importera anpassat tema</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Temanamn: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Skapare: %s</string>
   <string name="dev_settings_title">Utvecklaralternativ</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Röstinmatning</string>
@@ -408,6 +489,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Spela ett kort ljud vid start och avbrytning</string>
   <string name="voice_input_settings_verbose_progress">Detaljerad förloppsindikator</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Visa ytterligare information, till exempel vilken mikrofon som används</string>
+  <string name="voice_input_settings_use_personal_dict">Personlig ordlista för röst</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Om den personliga ordlistan ska användas för röstinmatning eller inte</string>
   <string name="voice_input_settings_use_bluetooth_mic">Föredra Bluetooth-mikrofon</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Det kan vara extra fördröjning innan inspelning startar eftersom Bluetooth SCO-anslutning måste genomföras</string>
   <string name="voice_input_settings_audio_focus">Ljudfokus</string>
@@ -427,16 +510,24 @@
   <string name="prediction_settings_transformer_finetuning_subtitle">Kan döda ditt batteri! Den här funktionen är under utveckling</string>
   <string name="prediction_settings_transformer_models">Transformer-modeller</string>
   <string name="prediction_settings_transformer_alpha_notice">OBS: Transformer LM är i alfa-stadie</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Dessa inställningar är experimentella och endast relevanta för engelska. De har ingen effekt för andra språk.</string>
   <string name="prediction_settings_smart_keyhit_detection">Smart knapptrycksidentifiering</string>
   <string name="prediction_settings_smart_keyhit_detection_subtitle">Använd ordlistan för att avgöra vilka tangenter som kan vara relevanta för nästa tangent och ökar deras träffyta. Ökningen tas bort efter backsteg</string>
   <string name="prediction_settings_word_blacklist">Svartlista för Ord</string>
   <string name="prediction_settings_word_blacklist_add">Lägg till i svartlista</string>
   <string name="prediction_settings_word_blacklist_none">Det finns inga svartlistade ord.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Visa och redigera svartlistade ord</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Klicka här för att visa listan över svartlistade förslag, lägga till eller ta bort poster</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Ta bort ord</string>
   <!-- Help & feedback menu -->
   <string name="help_menu_title">Hjälp &amp; Återkoppling</string>
   <string name="help_menu_version_name">Versionsnamn: %1$s</string>
   <string name="help_menu_version_code">Versionskod: %1$s</string>
   <string name="help_menu_version_tip">Vi vill höra från dig! Om du rapporterar problem kan dun version vara relevant: v%1$s</string>
+  <string name="help_menu_website">FUTOs hemsida</string>
+  <string name="help_menu_website_subtitle">Lär känna oss och vår filosofi</string>
+  <string name="help_menu_website_tags">ladda ner, appar, röstinmatning</string>
   <string name="help_menu_documentation">Dokumentation</string>
   <string name="help_menu_documentation_subtitle">Lär dig mer om tangentbordets funktioner</string>
   <string name="help_menu_discord">Discordserver</string>
@@ -447,6 +538,7 @@
   <string name="help_menu_github_subtitle">Specifik bugg eller funktionsförslag? Skriv här</string>
   <string name="help_menu_email">E-post keyboard@futo.org</string>
   <string name="help_menu_email_subtitle">Privat återkoppling, hjälp eller använder du inte GitHub? Mejla oss</string>
+  <string name="help_menu_email_tags">gmail, support, kontakt, hjälp, trasig, bugg, fel, problem, klagomål, ärende, betalning, support, glitch, funktionsfel, åtgärda, kundtjänst, krasch, fråga, förfrågan, assistans</string>
   <!-- Setup configuration -->
   <string name="setup_step_1">Setup - Steg 1</string>
   <string name="setup_step_2">Setup - Steg 2</string>
@@ -462,12 +554,37 @@
   <string name="credits_menu_team_translators_title">Översättare</string>
   <string name="credits_menu_team_keyboard_layouts_title">Har bidragit med layouter</string>
   <string name="credits_menu_team_code_title">Har bidragit med kod</string>
+  <string name="credits_menu_team_third_party_libraries_title2">Kod och resurser från tredje part</string>
   <string name="credits_menu_nonaffiliation_notice">Författarna ovan är inte knutna till oss, och kanske inte stödjer eller rekommenderar oss. Att någon listas innebär inte att vi stödjer eller är knutna till den.</string>
   <string name="credits_menu_contribute_translations_button">Hjälp till att översätta appen</string>
   <string name="credits_menu_contribute_keyboard_layouts_button">Bidra med layouter</string>
   <string name="credits_menu_contribute_code_button">Bidra med kod</string>
   <string name="credits_menu_project_information_title">%s-information</string>
   <string name="credits_menu_project_url_link">Projektets URL</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Språkspecifika inställningar</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Inställningar för japansk inmatning</string>
+  <string name="japanese_settings_toggle_flick_only">Svep enbart</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Inaktiverar växling mellan vokaler vid upprepade knapptryckningar (Keitai-inmatning)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Använd halvbreddsblanksteg</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Använd alltid halvbreddssteg</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Avancerade Parametrar</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Alternativen nedan är experimentella och kan komma att tas bort eller ändras i framtiden i takt med att appens interna funktioner förändras. Om du ändrar dessa värden kan det påverka din upplevelse negativt. Obs: Dessa påverkar endast engelska</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Transformer LM-styrka</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Lägre värden gör att autokorrigeringen fungerar mer likt ett vanligt AOSP-tangentbord, medan ett högre värde gör den mer beroende av det neurala nätverket. Standard är %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">alltid Transformer LM</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">alltid BinaryDictionary</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Tröskelvärde för autokorrigering</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Ett lägre tröskelvärde gör att autokorrigering sker oftare (och felaktiga korrigeringar blir fler), medan ett högre tröskelvärde gör att autokorrigering sker mer sällan (och felaktiga korrigeringar blir färre). Standard är %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Fel: Genvägen får inte börja med en symbol</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Filer</string>
+  <string name="personal_dictionary_import_additional_file">Importera</string>
+  <string name="personal_dictionary_words_list_header">Ord</string>
+  <string name="personal_dictionary_cancel_action">Avbryt</string>
+  <string name="personal_dictionary_delete_additional_file">Ta bort extra ordlistsfil?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s kommer tas bort</string>
 </resources>

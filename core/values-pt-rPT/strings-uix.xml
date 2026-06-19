@@ -53,6 +53,8 @@
   <string name="action_clipboard_manager_unpin_item">Desafixar item</string>
   <string name="action_clipboard_manager_pin_item">Fixar item</string>
   <string name="action_clipboard_manager_remove_item">Remover item</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Confirmar remover:\n\"%s\"</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog_image">Confirmar remoção da imagem</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Cancelar</string>
   <string name="action_clipboard_manager_disable_text">Sem itens para limpar. Desativar histórico da área de transferência?</string>
@@ -82,12 +84,16 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">A app não suport a inserção de imagens</string>
   <string name="action_clipboard_manager_settings_title">Definições da área de transferência</string>
+  <string name="action_clipboard_manager_settings_save_images">Guardar imagens copiadas</string>
+  <string name="action_clipboard_manager_settings_save_screenshots">Guardar capturas de ecrã recentes</string>
+  <string name="action_clipboard_manager_settings_save_screenshots_subtitle">Você precisará de dar a permissão para aceder às suas capturas de ecrã</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Horas para manter itens desafixados</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Número de itens desafixados para manter</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Salvar itens sensíveis</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Caso ativado, irá guardar itens de gestores de passwords, janelas anónimas, etc</string>
   <string name="action_clipboard_manager_settings_list_layout">Usar layout de lista vertical em vez de uma grade</string>
   <string name="action_clipboard_manager_settings_show_pinned_above_others">Manter itens fixados no topo</string>
+  <string name="action_clipboard_manager_settings_skip_delete_confirmation">Saltar confirmação ao apagar items</string>
   <string name="action_clipboard_manager_settings_show_quick_clips">Mostrar textos copiados recentemente na barra de sugestões</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Modos do teclado</string>
@@ -135,6 +141,7 @@
   <string name="theme_default_dark">Modo escuro</string>
   <string name="theme_default_light">Modo claro</string>
   <string name="theme_amoled_dark">Roxo escuro para AMOLED</string>
+  <string name="theme_catppuccin_mocha">Moca Catppuccin</string>
   <string name="theme_classic_dark">Material AOSP Escuro</string>
   <string name="theme_classic_light">Material AOSP claro</string>
   <string name="theme_vi">Tema FUTO VI</string>
@@ -154,6 +161,7 @@
   <string name="theme_dynamic_system">Auto dinâmico</string>
   <string name="theme_dynamic_dark">Escuro dinâmico</string>
   <string name="theme_dynamic_light">Claro dinâmico</string>
+  <string name="theme_custom_named">Personalizado: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Serviço de encontrar atualizações</string>
   <string name="autoupdater_update_available_title">Atualização disponível</string>
@@ -283,6 +291,7 @@
   <string name="settings_search_enter_your_search">Digite um termo de pesquisa…</string>
   <string name="settings_search_no_options_found">Nenhum resultado encontrado</string>
   <string name="misc_settings_title">Outras</string>
+  <string name="setting_section_expanded">Expandido</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Idiomas e modelos</string>
   <string name="language_settings_add_language_button">Adicionar idioma</string>
@@ -424,6 +433,10 @@
   <string name="typing_settings_revert_correction_on_backspace">Anular correção automática com backspace</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Modo de espaços automáticos</string>
+  <string name="typing_settings_auto_space_mode_auto2">Espaço imediato após sugestões e pontuação</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Espaço imediato após sugestões</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Espaço atrasado após sugestões (modo legado)</string>
+  <string name="typing_settings_auto_space_mode_none2">Desativado (não recomendado)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Teclado</string>
   <string name="keyboard_settings_show_number_row">Mostrar linha de números</string>
@@ -460,6 +473,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Tocar um som curto no início e ao cancelar</string>
   <string name="voice_input_settings_verbose_progress">Progresso verboso</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Exibir informações adicionais, como o microfone a ser usado</string>
+  <string name="voice_input_settings_use_personal_dict">Dicionário Pessoal para Voz</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Usar ou não o dicionário pessoal para a introdução de voz</string>
   <string name="voice_input_settings_use_bluetooth_mic">Preferir microfone Bluetooth</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">vPode houver um atraso extra ao iniciar a gravação pois a conexão Bluetooth SCO tem que ser negociada</string>
   <string name="voice_input_settings_audio_focus">Foco do áudio</string>
@@ -546,4 +561,13 @@
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">sempre o BinaryDictionary</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Valor limite do corretor automático</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Um valor menor fará o corretor automático ser mais frequente (com mais chances de correções erradas), já um valor maior fará o corretor automático ser menos frequente (com menos chances de correções erradas). O padrão é %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Erro: O atalho pode não começar com o símbolo</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Ficheiros</string>
+  <string name="personal_dictionary_import_additional_file">Importar</string>
+  <string name="personal_dictionary_words_list_header">Palavras</string>
+  <string name="personal_dictionary_cancel_action">Cancelar</string>
+  <string name="personal_dictionary_delete_additional_file">Apagar ficheiro de dicionário extra?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s vai ser apagado</string>
 </resources>

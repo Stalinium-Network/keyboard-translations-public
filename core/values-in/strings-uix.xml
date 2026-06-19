@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+  <!-- Keyboard actions -->
+  <string name="action_theme_switcher_title">Ganti Tema</string>
+  <string name="action_select_all_title">Pilih Semua</string>
+  <string name="action_cut_title">Potong ke Papan Klip</string>
   <string name="action_copy_title">Salin ke Papan Clip</string>
   <string name="action_paste_title">Pasta dari Papan Klip</string>
+  <string name="action_text_editor_title">Editor Teks</string>
   <string name="action_debug_title">Info Debug</string>
+  <string name="action_more_actions_title">Semua Aksi</string>
+  <string name="action_bug_viewer_title">Lihat Bug</string>
   <!-- These move the text cursor up, down, left, right -->
   <string name="action_cursor_up_title">Panah Atas</string>
   <string name="action_cursor_down_title">Panah Bawah</string>
@@ -12,6 +19,7 @@
   <string name="action_emoji_title">Emoji</string>
   <!-- Refers to the most recently used emojis -->
   <string name="action_emoji_category_most_recently_used">Terbaru</string>
+  <string name="action_emoji_category_smileys_emotion">Smiley &amp; Emotion</string>
   <string name="action_emoji_category_people_body">Orang &amp; Badan</string>
   <string name="action_emoji_category_animals_nature">Hewan &amp; Alam</string>
   <string name="action_emoji_category_food_drink">Makanan &amp; Minuman</string>

@@ -52,6 +52,8 @@
   <string name="prefs_block_potentially_offensive_title">Föreslå inte stötande ord</string>
   <!-- Summary for option to block potentially offensive words to be shown [CHAR_LIMIT=80 (two lines) or 40 (fits on one line, preferable)] -->
   <string name="prefs_block_potentially_offensive_summary">Föreslå inte potentiellt stötande ord</string>
+  <!-- Search tags for the setting (these are not displayed to the user, the bad words will allow this option to appear when they search those words) -->
+  <string name="prefs_block_potentially_offensive_tags">dåliga ord, svordomar, svära, svartlista, filtrering, fan, jävlar, skit</string>
   <!--
     Option to decide the auto correction threshold score
 
@@ -60,6 +62,8 @@
   <string name="auto_correction">Autokorrigering</string>
   <!-- Description for auto correction [CHAR LIMIT=65 (two lines) or 30 (fits on one line, preferable)] -->
   <string name="auto_correction_summary">Mellanslag och punkt korrigerar automatiskt felstavade ord</string>
+  <!-- Search tags for the setting -->
+  <string name="auto_correction_tags">autocorrect</string>
   <!-- Option to enable using next word suggestions. After the user types a space, with this option on, the keyboard will try to predict the next word. -->
   <string name="bigram_prediction">Förslag på nästa ord</string>
   <!-- Description for "next word suggestion" option. This displays suggestions even when there is no input, based on the previous word. -->

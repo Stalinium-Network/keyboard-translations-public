@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">Sabitlemeyi kaldır</string>
   <string name="action_clipboard_manager_pin_item">Sabitle</string>
   <string name="action_clipboard_manager_remove_item">Öğeyi Kaldır</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Kaldırmayı onayla:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">İptal</string>
   <string name="action_clipboard_manager_disable_text">Temizlenecek öğe yok. Pano geçmişini devre dışı bırakmak ister misiniz?</string>
@@ -87,6 +88,9 @@
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Hassas içerikleri kaydet</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips_subtitle">Etkinleştirilirse, parola yöneticileri, gizli sekmeler gibi kaynaklardan gelen öğeler kaydedilir</string>
   <string name="action_clipboard_manager_settings_list_layout">Izgara yerine dikey liste düzenini kullan</string>
+  <string name="action_clipboard_manager_settings_show_pinned_above_others">Sabitlenen parçaları üstte tut</string>
+  <string name="action_clipboard_manager_settings_skip_delete_confirmation">Klipleri silerken onayı atla</string>
+  <string name="action_clipboard_manager_settings_show_quick_clips">Öneri çubuğunda son kopyalanan metni göster</string>
   <!-- For keyboard modes action -->
   <string name="action_keyboard_modes_title">Klavye Modları</string>
   <string name="action_keyboard_modes_go_back">Geri git</string>
@@ -108,6 +112,8 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_fonttyper_app_unsupported_warning">Uygulama görüntü eklemeyi desteklemeyebilir, bu nedenle bu özellik düzgün çalışmayabilir.</string>
   <string name="action_fonttyper_select_a_preset">Ön ayarı seç</string>
+  <!-- Abstract, fragmented orange characters on a black background, resembling an alien script -->
+  <string name="action_fonttyper_preset_title_scratch">Çizik</string>
   <!-- Comic book style text: bold, italicized yellow-orange letters with a thick shadow, looking 3d -->
   <string name="action_fonttyper_preset_title_superhero">Süper kahraman</string>
   <!-- Large, bold 3d white letters in a powerful cinematic perspective -->
@@ -131,6 +137,7 @@
   <string name="theme_default_dark">Karanlık Mod</string>
   <string name="theme_default_light">Aydınlık Mod</string>
   <string name="theme_amoled_dark">AMOLED Koyu Mor</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Mocha</string>
   <string name="theme_classic_dark">AOSP Materyal Koyu</string>
   <string name="theme_classic_light">AOSP Materyal Aydınlık</string>
   <string name="theme_vi">FUTO VI Teması</string>
@@ -150,6 +157,7 @@
   <string name="theme_dynamic_system">Dinamik Otomatik</string>
   <string name="theme_dynamic_dark">Dinamik Koyu</string>
   <string name="theme_dynamic_light">Dinamik Aydınlık</string>
+  <string name="theme_custom_named">Özel: %s</string>
   <!-- Auto update strings (note: the auto updater is currently inactive) -->
   <string name="autoupdater_service_title">Güncelleme Kontrol Servisi</string>
   <string name="autoupdater_update_available_title">Güncelleme Mevcut</string>
@@ -167,6 +175,8 @@
   <string name="keyboard_switch_keyboard">Klavye Değiştir</string>
   <string name="keyboard_language_settings">Ayarlar</string>
   <string name="keyboard_actionbar_manual_update_check_notice">Güncellemeleri kontrol etmek için dokunun veya ayarlardan kontrol edin</string>
+  <!-- Should be fairly short (under 40 chars). Means there are no predictions for this language and a download is necessary by tapping on this notice. Appears in suggestion bar -->
+  <string name="keyboard_actionbar_no_dictionary_installed_notice">Hiçbir sözlük yüklü değil, indirmek için dokunun?</string>
   <!--
     Talkback descriptions (screen readers)
 
@@ -228,6 +238,7 @@
   <string name="payment_screen_need_help_subtitle">Yardım mı gerekiyor? Web sitemizi ziyaret edin</string>
   <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Google Play ile Öde (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + vergi)</string>]]></string>
   <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Öde (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + vergi)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">FUTO Pay ile öde (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + vergi)</string>]]></string>
   <string name="payment_screen_more_options">Daha Fazla Seçenek</string>
   <string name="payment_screen_payment_complete_title">Ödeme Tamamlandı</string>
   <string name="payment_screen_aftersales_title">Teşekkürler</string>
@@ -277,6 +288,8 @@
   <string name="settings_search_enter_your_search">Arama terimi girin…</string>
   <string name="settings_search_no_options_found">Sonuç bulunamadı</string>
   <string name="misc_settings_title">Çeşitli</string>
+  <string name="setting_section_collapsed">Daraltılmış</string>
+  <string name="setting_section_expanded">Genişletilmiş</string>
   <!-- When adding a new language -->
   <string name="language_settings_title">Diller ve Modeller</string>
   <string name="language_settings_add_language_button">Dil ekle</string>
@@ -323,15 +336,28 @@
   <string name="file_kind_transformer_model">Dönüştürücü Modeli</string>
   <string name="file_kind_dictionary">Sözlük</string>
   <string name="file_kind_invalid_file">Geçersiz dosya</string>
+  <string name="file_kind_cfg_backup">Yapılandırma Yedeklemesi</string>
   <string name="resource_importer_import_title">İçe aktar - %1$s</string>
   <string name="resource_importer_error_wordlist_1">Hata: Bu dosya, derlenmiş bir sözlük (.dict) dosyası yerine bir kaynak kelime listesi (_wordlist.combined) gibi görünüyor.</string>
   <string name="resource_importer_error_wordlist_2">Lütfen kelime listesi yerine derlenmiş sözlük dosyasını indirin. Eğer bu kelime listesini kendiniz oluşturduysanız, dicttool kullanarak harici olarak derleyin.</string>
   <string name="resource_importer_error_invalid_fiile">Hata: Bu dosya tanınamadı. Geçersiz olabilir veya bozulmuş olabilir. Yeniden indirmeyi deneyin veya farklı bir dosya deneyin.</string>
   <string name="resource_importer_cancel_button">İptal</string>
+  <string name="resource_importer_import_button">İçe aktar</string>
   <string name="resource_importer_file_info">Dosya bilgisi: %1$s</string>
   <string name="resource_importer_importing">%1$s dili için içe aktarılıyor:</string>
+  <string name="resource_importer_importing_cfg">Yapılandırma içe aktarılıyor… Lütfen işlem tamamlanana kadar bu menüyü kapatmayın (5–10 saniye)</string>
   <string name="resource_importer_select_language">İçe aktarılacak dili seçin:</string>
   <string name="resource_importer_warning_language_missing">Bu dosya, ayarlarda etkinleştirilmemiş bir dil (%1$s) için tasarlanmış gibi görünüyor.</string>
+  <string name="resource_importer_warning_cfg_backup_is_destructive2">Bu yapılandırma yedeğini içe aktarmak istediğinizden emin misiniz? Bu işlem tüm ayarlarınızı, kişisel sözlüğünüzü (tüm sistem için), öğrenilmiş sözlük kelimelerini, içe aktarılmış kaynakları ve daha fazlasını değiştirecektir. Emin değilseniz, önce başka bir yedek oluşturun.</string>
+  <string name="resource_importer_warning_cfg_backup_newer_version">Bu yapılandırma yedeği FUTO Keyboard’un daha yeni bir sürümüyle oluşturulmuş ve düzgün içe aktarılamayabilir. Önce FUTO Keyboard’u güncellemeyi deneyin.</string>
+  <string name="settings_export_configuration_title">Ayarları Yedekle</string>
+  <string name="settings_export_configuration">Yapılandırmayı dışa aktar</string>
+  <string name="settings_export_configuration_subtitle">Tüm ayarlarınızı, panonuzu, öğrenilmiş sözcüklerinizi, kaynaklarınızı ve daha fazlasını yedekleyin.</string>
+  <string name="settings_export_configuration_exporting">Yapılandırma dışa aktarılıyor…</string>
+  <string name="settings_export_configuration_exporting_text">Lütfen işlem tamamlanana kadar bu menüyü kapatmayın (5–10 saniye)</string>
+  <string name="settings_import_configuration">Yapılandırmayı içe aktar</string>
+  <string name="settings_import_configuration_subtitle">Daha önce yapılandırmanızı dışa aktardıysanız, buradan yeniden içe aktarabilirsiniz.</string>
+  <string name="settings_import_export_tags">yedekle, geri yükle, kaydet, yükle, dışa aktar, içe aktar, cihaz aktarımı</string>
   <!-- Keyboard actions -->
   <string name="action_editor_title">Eylemleri Düzenle</string>
   <string name="action_editor_subtitle">Favori eylemleri, sabitlenmiş eylemleri ve boşluk tuşunun yanındaki eylem tuşunu düzenleyin</string>
@@ -340,10 +366,21 @@
   <string name="action_editor_error_more_than_one_action_key">Lütfen yalnızca bir eylem tuşu atayın. Eylem tuşuna birden fazla eylem atayamazsınız.</string>
   <string name="action_editor_warning_too_many_pinned">Lütfen daha az eylem sabitlemeyi düşünün. Bu kadar çok eylemi barındırmak için öneri çubuğu küçültülmek zorunda kalacaktır.</string>
   <string name="action_editor_add_next_action">Sonraki Eylemi Ekle</string>
+  <!-- Action settings -->
+  <string name="action_settings_title">Eylemler</string>
+  <string name="action_settings_quick_options_title">Hızlı Seçenekler</string>
+  <string name="action_settings_quick_option_enable_action_key">Eylem tuşunu etkinleştir</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_no_assignment">Boşluk tuşunun solunda hızlı erişim için bir tuş gösterin. Bunu etkinleştirmek bir emoji tuşu ekler, ancak “Eylemleri Düzenle” bölümünden özelleştirilebilir.</string>
+  <string name="action_settings_quick_option_enable_action_key_subtitle_with_assignment">Boşluk tuşunun solunda hızlı erişim için bir tuş gösterin. Bunu devre dışı bırakmak, şu anda atanmış eylemi taşıyacaktır: %s</string>
+  <string name="action_settings_quick_option_language_switch_key">Dil değiştirme tuşu</string>
+  <string name="action_settings_quick_option_language_switch_key_subtitle">Emoji tuşunu dil değiştirme tuşuyla değiştirin. Başka bir şey atamak için “Eylemleri Düzenle” bölümüne gidin.</string>
+  <string name="action_settings_action_settings">Eylem Ayarları</string>
   <!-- Keyboard's size settings -->
   <string name="size_settings_title">Klavye Boyutunu Değiştir</string>
+  <string name="size_settings_subtitle2">Klavye boyutunu değiştirin, tek elle kullanımı, kayan veya bölünmüş modu etkinleştirin</string>
   <string name="size_settings_resize_tip">Boyutlandırmak için \"Klavye Boyutunu Değiştir\" butonuna dokunun.</string>
   <string name="size_settings_keyboard_modes_tip">Bunu her yerde Klavye Modları eylemi ile erişebilirsiniz:</string>
+  <string name="size_settings_keyboard_modes_portrait_landscape_tip">Boyut ve mod, dikey ve yatay modlar için ayrı ayrı kaydedilir.</string>
   <string name="size_settings_reset">Boyut ayarlarını sıfırla</string>
   <string name="size_settings_reset_subtitle">Portre ve manzara için tüm boyutları ve modları varsayılan ayarlara döndürmek için dokunun</string>
   <!-- Long-press keys, or otherwise called secondary keys, more keys, additional keys -->
@@ -351,12 +388,18 @@
   <string name="morekey_settings_subtitle">Uzun basma süresini, harf/simbol sıralamasını ve boşluk tuşu ile silme tuşunun davranışını yapılandırın.</string>
   <string name="morekey_settings_layout">Uzun basma tuşlarının düzeni</string>
   <string name="morekey_settings_reset">Varsayılan ayarlara sıfırla</string>
+  <string name="morekey_settings_move_kind_up">Yukarı taşı</string>
+  <string name="morekey_settings_move_kind_down">Aşağı taşı</string>
+  <string name="morekey_settings_move_kind_up_to_top">En üste taşı</string>
+  <string name="morekey_settings_move_kind_down_to_bottom">En alta taşı</string>
   <string name="morekey_settings_active">Aktif</string>
   <string name="morekey_settings_inactive">Pasif</string>
+  <string name="morekey_settings_reactivate">Yeniden etkinleştir</string>
   <string name="morekey_settings_disable">Devre Dışı Bırak</string>
   <string name="morekey_settings_keys">Uzun Basma Tuşları</string>
   <string name="morekey_settings_show_hints">İpuçlarını Göster</string>
   <string name="morekey_settings_show_hints_subtitle">Her tuşta, birincil uzun basma tuşunu gösteren küçük bir ipucu görüntüleyin</string>
+  <string name="morekey_settings_show_hints_tags">ek karakterler, alt tuşları, semboller, açılır pencere tuşları</string>
   <string name="morekey_settings_duration">Uzun Basma Süresi</string>
   <string name="morekey_settings_duration_subtitle">Bir tuşun uzun basma olarak kabul edilmesi için ne kadar süre basılı tutulması gerektiği</string>
   <!-- Types of morekeys that can be configured, and examples of them -->
@@ -377,9 +420,20 @@
   <string name="typing_settings_suggest_emojis_subtitle">Yazarken emojileri önerin</string>
   <string name="typing_settings_vibration_strength">Titreşim</string>
   <string name="typing_settings_vibration_strength_default">Varsayılan</string>
+  <string name="typing_settings_keypress_sound_volume">Ses Seviyesi</string>
+  <string name="typing_settings_keypress_sound_volume_default">Varsayılan</string>
+  <string name="typing_settings_keypress_sound_volume_vendor_warning">Ses ayarı, bazı Android sürümlerinde etkili olmayabilir.</string>
+  <string name="typing_settings_keypress_sound_volume_ringer_mode_warning">Zil sesi modu sessiz veya titreşimdeyse ses çalmayacaktır.</string>
   <string name="typing_settings_enable_clipboard_history">Pano Geçmişi</string>
+  <string name="typing_settings_enable_clipboard_history_tags">kopyala, yapıştır</string>
+  <string name="typing_settings_delete_pasted_text_on_backspace">Geri tuşuna basıldığında yapıştırılan/eklenen metni sil</string>
+  <string name="typing_settings_revert_correction_on_backspace">Geri tuşuyla otomatik düzeltmeyi geri al</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Otomatik boşluk modu</string>
+  <string name="typing_settings_auto_space_mode_auto2">Öneriler ve noktalama işaretlerinden sonra hemen boşluk bırak</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Önerilerden sonra hemen boşluk bırak</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Önerilerden sonra gecikmeli boşluk (eski mod)</string>
+  <string name="typing_settings_auto_space_mode_none2">Devre dışı (önerilmez)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Klavye</string>
   <string name="keyboard_settings_show_number_row">Sayı Satırını Göster</string>
@@ -392,11 +446,41 @@
   <string name="keyboard_settings_show_suggestion_row_subtitle">Önerileri içeren çubuğu gösterin. Etkin tutmanız önerilir</string>
   <string name="keyboard_settings_inline_autofill">Satır İçi Otomatik Doldurma</string>
   <string name="keyboard_settings_inline_autofill_subtitle">Öneri çubuğunda şifre yöneticisi otomatik doldurmayı gösterin</string>
+  <string name="keyboard_settings_period_key">Hızlı nokta tuşu</string>
+  <string name="keyboard_settings_period_key_subtitle2">Uzun basılan nokta tuşunun düzenini kaydırılabilir bir düzenle değiştirir: ! , . ?</string>
+  <string name="keyboard_settings_number_row_title">Rakam satırı</string>
+  <string name="keyboard_settings_number_row_style">Rakam satırı stili</string>
+  <!-- Slightly more compact than a full key, has no background -->
+  <string name="keyboard_settings_number_row_style_default">Kompakt</string>
+  <!-- "Key" as in full-size keyboard key -->
+  <string name="keyboard_settings_number_row_style_classic">Anahtar</string>
+  <!-- Languages like Arabic can have their own digit symbols, this forces use of Western numerals -->
+  <string name="keyboard_settings_number_row_dont_use_script_digits">Her zaman Batı rakamlarını kullan</string>
   <!-- misc titles -->
   <string name="settings_keyboard_typing_title">Klavye &amp; Yazma</string>
   <!-- Theme, as in visual style -->
   <string name="theme_settings_title">Tema</string>
   <string name="theme_settings_key_borders">Tuş Kenarları</string>
+  <string name="theme_settings_default_themes">Dahili</string>
+  <string name="theme_settings_seasonal_themes">Mevsimlik</string>
+  <string name="theme_settings_custom_themes">Temalarınız</string>
+  <string name="theme_settings_custom_theme_delete_title">Özel temayı silmek istiyor musunuz?</string>
+  <string name="theme_settings_custom_theme_delete_body">Tema: %s</string>
+  <string name="theme_settings_custom_theme_delete_confirm">Sil</string>
+  <string name="theme_settings_custom_theme_delete_cancel">İptal</string>
+  <!-- Theme customizer -->
+  <string name="theme_customizer_select_background_image_button">Resim seç</string>
+  <string name="theme_customizer_adjust_background_image_hint">Resmi ayarlamak için sürükleyin veya sıkıştırın</string>
+  <string name="theme_customizer_transparency_slider_name">Şeffaflık</string>
+  <string name="theme_customizer_blur_slider_name">Bulanıklık</string>
+  <string name="theme_customizer_color_sliders_name">Renk</string>
+  <string name="theme_customizer_dark_mode_toggle">Karanlık mod</string>
+  <string name="theme_customizer_light_mode_toggle">Aydınlık mod</string>
+  <string name="theme_customizer_finish_theme_adjustment">Bitir</string>
+  <string name="theme_customizer_load_custom_theme_file">ZIP dosyasından yükle</string>
+  <string name="theme_customizer_import_custom_theme_menu_title">Özel temayı içe aktar</string>
+  <string name="theme_customizer_import_custom_theme_name_text">Tema adı: %s</string>
+  <string name="theme_customizer_import_custom_theme_author_text">Yazar: %s</string>
   <string name="dev_settings_title">Geliştirici Ayarları</string>
   <!-- Voice input settings menu -->
   <string name="voice_input_settings_title">Ses Girişi</string>
@@ -407,6 +491,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">Başlatma ve iptal sırasında kısa bir ses çal</string>
   <string name="voice_input_settings_verbose_progress">Ayrıntılı ilerleme</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Kullanılan mikrofon gibi ek bilgileri gösterin</string>
+  <string name="voice_input_settings_use_personal_dict">Ses için Kişisel Sözlük</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Sesli girişte kişisel sözlüğün kullanılıp kullanılmayacağı</string>
   <string name="voice_input_settings_use_bluetooth_mic">Bluetooth Mikrofonunu Tercih Et</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">Bluetooth SCO bağlantısının müzakere edilmesi gerektiğinden kaydın başlamasında ekstra gecikme olabilir</string>
   <string name="voice_input_settings_audio_focus">Ses Odaklama</string>
@@ -426,16 +512,24 @@
   <string name="prediction_settings_transformer_finetuning_subtitle">Etkinleştirildiğinde bataryanızı tüketebilir! Bu özellik daha fazla çalışma bekliyor</string>
   <string name="prediction_settings_transformer_models">Dönüştürücü Modelleri</string>
   <string name="prediction_settings_transformer_alpha_notice">Not: Dönüştürücü LM alpha aşamasındadır</string>
+  <!-- When translating this, you can point out the local language specifically, e.g. for Portuguese, "... This has no effect for typing in Portuguese and other languages" -->
+  <string name="prediction_settings_transformer_english_notice">Bu ayarlar deneysel olup yalnızca İngilizce için geçerlidir. Diğer dillerde hiçbir etkisi yoktur.</string>
   <string name="prediction_settings_smart_keyhit_detection">Akıllı tuş vuruşu algılama</string>
   <string name="prediction_settings_smart_keyhit_detection_subtitle">İlgili sonraki tuşları belirlemek için sözlük kullanır ve vuruş alanlarını artırır. Silme tuşundan sonra artırma yapılmaz</string>
   <string name="prediction_settings_word_blacklist">Kelime Siyah Listesi</string>
   <string name="prediction_settings_word_blacklist_add">Siyah listeye ekle</string>
   <string name="prediction_settings_word_blacklist_none">Siyah listeye alınmış kelime yok.</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_title">Kara listedeki sözcükleri görüntüle ve düzenle</string>
+  <string name="prediction_settings_word_blacklist_edit_blacklisted_words_subtitle">Kara listeye alınmış önerileri görüntülemek, eklemek veya kaldırmak için buraya tıklayın</string>
+  <string name="prediction_settings_word_blacklist_remove_word_from_blacklist">Sözcüğü kaldır</string>
   <!-- Help & feedback menu -->
   <string name="help_menu_title">Yardım &amp; Geri Bildirim</string>
   <string name="help_menu_version_name">Sürüm Adı: %1$s</string>
   <string name="help_menu_version_code">Sürüm Kodu: %1$s</string>
   <string name="help_menu_version_tip">Sizden haber almak istiyoruz! Bir sorun bildiriyorsanız, sürümünüz ilgili olabilir: v%1$s</string>
+  <string name="help_menu_website">FUTO Website</string>
+  <string name="help_menu_website_subtitle">Hakkımızda ve felsefemiz hakkında daha fazla bilgi edinin</string>
+  <string name="help_menu_website_tags">indir, uygulamalar, sesli giriş</string>
   <string name="help_menu_documentation">Belgeler</string>
   <string name="help_menu_documentation_subtitle">Klavye özellikleri ve yetenekleri hakkında daha fazla bilgi edinin</string>
   <string name="help_menu_discord">Discord Sunucusu</string>
@@ -446,6 +540,7 @@
   <string name="help_menu_github_subtitle">Belirli bir hata veya özellik isteği mi var? Burada paylaşın</string>
   <string name="help_menu_email">E-posta: keyboard@futo.org</string>
   <string name="help_menu_email_subtitle">Özel geri bildirim, yardım veya GitHub kullanmıyor musunuz? Bize e-posta gönderin</string>
+  <string name="help_menu_email_tags">gmail, destek, iletişim, yardım, bozuk, hata, sorun, problem, şikayet, talep, ödeme, aksaklık, arıza, düzeltme, müşteri hizmetleri, çökme, soru, bilgi talebi, yardım</string>
   <!-- Setup configuration -->
   <string name="setup_step_1">Kurulum - Adım 1</string>
   <string name="setup_step_2">Kurulum - Adım 2</string>
@@ -455,6 +550,52 @@
   <string name="setup_warning_multiple_versions">Uyarı: Hem Play Store hem de Bağımsız sürümlerin yüklü olduğu görünüyor, yalnızca birini yüklemenizi öneririz.</string>
   <string name="setup_active_input_method">Lütfen FUTO Klavye\'yi varsayılan giriş yöntemi olarak seçin. Türkçe çeviri: Ahmet Çeliker tarafından sağlanmıştır.</string>
   <string name="setup_switch_input_methods">Giriş Yöntemlerini Değiştir</string>
+  <!-- Credits menu -->
+  <string name="credits_menu_title">Katkıda Bulunanlar</string>
+  <string name="credits_menu_header_text">FUTO Klavyeyi harika bir uygulama haline getirmeye yardımcı olan bu kişilere teşekkürler!</string>
+  <string name="credits_menu_team_translators_title">Çevirmenler</string>
+  <string name="credits_menu_team_keyboard_layouts_title">Tasarım katkıda bulunanlar</string>
+  <string name="credits_menu_team_code_title">Koda katkıda bulunanlar</string>
+  <string name="credits_menu_team_third_party_libraries_title2">3. taraf kod ve varlıklar</string>
+  <string name="credits_menu_nonaffiliation_notice">Yukarıda listelenen yazarlar bizimle bağlantılı değildir ve bizi mutlaka desteklemek veya tanıtmak zorunda da değildir. Listeleme, bağlantı veya destek anlamına gelmez.</string>
+  <string name="credits_menu_contribute_translations_button">Uygulamayı çevirmeye yardım et</string>
+  <string name="credits_menu_contribute_keyboard_layouts_button">Tasarım katkısı yap</string>
+  <string name="credits_menu_contribute_code_button">Koda katkıda bulun</string>
+  <string name="credits_menu_project_information_title">%s bilgileri</string>
+  <string name="credits_menu_project_url_link">Proje URL’si</string>
+  <!-- Settings category title -->
+  <string name="language_specific_settings_title">Dile özgü ayarlar</string>
+  <!-- Specific to Chinese input method -->
+  <string name="chinese_settings_title">Çince Giriş Ayarları</string>
+  <string name="chinese_setting_search_tags">Çince, Rime</string>
+  <string name="chinese_setting_simplification">Basitleştirme</string>
+  <string name="chinese_setting_simplification_simplify_by_language_country">Varsayılan (ülkeye göre)</string>
+  <string name="chinese_setting_simplification_force_simplified">Basitleştirilmiş</string>
+  <string name="chinese_setting_simplification_force_traditional">Geleneksel</string>
+  <string name="chinese_setting_pinyin_scheme">Pinyin Düzeni</string>
+  <string name="chinese_setting_fuzzy_pinyin">Bulanık Pinyin</string>
+  <!-- Specific to Japanese input method -->
+  <string name="japanese_settings_title">Japonca Giriş Ayarları</string>
+  <string name="japanese_settings_toggle_flick_only">Sadece kaydırmalı</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Tekrarlanan tuş basımlarında sesli harfler arasında geçişi devre dışı bırakır (Keitai girişi)</string>
+  <string name="japanese_settings_toggle_halfwidth_space">Yarı genişlikte boşluk kullan</string>
+  <string name="japanese_settings_toggle_halfwidth_space_subtitle">Her zaman yarı genişlikte boşluk kullan</string>
   <!-- Advanced parameters, these are only really relevant for English -->
   <string name="prediction_settings_transformer_advanced_params">Gelişmiş Parametreler</string>
+  <string name="prediction_settings_transformer_advanced_params_experimental_notice">Aşağıdaki seçenekler deneysel olup, uygulamanın iç işleyişi değiştikçe gelecekte kaldırılabilir veya değiştirilebilir. Bu değerleri değiştirmek deneyiminizi olumsuz etkileyebilir.\n\nNot: Bu ayarlar yalnızca İngilizceyi etkiler</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength">Transformatör LM gücü</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_subtitle">Daha düşük bir değer, otomatik düzeltmenin standart AOSP klavyesine daha benzer davranmasını sağlar; daha yüksek bir değer ise otomatik düzeltmeyi sinir ağına daha bağımlı hale getirir.\nVarsayılan değer: %1$s</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_transformer">Her zaman Transformer LM kullan</string>
+  <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">Her zaman İkili Sözlük kullan</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Otomatik Düzeltme Eşiği</string>
+  <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Daha düşük bir eşik, daha sık otomatik düzeltme yapar (ve daha sık hatalı düzeltme yapabilir); daha yüksek bir eşik ise daha az otomatik düzeltme yapar (ve daha az hatalı düzeltme yapar).\nVarsayılan değer: %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Hata: Kısayol bir sembolle başlayamaz</string>
+  <string name="personal_dictionary_imported_additional_files_list_header">Dosyalar</string>
+  <string name="personal_dictionary_import_additional_file">İçe aktar</string>
+  <string name="personal_dictionary_words_list_header">Sözcükler</string>
+  <string name="personal_dictionary_cancel_action">İptal</string>
+  <string name="personal_dictionary_delete_additional_file">Ek sözlük dosyasını silmek istiyor musunuz?</string>
+  <!-- %1$s will be replaced with the custom dictionary name -->
+  <string name="personal_dictionary_delete_additional_file_text">%1$s silinecek</string>
 </resources>

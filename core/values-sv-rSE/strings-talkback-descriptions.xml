@@ -23,13 +23,13 @@
   <!-- Spoken description to let the user know that when typing in a password, they can plug in a headset in to hear spoken descriptions of the keys they type. [CHAR LIMIT=NONE] -->
   <string name="spoken_use_headphones">Koppla in ett headset för att lyssna på lösenordets knapptryckningar.</string>
   <!-- Spoken description for the currently entered text -->
-  <string name="spoken_current_text_is">Nuvarande text är "%s"</string>
+  <string name="spoken_current_text_is">Nuvarande text är \"%s\"</string>
   <!-- Spoken description when there is no text entered -->
   <string name="spoken_no_text_entered">Ingen text inmatad</string>
   <!-- Spoken description to let the user know what auto-correction will be performed when a key is pressed. An auto-correction replaces a single word with one or more words. -->
-  <string name="spoken_auto_correct">&lt;string name="spoken_auto_correct"&gt;&lt;xliff:g id="KEY_NAME" example="Space"&gt;%1$s&lt;/xliff:g&gt; korrigerar &lt;xliff:g id="ORIGINAL_WORD"&gt;%2$s&lt;/xliff:g&gt; till &lt;xliff:g id="CORRECTED_WORD"&gt;%3$s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="spoken_auto_correct"><![CDATA[<string name=\\\"spoken_auto_correct\\\"><xliff:g id=\\\"KEY_NAME\\\" example=\\\"Space\\\">%1$s</xliff:g> korrigerar <xliff:g id=\\\"ORIGINAL_WORD\\\">%2$s</xliff:g> till <xliff:g id=\\\"CORRECTED_WORD\\\">%3$s</xliff:g></string>]]></string>
   <!-- Spoken description used during obscured (e.g. password) entry to let the user know that auto-correction will be performed when a key is pressed. -->
-  <string name="spoken_auto_correct_obscured">&lt;string name="spoken_auto_correct_obscured"&gt;&lt;xliff:g id="KEY_NAME" example="Space"&gt;%1$s&lt;/xliff:g&gt; kommer att korrigera automatiskt&lt;/string&gt;</string>
+  <string name="spoken_auto_correct_obscured"><![CDATA[<string name=\\\"spoken_auto_correct_obscured\\\"><xliff:g id=\\\"KEY_NAME\\\" example=\\\"Space\\\">%1$s</xliff:g> kommer att korrigera automatiskt</string>]]></string>
   <!-- Spoken description of a suggestion when nothing is specified and the field is blank. -->
   <string name="spoken_empty_suggestion">Inget förslag</string>
   <!-- Spoken description for unknown keyboard keys. -->
@@ -97,7 +97,7 @@
   <!-- Spoken feedback when the keyboard is hidden. -->
   <string name="announce_keyboard_hidden">Tangentbord dolt</string>
   <!-- Spoken feedback when the keyboard mode changes. -->
-  <string name="announce_keyboard_mode">&lt;string name="announce_keyboard_mode"&gt;Visar &lt;xliff:g id="KEYBOARD_MODE" example="email"&gt;%s&lt;/xliff:g&gt;-tangentbord&lt;/string&gt;</string>
+  <string name="announce_keyboard_mode"><![CDATA[<string name=\\\"announce_keyboard_mode\\\">Visar <xliff:g id=\\\"KEYBOARD_MODE\\\" example=\\\"email\\\">%s</xliff:g>-tangentbord</string>]]></string>
   <!-- Description of the keyboard mode for entering dates. -->
   <string name="keyboard_mode_date">datum</string>
   <!-- Description of the keyboard mode for entering dates and times. -->
@@ -143,7 +143,7 @@
   <!-- Description of the emoji category icon of Emoticons. -->
   <string name="spoken_descrption_emoji_category_emoticons">Känslouttryck</string>
   <!-- Description of an upper case letter of LOWER_LETTER. -->
-  <string name="spoken_description_upper_case">&lt;string name="spoken_description_upper_case"&gt;Stort &lt;xliff:g id="LOWER_LETTER" example="A, E, ligature"&gt;%s&lt;/xliff:g&gt;&lt;/string&gt;</string>
+  <string name="spoken_description_upper_case"><![CDATA[<string name=\\\"spoken_description_upper_case\\\">Stort <xliff:g id=\\\"LOWER_LETTER\\\" example=\\\"A, E, ligature\\\">%s</xliff:g></string>]]></string>
   <!--
     Spoken description for Unicode code point U+0049: "I" LATIN CAPITAL LETTER I
     Note that depending on locale, the lower-case of this letter is U+0069 or U+0131.
@@ -188,4 +188,9 @@
   <string name="quick_clip_email_address">Snabbt urklipp av en utplockad e-postadress: “%s”. Dubbelklicka för att klistra in. Skriv något för att avvisa.</string>
   <string name="quick_clip_url">Snabbt urklipp av en utplockad URL: “%s”. Dubbelklicka för att klistra in. Skriv något för att avvisa.</string>
   <string name="quick_clip_image">Snabbt urklipp av en bild. Dubbelklicka för att klistra in. Skriv något för att avvisa.</string>
+  <string name="quick_clip_content_obscured">Koppla hörlurar för att lyssna på innehåll.</string>
+  <!-- Spoken description for the button to switch which hand the one-handed mode is on -->
+  <string name="one_handed_mode_switch_hand">Byt hänthet</string>
+  <!-- Spoken description for the button to exit one-handed mode -->
+  <string name="one_handed_mode_exit">Avsluta enhandsläge</string>
 </resources>

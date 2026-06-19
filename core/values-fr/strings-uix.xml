@@ -53,6 +53,7 @@
   <string name="action_clipboard_manager_unpin_item">\"Détacher l\'élément\"</string>
   <string name="action_clipboard_manager_pin_item">\"Épingler l\'élément\"</string>
   <string name="action_clipboard_manager_remove_item">\"Supprimer l\'élément\"</string>
+  <string name="action_clipboard_manager_remove_item_confirm_dialog">Confirmer la suppression:\n\"%s\"</string>
   <!-- Must be fairly short -->
   <string name="action_clipboard_manager_cancel_action_button">Annuler</string>
   <string name="action_clipboard_manager_disable_text">\"Il n\'y a aucun élément à effacer. Désactiver l\'historique du presse-papiers ?\"</string>
@@ -135,6 +136,7 @@
   <string name="theme_default_dark">Mode sombre</string>
   <string name="theme_default_light">Mode clair</string>
   <string name="theme_amoled_dark">AMOLED Violet Sombre</string>
+  <string name="theme_catppuccin_mocha">Catppuccin Moka</string>
   <string name="theme_classic_dark">AOSP Matériel Sombre</string>
   <string name="theme_classic_light">AOSP Matériel Clair</string>
   <string name="theme_vi">Thème FUTO VI</string>
@@ -234,6 +236,7 @@
   <string name="payment_screen_need_help_subtitle">\"Besoin d\'aide ? Visitez notre site web\"</string>
   <string name="payment_screen_pay_via_google"><![CDATA[<string name=\\\"payment_screen_pay_via_google\\\">Payer via Google Play (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + taxes)</string>]]></string>
   <string name="payment_screen_pay_via_futopay"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay\\\">Payer (<xliff:g name=\\\"price\\\" example=\\\"~$2.99\\\">%s</xliff:g> + taxes)</string>]]></string>
+  <string name="payment_screen_pay_via_futopay2"><![CDATA[<string name=\\\"payment_screen_pay_via_futopay2\\\">Payer avec FUTO Pay (<xliff:g name=\\\"price\\\" example=\\\"~ 2.99 €\\\">%s</xliff:g> + taxes)</string>]]></string>
   <string name="payment_screen_more_options">\"Plus d\'options\"</string>
   <string name="payment_screen_payment_complete_title">Paiement complété</string>
   <string name="payment_screen_aftersales_title">Merci</string>
@@ -424,6 +427,10 @@
   <string name="typing_settings_revert_correction_on_backspace">Annuler la correction automatique sur le retour arrière</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">\"Mode d\'insertion automatique d\'espaces\"</string>
+  <string name="typing_settings_auto_space_mode_auto2">Espace immédiat après les suggestions et la ponctuation</string>
+  <string name="typing_settings_auto_space_mode_suggestions2">Espace immédiat après les suggestions</string>
+  <string name="typing_settings_auto_space_mode_legacy2">Espace différé après les suggestions (mode hérité)</string>
+  <string name="typing_settings_auto_space_mode_none2">Désactivé (non recommandé)</string>
   <!-- Misc keyboard settings -->
   <string name="keyboard_settings_title">Clavier</string>
   <string name="keyboard_settings_show_number_row">Afficher la rangée de chiffres</string>
@@ -460,6 +467,8 @@
   <string name="voice_input_settings_indication_sounds_subtitle">\"Jouer un court son au démarrage et à l\'annulation\"</string>
   <string name="voice_input_settings_verbose_progress">Progression détaillée</string>
   <string name="voice_input_settings_verbose_progress_subtitle">Afficher des informations supplémentaires, comme le microphone utilisé</string>
+  <string name="voice_input_settings_use_personal_dict">Dictionnaire personnel basé sur la saisie vocale</string>
+  <string name="voice_input_settings_use_personal_dict_subtitle">Utilisation ou non du dictionnaire personnel pour la saisie vocale</string>
   <string name="voice_input_settings_use_bluetooth_mic">Préférer le microphone Bluetooth</string>
   <string name="voice_input_settings_use_bluetooth_mic_subtitle">\"Il peut y avoir un délai supplémentaire avant le début de l\'enregistrement car la connexion Bluetooth SCO doit être négociée\"</string>
   <string name="voice_input_settings_audio_focus">Focus audio</string>
@@ -533,6 +542,8 @@
   <string name="language_specific_settings_title">Paramètres spécifiques à la langue</string>
   <!-- Specific to Japanese input method -->
   <string name="japanese_settings_title">Paramètre de saisie en japonais</string>
+  <string name="japanese_settings_toggle_flick_only">Appuie uniquement</string>
+  <string name="japanese_settings_toggle_flick_only_subtitle">Désactiver le cyclage des voyelles à l\'appui répétitif sur les touches (saisie Keitai)</string>
   <string name="japanese_settings_toggle_halfwidth_space">Utiliser un espace d\'une demi-largeur</string>
   <string name="japanese_settings_toggle_halfwidth_space_subtitle">Toujours utiliser un espace d\'une demi-largeur</string>
   <!-- Advanced parameters, these are only really relevant for English -->
@@ -544,6 +555,8 @@
   <string name="prediction_settings_transformer_advanced_params_transformer_lm_strength_always_binarydictionary">toujours le DictionnaireBinaire</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold">Seuil de correction automatique</string>
   <string name="prediction_settings_transformer_advanced_params_autocorrect_threshold_subtitle">Un seuil plus faible entraînera des corrections automatiques plus fréquentes (et des corrections erronées plus fréquentes), tandis qu\'un seuil plus élevé entraînera des corrections automatiques moins fréquentes (et des corrections erronées moins fréquentes). Par défaut %1$s</string>
+  <!-- Personal dictionary -->
+  <string name="personal_dictionary_shortcut_error_symbols">Erreur : Un raccourci ne devrait pas commencer par un symbole</string>
   <string name="personal_dictionary_imported_additional_files_list_header">Fichiers</string>
   <string name="personal_dictionary_import_additional_file">Importer</string>
   <string name="personal_dictionary_words_list_header">Mots</string>

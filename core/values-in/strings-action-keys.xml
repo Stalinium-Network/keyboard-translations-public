@@ -21,19 +21,19 @@
 
 <resources>
   <!-- Label for soft enter key when it performs GO action.  Must be short to fit on key. 5 chars or less is preferable. [CHAR LIMIT=7] -->
-  <string name="label_go_key">"Buka"</string>
+  <string name="label_go_key">\"Buka\"</string>
   <!-- Label for soft enter key when it performs NEXT action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_next_key">"Lanjut"</string>
+  <string name="label_next_key">\"Lanjut\"</string>
   <!-- Label for soft enter key when it performs PREVIOUS action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_previous_key">"Balik"</string>
+  <string name="label_previous_key">\"Balik\"</string>
   <!-- Label for soft enter key when it performs DONE action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_done_key">"Beres"</string>
+  <string name="label_done_key">\"Beres\"</string>
   <!-- Label for soft enter key when it performs SEND action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_send_key">"Kirim"</string>
+  <string name="label_send_key">\"Kirim\"</string>
   <!-- Label for soft enter key when it performs SEARCH action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_search_key">"Telusur"</string>
+  <string name="label_search_key">\"Telusur\"</string>
   <!-- Label for "Pause" key of phone number keyboard.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_pause_key">"Jeda"</string>
+  <string name="label_pause_key">\"Jeda\"</string>
   <!-- Label for "Wait" key of phone number keyboard.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
-  <string name="label_wait_key">"Tunggu"</string>
+  <string name="label_wait_key">\"Tunggu\"</string>
 </resources>

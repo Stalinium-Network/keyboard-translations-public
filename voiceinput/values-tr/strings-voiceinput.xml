@@ -35,4 +35,14 @@
   <string name="base_name">Çok Dilli-74 (varsayılan)</string>
   <!-- Model name for the small model -->
   <string name="small_name">Çok Dilli-244 (yavaş)</string>
+  <!-- Indicates that a bluetooth mic is being used -->
+  <string name="using_bluetooth_mic">Bluetooth mikrofon kullanılıyor (%1$s)</string>
+  <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
+  <string name="using_built_in_mic">Dahili mikrofon kullanılıyor (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">Model yüklenirken hata oluştu. Bozulmuş veya eksik olabilir. Varsayılana döndürmeyi ya da yeniden indirmeyi deneyin.</string>
 </resources>

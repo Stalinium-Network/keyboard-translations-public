@@ -39,4 +39,10 @@
   <string name="using_bluetooth_mic">Folosind microfon Bluetooth (%1$s)</string>
   <!-- Indicates that although bluetooth mic is preferred, the builtin one is being used instead -->
   <string name="using_built_in_mic">Folosind microfon încorporat (%1$s)</string>
+  <!--
+    Occurs when the model is corrupted, or loading failed for some other unknown reason,
+    usually the fix is to re-download the model and re-import it. For example this may happen
+    when the model is imported before the file is finished downloading
+  -->
+  <string name="model_load_error">Eroare la încărcarea modelului. Este posibil ca acesta să fie corupt sau incomplet. Încercați să reveniți la setările implicite sau să descărcați din nou.</string>
 </resources>

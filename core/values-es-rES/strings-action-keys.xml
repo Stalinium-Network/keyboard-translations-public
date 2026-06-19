@@ -20,6 +20,12 @@
 -->
 
 <resources>
+  <!-- Label for soft enter key when it performs GO action.  Must be short to fit on key. 5 chars or less is preferable. [CHAR LIMIT=7] -->
+  <string name="label_go_key">Ir</string>
+  <!-- Label for soft enter key when it performs NEXT action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
+  <string name="label_next_key">Sig</string>
+  <!-- Label for soft enter key when it performs PREVIOUS action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
+  <string name="label_previous_key">Ant</string>
   <!-- Label for soft enter key when it performs DONE action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
   <string name="label_done_key">Hecho</string>
   <!-- Label for soft enter key when it performs SEND action.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
@@ -28,4 +34,6 @@
   <string name="label_search_key">Buscar</string>
   <!-- Label for "Pause" key of phone number keyboard.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
   <string name="label_pause_key">Pausa</string>
+  <!-- Label for "Wait" key of phone number keyboard.  Must be short to fit on key. 5 chars or less is preferable.  [CHAR LIMIT=7] -->
+  <string name="label_wait_key">Esperar</string>
 </resources>
