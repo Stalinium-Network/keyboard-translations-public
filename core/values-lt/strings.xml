@@ -54,6 +54,8 @@
   <string name="prefs_block_potentially_offensive_summary">\"Nesiūlyti galimai įžeidžiančių žodžių\"</string>
   <!-- Search tags for the setting (these are not displayed to the user, the bad words will allow this option to appear when they search those words) -->
   <string name="prefs_block_potentially_offensive_tags">keiksmažodžiai, juodasis sąrašas, filtravimas, šūdas, kurva</string>
+  <string name="prefs_block_slurs_title">Blokuoti diskriminuojančius žodžius</string>
+  <string name="prefs_block_slurs_summary">Kol kas veikia tik anglų kalboje</string>
   <!--
     Option to decide the auto correction threshold score
 
