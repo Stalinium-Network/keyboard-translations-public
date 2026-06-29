@@ -54,6 +54,8 @@
   <string name="prefs_block_potentially_offensive_summary">Não sugerir palavras potencialmente ofensivas</string>
   <!-- Search tags for the setting (these are not displayed to the user, the bad words will allow this option to appear when they search those words) -->
   <string name="prefs_block_potentially_offensive_tags">palavrões, xingamentos, racismo, lista de bloqueio, preconceito, filtro, porra, caralho</string>
+  <string name="prefs_block_slurs_title">Bloquear ofensas pesadas</string>
+  <string name="prefs_block_slurs_summary">Atualmente afeta apenas o Inglês</string>
   <!--
     Option to decide the auto correction threshold score
 
