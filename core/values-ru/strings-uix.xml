@@ -49,7 +49,7 @@
   <string name="action_voice_input_no_model_for_language_x_installed"><![CDATA[<string name=\\\"action_voice_input_no_model_for_language_x_installed\\\">Модель голосового ввода для <xliff:g name=\\\"language\\\" example=\\\"español\\\">%s</xliff:g> не установлена. Нажмите, чтобы проверить варианты?</string>]]></string>
   <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Перейдите в меню «Разрешения» и включите разрешение «Микрофон», чтобы использовать голосовой ввод</string>
   <!-- For clipboard manager action -->
-  <string name="action_clipboard_manager_title">Менеджер буфера обмена</string>
+  <string name="action_clipboard_manager_title">Clipboard</string>
   <string name="action_clipboard_manager_unpin_item">Открепить элемент</string>
   <string name="action_clipboard_manager_pin_item">Закрепить элемент</string>
   <string name="action_clipboard_manager_remove_item">Удалить элемент</string>

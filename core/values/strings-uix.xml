@@ -52,7 +52,7 @@
     <string name="action_voice_input_open_settings_button_to_grant_microphone_permission">Please go to Permissions, and enable Microphone permission to use voice input</string>
 
     <!-- For clipboard manager action -->
-    <string name="action_clipboard_manager_title">Clipboard Manager</string>
+    <string name="action_clipboard_manager_title">Clipboard</string>
     <string name="action_clipboard_manager_unpin_item">Unpin item</string>
     <string name="action_clipboard_manager_pin_item">Pin item</string>
     <string name="action_clipboard_manager_remove_item">Remove item</string>
@@ -89,7 +89,7 @@
     <string name="action_clipboard_manager_enable_clipboard_history_button">Enable Clipboard History</string>
     <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
     <string name="action_clipboard_manager_error_app_image_insertion_unsupported">App does not support image insertion</string>
-    <string name="action_clipboard_manager_settings_title">Clipboard Manager Settings</string>
+    <string name="action_clipboard_manager_settings_title">Clipboard Settings</string>
     <string name="action_clipboard_manager_settings_save_images">Save copied images</string>
     <string name="action_clipboard_manager_settings_save_screenshots">Save recent screenshots</string>
     <string name="action_clipboard_manager_settings_save_screenshots_subtitle">You\'ll need to grant permission to access your screenshots</string>
