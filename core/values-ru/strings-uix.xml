@@ -424,6 +424,8 @@
   <string name="typing_settings_enable_clipboard_history_tags">копировать, вставить</string>
   <string name="typing_settings_delete_pasted_text_on_backspace">Удалить вставленный текст клавишей Backspace</string>
   <string name="typing_settings_revert_correction_on_backspace">Отменить автозамену клавишей Backspace</string>
+  <string name="typing_settings_auto_close_symbol_pairs">Автозакрытие парных символов</string>
+  <string name="typing_settings_auto_close_symbol_pairs_subtitle">Вставлять парные кавычки и скобки и переходить через уже введённые закрывающие символы</string>
   <!-- Automatic space insertion -->
   <string name="typing_settings_auto_space_mode">Режим автоматической вставки пробелов</string>
   <string name="typing_settings_auto_space_mode_auto2">Ставить пробел после предложений или пунктуации</string>
