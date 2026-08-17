@@ -82,6 +82,8 @@
   <!-- This message is shown when we're typing in a text field does not support image insertion ("app" refers to the external app that is providing the text field) -->
   <string name="action_clipboard_manager_error_app_image_insertion_unsupported">Приложение не поддерживает вставку изображений</string>
   <string name="action_clipboard_manager_settings_title">Настройки менеджера буфера обмена</string>
+  <string name="action_clipboard_manager_settings_keep_only_latest_screenshot">Сохранять только один последний скриншот</string>
+  <string name="action_clipboard_manager_settings_keep_only_latest_screenshot_subtitle">Закреплённые скриншоты сохраняются</string>
   <string name="action_clipboard_manager_settings_hours_to_keep_clips">Через сколько часов очищать не закрепленные сохраненки</string>
   <string name="action_clipboard_manager_settings_maximum_clips">Количество сохраняемых текстов</string>
   <string name="action_clipboard_manager_settings_save_sensitive_clips">Сохранять конфиденциальный текст</string>
